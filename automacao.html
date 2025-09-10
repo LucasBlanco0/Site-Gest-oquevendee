@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+ <head>
+  <script>
+   (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-WG4X49RZ');
+  </script>
+  <script>
+   (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-WG4X49RZ');
+  </script>
+  <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>
+        Agente IA - Gestão Que Vende
+    </title>
+    <link href="./imagens/logo2.png" rel="icon" type="image/png" />
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com">
+    </script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <script defer="" src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js">
+    </Script>
+  <style>
+   /* Estilos do corpo para o layout flexbox */
+        body {
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            background-color: #fffbf7; /* Cor de fundo do corpo */
+            color: #2c4b53; /* Cor padrão do texto (do seu HTML original) */
+        }
+
+        main {
+            flex: 1; /* Faz o conteúdo principal ocupar o espaço restante */
+        }
+
+        /* Estilos da navbar para as cores dos links */
+        .navbar {
+            background-color: #5f0675; /* Cor de fundo da navbar */
+        }
+
+        .navbar a {
+            color: rgb(0, 0, 0); /* Cor padrão dos links da navbar */
+        }
+
+        .navbar a:hover {
+            color: #ffa500; /* Cor dos links da navbar no hover */
+        }
+
+        /* Para evitar flash de conteúdo não estilizado com Alpine.js */
+        [x-cloak] {
+            display: none !important;
+        }
+
+        /* Estilos para o Botão Flutuante do WhatsApp */
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 40px;
+            right: 40px;
+            background-color: #25d366; /* Verde do WhatsApp */
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.4);
+            z-index: 1000; /* Garante que fique acima de outros elementos */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+
+        .whatsapp-float:hover {
+            background-color: #1DA851; /* Tom mais escuro no hover */
+            transform: scale(1.05); /* Pequeno efeito de zoom */
+        }
+
+        .whatsapp-float i {
+            color: white; /* Garante que o ícone seja branco */
+        }
+
+        /* Responsividade para telas menores */
+        @media (max-width: 768px) {
+            .whatsapp-float {
+                width: 50px;
+                height: 50px;
+                bottom: 20px;
+                right: 20px;
+                font-size: 25px;
+            }
+
+            /* Para o menu mobile da navbar */
+            .navbar .max-w-7xl {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .navbar ul {
+                flex-direction: column;
+                width: 100%;
+                text-align: center;
+            }
+
+            .navbar ul li {
+                margin: 0.5rem 0;
+            }
+
+            .navbar .btn-cta {
+                margin-top: 1rem;
+                width: 100%;
+                text-align: center;
+            }
+        }
+
+        /* Estilos para o Rodapé (Footer) - Alinhamento e cores específicos */
+        footer {
+            background-color: #5f0675; /* Cor roxa */
+            color: white;
+        }
+  
+@media (max-width: 768px) {
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+</style>
+ </head>
+ <body class="bg-white text-gray-800">
+  <noscript>
+   <iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-WG4X49RZ" style="display:none;visibility:hidden" width="0">
+   </iframe>
+  </noscript>
+  <noscript>
+   <iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-WG4X49RZ" style="display:none;visibility:hidden" width="0">
+   </iframe>
+  </noscript>
+  <nav class="navbar text-white px-6 py-4" x-data="{ open: false }">
+   <div class="max-w-7xl mx-auto flex justify-between items-center">
+    <a href="index.html">
+     <img alt="Logo Gestão Que Vende" class="h-16 md:h-20" src="./imagens/logo.png"/>
+    </a>
+    <button @click="open = !open" class="text-white lg:hidden focus:outline-none">
+     <svg class="w-8 h-8" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path d="M4 6h16M4 12h16m-4 6h4" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+      </path>
+     </svg>
+    </button>
+    <ul class="flex-col lg:flex-row space-x-8 lg:flex hidden items-center w-full lg:w-auto mt-4 lg:mt-0 text-center lg:text-left" :class="{'flex': open, 'hidden': !open}" id="navbar-links" x-data="{ openDropdown: false }">
+     <li>
+      <a class="hover:text-[#fdbf21]" href="index.html">
+       Home
+      </a>
+     </li>
+     <li>
+      <a class="hover:text-[#fdbf21]" href="quem-somos.html">
+       Quem Somos
+      </a>
+     </li>
+     <li>
+      <a class="hover:text-[#fdbf21]" href="contato.html">
+       Contato
+      </a>
+     </li>
+     <li>
+      <a class="hover:text-[#fdbf21]" href="automacao.html">
+       Agente IA
+      </a>
+     </li>
+     <li class="relative group">
+      <a @click.prevent="openDropdown = !openDropdown" class="hover:text-[#fdbf21]" href="servicos.html">
+       Serviços
+       <i class="fas fa-caret-down ml-1">
+       </i>
+      </a>
+      <div @click.away="openDropdown = false" class="absolute top-full left-0 mt-2 bg-white text-[#3b077d] rounded-lg shadow-lg w-56 origin-top transition-all duration-200 z-50" x-show="openDropdown" x-transition:enter="transition ease-out duration-200" x-transition:enter-end="opacity-100 transform scale-y-100" x-transition:enter-start="opacity-0 transform scale-y-0" x-transition:leave="transition ease-in duration-150" x-transition:leave-end="opacity-0 transform scale-y-0" x-transition:leave-start="opacity-100 transform scale-y-100">
+       <a class="block px-4 py-2 hover:bg-gray-100" href="automacao.html">
+        Agente IA
+       </a>
+       <a class="block px-4 py-2 hover:bg-gray-100" href="consultoria.html">
+        Consultoria
+       </a>
+       <a class="block px-4 py-2 hover:bg-gray-100" href="google-ads2.html">
+        Google Ads
+       </a>
+       <a class="block px-4 py-2 hover:bg-gray-100" href="google-ads2.html">
+        Google Meu Negócio
+       </a>
+       <a class="block px-4 py-2 hover:bg-gray-100" href="google-ads2.html">
+        Linkedin ads
+       </a>
+       <a class="block px-4 py-2 hover:bg-gray-100" href="google-ads2.html">
+        Meta Ads
+       </a>
+       <a class="block px-4 py-2 hover:bg-gray-100" href="google-ads2.html">
+        TikTok Ads
+       </a>
+       <a class="block px-4 py-2 hover:bg-gray-100" href="google-ads2.html">
+        YouTube Ads
+       </a>
+      </div>
+     </li>
+    </ul>
+    <a class="bg-[#ffa500] text-[#3b077d] font-semibold py-2 px-4 rounded hover:bg-[#fdbf21] transition" href="#contato">
+     Fale Conosco
+    </a>
+   </div>
+  </nav>
+  <main>
+   <div style="position: relative; width: 100%; height: 0; padding-top: 419.3265%;
+            padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden;
+            border-radius: 8px; will-change: transform;">
+    <iframe allow="fullscreen" allowfullscreen="allowfullscreen" loading="lazy" src="https://www.canva.com/design/DAGuGyyPgc0/5lDWIrQQpHsbWqNTN4nC4Q/view?embed" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0;margin: 0;">
+    </iframe>
+   </div>
+   <a href="https://www.canva.com/design/DAGuGyyPgc0/5lDWIrQQpHsbWqNTN4nC4Q/view?utm_content=DAGuGyyPgc0&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link" rel="noopener" target="_blank">
+   </a>
+  </main>
+  <footer class="mt-16">
+   <div class="bg-white text-gray-800 border-t border-gray-200">
+    <div class="max-w-7xl mx-auto px-6 py-10 grid grid-cols-1 md:grid-cols-3 gap-8 items-center text-center md:text-left">
+     <div class="flex justify-center md:justify-start">
+      <img alt="Logo Gestão Que Vende" class="w-40 h-auto" src="./imagens/logo2.png">
+      </img>
+     </div>
+     <div class="text-sm space-y-1 text-center">
+      <p class="font-semibold">
+       Seg à Sex, 9h às 18h
+      </p>
+      <p>
+       <i class="fas fa-phone text-pink-300 mr-1">
+       </i>
+       (11) 4200-0671
+      </p>
+     </div>
+     <div class="flex justify-center md:justify-end space-x-4 text-xl">
+      <div class="flex justify-center space-x-6 text-3xl">
+       <a class="hover:text-[#4267B2]" href="https://www.facebook.com/profile.php?id=61550490554976" target="_blank">
+        <i class="fab fa-facebook-f">
+        </i>
+       </a>
+       <a class="hover:text-[#E1306C]" href="https://instagram.com/Vaniamello.trafego" target="_blank">
+        <i class="fab fa-instagram">
+        </i>
+       </a>
+       <a class="hover:text-[#0077B5]" href="https://www.linkedin.com/in/vania-mello-01bb8627?utm_source=share&amp;utm_campaign=share_via&amp;utm_content=profile&amp;utm_medium=ios_app" target="_blank">
+        <i class="fab fa-linkedin-in">
+        </i>
+       </a>
+      </div>
+     </div>
+    </div>
+    <div class="bg-[#5f0675] text-white py-6 text-center">
+     <p>
+      © 2025 Gestão Que Vende. Todos os direitos reservados.
+     </p>
+    </div>
+   </div>
+  </footer>
+  <a class="whatsapp-float" href="https://wa.me/551142000671?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os%20da%20Gest%C3%A3o%20Que%20Vende." target="_blank">
+   <i class="fab fa-whatsapp">
+   </i>
+  </a>
+  <script>
+   document.addEventListener('DOMContentLoaded', () => {
+            // Script para Alpine.js na navbar (já funcional com o seu HTML)
+            // A lógica x-data e @click no HTML já cuida do menu hamburguer e dropdown
+            // Certifique-se de que o Alpine.js CDN esteja carregado com 'defer'
+
+            // Script para destacar o link ativo na navbar
+            const currentPath = window.location.pathname.split('/').pop();
+            const navLinks = document.querySelectorAll('#navbar-links li a');
+
+            navLinks.forEach(link => {
+                link.classList.remove('active'); // Remove 'active' de todos
+                link.classList.add('hover:text-[#ffa500]'); // Garante que a cor de hover esteja presente
+
+                const href = link.getAttribute('href');
+                // Verifica se o link corresponde ao caminho atual (ou se é um sub-serviço)
+                if ((href === currentPath && currentPath !== "") ||
+                    (currentPath === 'contato.html' && href === 'contato.html') ||
+                    // Ajuste para 'automacao.html' ser o link ativo no dropdown de serviços
+                    (currentPath === 'automacao.html' && href === 'automacao.html') ||
+                    (href === 'servicos.html' && (currentPath === 'google-ads2.html' || currentPath === 'meta-ads.html' || currentPath === 'youtube-ads.html' || currentPath === 'google-meu-negocio.html' || currentPath === 'automacao.html' || currentPath === 'consultoria.html' || currentPath === 'tiktok-ads.html' || currentPath === 'linkedin.html'))) {
+                    link.classList.add('active'); // Adiciona 'active' se for a página atual ou sub-serviço
+                    link.classList.remove('hover:text-[#ffa500]'); // Remove hover para o link ativo
+                }
+
+                // Para o link "Serviços" ficar ativo quando em uma subpágina de serviço
+                if (href === 'servicos.html' &&
+                    (currentPath === 'google-ads2.html' || currentPath === 'meta-ads.html' || currentPath === 'youtube-ads.html' || currentPath === 'google-meu-negocio.html' || currentPath === 'automacao.html' || currentPath === 'consultoria.html' || currentPath === 'tiktok-ads.html' || currentPath === 'linkedin.html')) {
+                    link.classList.add('active');
+                }
+            });
+
+            // O script do formulário de contato e WhatsApp do HTML anterior não é necessário nesta página,
+            // pois não há um formulário como aquele aqui.
+            // Se precisar de um formulário nesta página no futuro, você pode adaptar o script.
+        });
+  </script>
+ </body>
+</html>

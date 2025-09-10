@@ -1,0 +1,1564 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-WG4X49RZ');</script>
+       <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>
+        Consultoria - Gestão Que Vende
+    </title>
+    <link href="./imagens/logo2.png" rel="icon" type="image/png" />
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com">
+    </script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <script defer="" src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js">
+    </Script>
+    <style>
+        /* Estilos Gerais (Reset e Base) */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* **CORRIGIDO AQUI:** Aplicando a cor de fundo para html e body */
+        html, body {
+            background-color: #fffbf7; /* Cor de fundo desejada para toda a página */
+            font-family: 'Open Sans', sans-serif;
+            line-height: 1.6;
+            color: #000000;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Estilos da sua Navbar ORIGINAL */
+        .navbar {
+            background-color: #5f0675;
+        }
+
+        .navbar a {
+            color: #000000;
+            transition: color 0.3s ease;
+        }
+
+        .navbar a:hover {
+            color: #fdbf21;
+        }
+
+        /* Estilos para o botão flutuante do WhatsApp */
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 40px;
+            right: 40px;
+            background-color: #25d366;
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.4);
+            z-index: 1000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+
+        .whatsapp-float:hover {
+            background-color: #1DA851;
+            transform: scale(1.05);
+        }
+
+        .whatsapp-float i {
+            color: white;
+        }
+
+        @media (max-width: 768px) {
+            .whatsapp-float {
+                width: 50px;
+                height: 50px;
+                bottom: 20px;
+                right: 20px;
+                font-size: 25px;
+            }
+        }
+
+        /* Hero Section Inicial (Título e Imagem de Fundo) */
+        /* **CORRIGIDO AQUI:** Fundo para a cor sólida desejada */
+        .hero-main-section {
+            background-color: #fffbf7; /* Alterado para a cor sólida desejada */
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+            padding: 80px 0;
+            position: relative;
+        }
+
+        .hero-main-section .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+
+        .hero-main-content {
+            flex: 1;
+            max-width: 750px;
+            text-align: left;
+            z-index: 2;
+        }
+
+        .hero-main-content .subtitle {
+            margin-top: 10px;
+            font-size: 0.9em;
+            color: #5f0675;
+            margin-bottom: 150px;
+            letter-spacing: 1px;
+            font-weight: 500;
+        }
+
+        .hero-main-content h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 3.5em;
+            color: #5f0675;
+            line-height: 1.0;
+            margin-bottom: 20px;
+        }
+
+        .hero-main-content .description {
+            font-size: 1.1em;
+            color: #000000;
+            margin-bottom: 30px;
+            line-height: 1.8;
+        }
+
+        .hero-main-image {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            min-height: 700px;
+            z-index: 1;
+        }
+
+        .hero-main-image::before {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 120%;
+            background: url('./imagens/consultoria1.png') no-repeat center center / contain;
+            top: -60px;
+            left: -100px;
+            z-index: -1;
+            background-position: right 30%;
+        }
+
+        /* Media Queries para responsividade da Hero Main */
+        @media (max-width: 992px) {
+            .hero-main-section .container {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero-main-content {
+                max-width: 100%;
+                margin-bottom: 40px;
+            }
+
+            .hero-main-content h1 {
+                font-size: 2.8em;
+            }
+
+            .hero-main-buttons {
+                justify-content: center;
+            }
+
+            .hero-main-image {
+                min-height: 300px;
+                order: -1;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero-main-content h1 {
+                font-size: 2.2em;
+            }
+
+            .hero-main-content .description {
+                font-size: 1em;
+            }
+
+            .primary-btn {
+                padding: 12px 25px;
+                font-size: 0.9em;
+            }
+
+            .secondary-btn {
+                width: 45px;
+                height: 45px;
+            }
+            .hero-main-image::before {
+                content: none;
+            }
+
+            .hero-main-image img {
+                display: block;
+                max-width: 100%;
+                height: auto;
+                margin-top: 20px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-main-section {
+                padding: 60px 0;
+            }
+
+            .hero-main-content h1 {
+                font-size: 1.8em;
+            }
+
+            .hero-main-content .subtitle {
+                font-size: 0.8em;
+            }
+
+            .hero-main-buttons {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+
+        /* Hero Section com Imagem e Cards de Serviço (Antiga hero-section revisada) */
+        /* **CORRIGIDO AQUI:** Fundo para a cor sólida desejada */
+        .hero-cards-section {
+            background-color: #fffbf7; /* Alterado para a cor sólida desejada */
+            padding: 40px 0;
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero-cards-section .container {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 40px;
+            align-items: flex-start;
+        }
+
+        .hero-image-container {
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            padding-top: 20px;
+        }
+
+        .hero-image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        .hero-content-and-services {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            padding-top: 20px;
+        }
+
+        .strategic-overview .description {
+            font-size: 1.1em;
+            color: #000000;
+            margin-bottom: 30px;
+            line-height: 1.8;
+            text-align: left;
+            max-width: 100%;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .service-card {
+            background-color: #f0f8ff;
+            border-radius: 0.5rem;
+            box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+            padding: 1.5rem;
+            display: flex;
+            align-items: flex-start;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            height: auto;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .service-card .icon-circle {
+            background-color: #e0f2fe;
+            color: #5f0675;
+            padding: 0.75rem;
+            border-radius: 9999px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-shrink: 0;
+            font-size: 1.5rem;
+            width: 3.5rem;
+            height: 3.5rem;
+            margin-right: 1rem;
+        }
+
+        .service-card h3 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #000000;
+            margin-bottom: 0.5rem;
+        }
+
+        .service-card p {
+            font-size: 1rem;
+            line-height: 1.5;
+            color: #000000;
+            margin-bottom: 0.75rem;
+        }
+
+        .service-card a {
+            color: #000000;
+            font-weight: 600;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        /* Media Queries para responsividade da Hero Cards */
+        @media (max-width: 992px) {
+            .hero-cards-section .container {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .hero-image-container {
+                order: -1;
+                padding-top: 0;
+            }
+
+            .hero-content-and-services {
+                align-items: center;
+                text-align: center;
+            }
+
+            .strategic-overview .subtitle,
+            .strategic-overview h2,
+            .strategic-overview .description {
+                text-align: center;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .strategic-overview h2 {
+                font-size: 2em;
+            }
+
+            .strategic-overview .description {
+                font-size: 1em;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Seção SEO - Mantida a estrutura de texto simples */
+        .seo-section {
+            padding: 2rem 1rem;
+            background-color: #5f0675;
+            text-align: center;
+            margin-top: 0;
+        }
+
+        .seo-section h2 {
+            font-size: 2.8rem;
+            font-weight: bold;
+            color: #ffffff;
+            margin-bottom: 1.5rem;
+        }
+
+        .seo-section p {
+            font-size: 1.1rem;
+            color: #ffffff;
+            max-width: 800px;
+            margin: 0 auto 2.5rem auto;
+            line-height: 1.7;
+        }
+
+        @media (max-width: 768px) {
+            .seo-section h2 {
+                font-size: 2rem;
+            }
+
+            .seo-section p {
+                font-size: 1rem;
+            }
+        }
+
+        /* Estilos para o Rodapé (Footer) */
+        /* **CORRIGIDO AQUI:** Fundo para a cor sólida desejada */
+        .footer-top {
+            background-color: #fffbf7; /* Alterado para a cor de fundo desejada */
+            color: #000000;
+            border-top: 1px solid #e2e8f0;
+        }
+
+        .footer-top .logo-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .footer-top .contact-info {
+            text-align: center;
+        }
+
+        .footer-top .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            font-size: 1.5rem;
+        }
+
+        .footer-bottom {
+            background-color: #5f0675;
+            color: white;
+        }
+
+        /* Responsividade para o rodapé */
+        @media (min-width: 768px) {
+            .footer-top .logo-container {
+                justify-content: flex-start;
+            }
+
+            .footer-top .contact-info {
+                text-align: left;
+            }
+
+            .footer-top .social-links {
+                justify-content: flex-end;
+            }
+        }
+
+        /* Seção Principal */
+        /* **CORRIGIDO AQUI:** Fundo para a cor sólida desejada */
+        .performance-section {
+            padding: 80px 0;
+            text-align: center;
+            background-color: #fffbf7; /* Certifica que esta seção também tem o fundo correto */
+        }
+
+        .performance-section .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .performance-section .performance-title {
+            font-size: 2.8em;
+            color: #5f0675;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .performance-section .performance-subtitle {
+            font-size: 1.1em;
+            color: #000000;
+            margin-bottom: 60px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Contêiner dos Passos (Flexbox) */
+        .steps-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            position: relative;
+        }
+
+        /* Item de Cada Passo */
+        .step-item {
+            flex: 0 0 calc(25% - 30px);
+            max-width: calc(25% - 30px);
+            text-align: left;
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        /* Wrapper do Número do Passo (o círculo) */
+        .step-number-wrapper {
+            width: 40px;
+            height: 40px;
+            background-color: #f2c73f;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 15px;
+            color: #5f0675;
+            font-size: 1.2em;
+            font-weight: 700;
+            margin-left: 0;
+        }
+
+        .step-item .step-title {
+            font-size: 1.25em;
+            color: #5f0675;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .step-item .step-description {
+            font-size: 0.95em;
+            color: #000000;
+            line-height: 1.6;
+        }
+
+        /* Estilos para as Setas Horizontais */
+        .arrow-horizontal {
+            flex: 0 0 40px;
+            height: 2px;
+            background-color: #5f0675;
+            position: relative;
+            margin-top: 20px;
+            transform: translateY(-50%);
+        }
+
+        .arrow-horizontal::after {
+            content: '';
+            position: absolute;
+            right: -6px;
+            top: -4px;
+            width: 0;
+            height: 0;
+            border-top: 6px solid transparent;
+            border-bottom: 6px solid transparent;
+            border-left: 6px solid #5f0675;
+        }
+
+        /* Responsividade */
+        @media (max-width: 1024px) {
+            .steps-container {
+                gap: 20px;
+            }
+
+            .step-item {
+                flex: 0 0 calc(50% - 10px);
+                max-width: calc(50% - 10px);
+            }
+
+            .arrow-horizontal {
+                display: none;
+            }
+
+            .step-item:nth-child(2n+1) .arrow-horizontal {
+                display: none;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .performance-section .performance-title {
+                font-size: 2.2em;
+            }
+
+            .performance-section .performance-subtitle {
+                font-size: 1em;
+                margin-bottom: 40px;
+            }
+
+            .step-item {
+                flex: 0 0 100%;
+                max-width: 100%;
+                text-align: center;
+            }
+
+            .step-number-wrapper {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .arrow-horizontal {
+                display: none;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .performance-section {
+                padding: 50px 0;
+            }
+
+            .performance-section .performance-title {
+                font-size: 1.8em;
+            }
+
+            .step-number-wrapper {
+                width: 35px;
+                height: 35px;
+                font-size: 1.1em;
+            }
+        }
+
+        /* Seção Principal (inalterada) */
+        /* **CORRIGIDO AQUI:** Fundo para a cor sólida desejada */
+        .vantagens-section {
+            padding: 80px 0;
+            text-align: center;
+            background-color: #fffbf7; /* Certifica que esta seção também tem o fundo correto */
+        }
+
+        .vantagens-header {
+            margin-bottom: 50px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            padding: 0 20px;
+        }
+
+        .vantagens-title {
+            font-size: 2.5em;
+            color: #5f0675;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .vantagens-description {
+            font-size: 1em;
+            color: #000000;
+            line-height: 1.5;
+        }
+
+        /* Grid das Vantagens (inalterado) */
+        .vantagens-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Item Individual da Vantagem - AJUSTES AQUI */
+        .vantagem-item {
+            background-color: #5f0675;
+            border-radius: 8px;
+            padding: 30px 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            overflow: hidden;
+            height: 200px;
+            transition: background-color 0.3s ease, height 0.4s ease;
+            cursor: pointer;
+            position: relative;
+        }
+
+        .vantagem-item .item-title {
+            font-size: 1.3em;
+            color: #ffffff;
+            font-weight: 600;
+            margin-bottom: 0;
+            position: relative;
+            z-index: 2;
+            transition: transform 0.4s ease;
+        }
+
+        /* Conteúdo que aparece ao passar o mouse - AJUSTES AQUI */
+        .vantagem-item .item-hidden-content {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            padding: 20px 20px 30px;
+            color: #ffffff;
+            font-size: 0.9em;
+            line-height: 1.5;
+            background-color: #5f0675;
+            transform: translateY(100%);
+            transition: transform 0.4s ease;
+            box-sizing: border-box;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            height: 100%;
+            z-index: 1;
+        }
+
+        /* Efeito de hover - AJUSTES AQUI */
+        .vantagem-item:hover {
+            background-color: #F7B500;
+            height: 200px;
+        }
+
+        .vantagem-item:hover .item-title {
+            transform: translateY(-50px);
+        }
+
+        .vantagem-item:hover .item-hidden-content {
+            transform: translateY(0);
+        }
+
+        /* Responsividade - Ajuste alturas novamente para telas menores */
+        @media (max-width: 992px) {
+            .vantagens-grid {
+                grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            }
+
+            .vantagem-item {
+                height: 180px;
+            }
+
+            .vantagem-item:hover {
+                height: 250px;
+            }
+
+            .vantagem-item:hover .item-title {
+                transform: translateY(-40px);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .vantagens-title {
+                font-size: 2em;
+            }
+
+            .vantagens-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .vantagem-item {
+                height: 170px;
+            }
+
+            .vantagem-item:hover {
+                height: 230px;
+            }
+
+            .vantagem-item:hover .item-title {
+                transform: translateY(-35px);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .vantagens-section {
+                padding: 50px 0;
+            }
+
+            .vantagens-title {
+                font-size: 1.8em;
+            }
+
+            .vantagem-item {
+                padding: 20px 15px;
+            }
+        }
+
+        /* left-image-right-content-banner */
+        /* **CORRIGIDO AQUI:** Fundo para a cor sólida desejada */
+        .left-image-right-content-banner {
+            background-color: #fffbf7; /* Certifica que esta seção também tem o fundo correto */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 4rem 1rem;
+            gap: 2rem;
+            max-width: 1600px;
+            margin: 0 auto;
+            flex-wrap: wrap;
+        }
+
+        .left-image-right-content-banner .banner-image-wrapper {
+            flex: 1;
+            min-width: 300px;
+            text-align: center;
+        }
+
+        .left-image-right-content-banner .banner-image-wrapper img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .left-image-right-content-banner .banner-content-wrapper {
+            flex: 1;
+            min-width: 300px;
+            text-align: left;
+        }
+
+        .left-image-right-content-banner h2 {
+            font-size: 2.5rem;
+            font-weight: 500;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+            color: #000000;
+        }
+
+        .left-image-right-content-banner p {
+            font-size: 1.1em;
+            line-height: 1.7;
+            margin-bottom: 1rem;
+            color: #000000;
+        }
+
+        .left-image-right-content-banner .banner-button {
+            display: inline-block;
+            background-color: #fdbf21;
+            color: #000000;
+            padding: 0.75rem 1.5rem;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            border: none;
+            cursor: pointer;
+            margin-top: 1rem;
+        }
+
+        .left-image-right-content-banner .banner-button:hover {
+            background-color: #e0a01a;
+            transform: translateY(-2px);
+        }
+
+        /* Media queries para o banner de imagem e texto */
+        @media (max-width: 768px) {
+            .left-image-right-content-banner {
+                flex-direction: column;
+                padding: 3rem 1.5rem;
+                gap: 2rem;
+            }
+
+            .left-image-right-content-banner .banner-content-wrapper {
+                text-align: center;
+            }
+
+            .left-image-right-content-banner h2 {
+                font-size: 2rem;
+            }
+
+            .left-image-right-content-banner p {
+                font-size: 1em;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .left-image-right-content-banner h2 {
+                font-size: 1.6rem;
+            }
+        }
+
+        /* Seção de Formulário */
+        /* **CORRIGIDO AQUI:** Fundo para a cor sólida desejada */
+        .form-contact-section {
+            background-color: #fffbf7; /* Alterado para a cor de fundo desejada */
+            padding: 4rem 2rem;
+        }
+
+        .form-contact-wrapper {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 3rem;
+            max-width: 1100px;
+            margin: 0 auto;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .form-contact-text {
+            flex: 1;
+            min-width: 300px;
+            color: #333;
+            text-align: left;
+        }
+
+        .form-contact-text h3 {
+            font-size: 2.5em;
+            color: #1a1a1a;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+        }
+
+        .form-contact-text p {
+            font-size: 1.1em;
+            line-height: 1.6;
+            margin-bottom: 1rem;
+            color: #555;
+        }
+
+        .form-contact-fields {
+            flex: 1;
+            min-width: 350px;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            background-color: #f9f9f9;
+            padding: 2.5rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+        }
+
+        .form-contact-input {
+            width: 100%;
+            padding: 1.2rem 1.5rem;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 1em;
+            box-sizing: border-box;
+            color: #333;
+        }
+
+        .form-contact-input::placeholder {
+            color: #888;
+        }
+
+        .form-contact-input:focus {
+            outline: none;
+            border-color: #5f0675;
+            box-shadow: 0 0 0 2px rgba(106, 50, 159, 0.2);
+        }
+
+        .form-contact-button {
+            width: 100%;
+            padding: 1.2rem 1.5rem;
+            background-color: #fdbf21;
+            color: #5f0675;
+            border: none;
+            border-radius: 4px;
+            font-size: 1.1em;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s ease, color 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-top: 1rem;
+        }
+
+        .form-contact-button:hover {
+            background-color: #e0a01a;
+            color: #5f0675;
+        }
+
+        /* Media Queries para responsividade do formulário */
+        @media (max-width: 768px) {
+            .form-contact-section {
+                padding: 3rem 1.5rem;
+            }
+
+            .form-contact-wrapper {
+                flex-direction: column;
+                gap: 2rem;
+            }
+
+            .form-contact-text {
+                text-align: center;
+            }
+
+            .form-contact-text h3 {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .form-contact-text h3 {
+                font-size: 1.6rem;
+            }
+
+            .benefit-card,
+            .form-contact-fields {
+                padding: 1.5rem;
+            }
+
+            .form-contact-input,
+            .form-contact-button {
+                padding: 1rem;
+                font-size: 0.9em;
+            }
+        }
+
+        /* Secondary Banner (Original - Texto à Esquerda, Imagem de Fundo Completa) */
+        .secondary-banner {
+            background-image: url('./imagens/consultoria2.png');
+            background-size: cover;
+            background-position: center;
+            padding: 5rem 2rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 450px;
+            color: white;
+            text-align: left;
+            position: relative;
+        }
+
+        .secondary-banner .content-wrapper {
+            max-width: 100%;
+            margin-left: 5%;
+            z-index: 2;
+        }
+
+        @media (max-width: 768px) {
+            .secondary-banner .content-wrapper {
+                margin-left: 20px;
+                margin-right: 20px;
+            }
+        }
+
+        .secondary-banner h2 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+            max-width: 700px;
+        }
+
+        .secondary-banner p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            max-width: 900px;
+            margin-bottom: 2rem;
+        }
+
+        .secondary-banner .btn-custom {
+            background-color: #fdbf21;
+            color: #5f0675;
+            padding: 0.8rem 1.8rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: background-color 0.3s ease, color 0.3s ease;
+            display: inline-block;
+            margin-top: 1rem;
+        }
+
+        .secondary-banner .btn-custom:hover {
+            background-color: #e0a01a;
+        }
+
+        /* NOVO BANNER SECUNDÁRIO: secondary-banner-consultoria */
+        .secondary-banner-consultoria {
+            background-image: url('./imagens/consultoria4.png');
+            background-size: cover;
+            background-position: center;
+            padding: 5rem 1rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 450px;
+            color: white;
+            text-align: left;
+            position: relative;
+        }
+
+        .secondary-banner-consultoria .content-wrapper {
+            max-width: 100%;
+            margin-left: 5%;
+            z-index: 2;
+        }
+
+        @media (max-width: 768px) {
+            .secondary-banner-consultoria .content-wrapper {
+                margin-left: 20px;
+                margin-right: 20px;
+            }
+        }
+
+        .secondary-banner-consultoria h2 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+            max-width: 700px;
+        }
+
+        .secondary-banner-consultoria p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            max-width: 900px;
+            margin-bottom: 2rem;
+        }
+
+        .secondary-banner-consultoria .btn-custom {
+            background-color: #fdbf21;
+            color: #5f0675;
+            padding: 0.8rem 1.8rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: background-color 0.3s ease, color 0.3s ease;
+            display: inline-block;
+            margin-top: 1rem;
+        }
+
+        .secondary-banner-consultoria .btn-custom:hover {
+            background-color: #e0a01a;
+        }
+
+        /* ESTILOS PARA O BANNER COM TEXTO CENTRALIZADO POR CIMA */
+        .banner-com-texto-centralizado {
+            position: relative;
+            width: 100%;
+            min-height: 500px;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            box-sizing: border-box;
+        }
+
+        .banner-com-texto-centralizado .banner-conteudo-sobreposto {
+            position: relative;
+            z-index: 2;
+            max-width: 800px;
+            padding: 2rem;
+        }
+
+        .banner-com-texto-centralizado .banner-conteudo-sobreposto h1 {
+            font-size: 4rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+            color: white;
+        }
+
+        .banner-com-texto-centralizado .banner-conteudo-sobreposto p {
+            font-size: 2.2rem;
+            line-height: 1;
+            margin-bottom: 2rem;
+            color: white;
+        }
+
+        .banner-com-texto-centralizado .botao-banner-sobreposto {
+            background-color: #fdbf21;
+            color: #5f0675;
+            padding: 1rem 2.5rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.2em;
+            transition: background-color 0.3s ease;
+            display: inline-block;
+        }
+
+        .banner-com-texto-centralizado .botao-banner-sobreposto:hover {
+            background-color: #e0a01a;
+        }
+
+        /* Responsividade para telas menores */
+        @media (max-width: 768px) {
+            .banner-com-texto-centralizado {
+                min-height: 400px;
+                padding: 2rem 1rem;
+            }
+
+            .banner-com-texto-centralizado .banner-conteudo-sobreposto h1 {
+                font-size: 2.5rem;
+            }
+
+            .banner-com-texto-centralizado .banner-conteudo-sobreposto p {
+                font-size: 1rem;
+            }
+
+            .banner-com-texto-centralizado .botao-banner-sobreposto {
+                padding: 0.8rem 2rem;
+                font-size: 1em;
+            }
+        }
+
+        .secao-beneficios h2 {
+            color: #5f0675;
+            font-size: 3em;
+        }
+    
+@media (max-width: 768px) {
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+</style>
+</head>
+<body class="text-gray-800">
+    <noscript><iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-WG4X49RZ"
+    style="display:none;visibility:hidden" width="0"></iframe></noscript>
+    <nav class="navbar text-white px-6 py-4" x-data="{ open: false, openDropdown: false }">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <a href="index.html">
+                <img alt="Logo Gestão Que Vende" class="h-16 md:h-20" src="./imagens/logo.png"/>
+            </a>
+            <button @click="open = !open" class="text-white lg:hidden focus:outline-none">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M4 6h16M4 12h16m-4 6h4" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+                </svg>
+            </button>
+            <ul class="flex space-x-8 lg:flex hidden items-center" id="navbar-links">
+                <li><a class="hover:text-[#fdbf21]" href="index.html">Home</a></li>
+                <li><a class="hover:text-[#fdbf21]" href="quem-somos.html">Quem Somos</a></li>
+                <li><a class="hover:text-[#fdbf21]" href="contato.html">Contato</a></li>
+                <li><a class="hover:text-[#fdbf21]" href="automacao.html">Agente IA</a></li>
+                <li class="relative group">
+                    <a @click.prevent="openDropdown = !openDropdown" class="hover:text-[#fdbf21]" href="servicos.html">
+                        Serviços
+                        <i class="fas fa-caret-down ml-1"></i>
+                    </a>
+                    <div @click.away="openDropdown = false" class="absolute top-full left-0 mt-2 bg-white text-[#3b077d] rounded-lg shadow-lg w-56 origin-top transition-all duration-200 z-50" x-show="openDropdown" x-transition:enter="transition ease-out duration-200" x-transition:enter-end="opacity-100 transform scale-y-100" x-transition:enter-start="opacity-0 transform scale-y-0" x-transition:leave="transition ease-in duration-150" x-transition:leave-end="opacity-0 transform scale-y-0" x-transition:leave-start="opacity-100 transform scale-y-100">
+                        <a class="block px-4 py-2 hover:bg-gray-100" href="automacao.html">Agente IA</a>
+                        <a class="block px-4 py-2 hover:bg-gray-100" href="consultoria.html">Consultoria</a>
+                        <a class="block px-4 py-2 hover:bg-gray-100" href="google-ads2.html">Google Ads</a>
+                        <a class="block px-4 py-2 hover:bg-gray-100" href="google-ads2.html">Google Meu Negócio</a>
+                        <a class="block px-4 py-2 hover:bg-gray-100" href="google-ads2.html">Linkedin ads</a>
+                        <a class="block px-4 py-2 hover:bg-gray-100" href="google-ads2.html">Meta Ads</a>
+                        <a class="block px-4 py-2 hover:bg-gray-100" href="google-ads2.html">TikTok Ads</a>
+                        <a class="block px-4 py-2 hover:bg-gray-100" href="google-ads2.html">YouTube Ads</a>
+                    </div>
+                </li>
+            </ul>
+            <ul x-show="open" @click.away="open = false" class="absolute top-20 right-6 bg-white w-48 text-[#3b077d] rounded-lg shadow-lg z-50 py-2 transition-all duration-200 lg:hidden">
+                <li><a class="block px-4 py-2 hover:bg-gray-100" href="index.html">Home</a></li>
+                <li><a class="block px-4 py-2 hover:bg-gray-100" href="quem-somos.html">Quem Somos</a></li>
+                <li><a class="block px-4 py-2 hover:bg-gray-100" href="contato.html">Contato</a></li>
+                <li><a class="block px-4 py-2 hover:bg-gray-100" href="automacao.html">Agente IA</a></li>
+                <li class="relative">
+                    <a @click.prevent="openDropdown = !openDropdown" class="block px-4 py-2 hover:bg-gray-100" href="servicos.html">
+                        Serviços
+                        <i class="fas fa-caret-down ml-1"></i>
+                    </a>
+                    <div @click.away="openDropdown = false" class="mt-2 bg-gray-50 text-[#3b077d] rounded-lg shadow-inner w-full" x-show="openDropdown">
+                        <a class="block px-6 py-2 hover:bg-gray-200" href="automacao.html">Agente IA</a>
+                        <a class="block px-6 py-2 hover:bg-gray-200" href="consultoria.html">Consultoria</a>
+                        <a class="block px-6 py-2 hover:bg-gray-200" href="google-ads2.html">Google Ads</a>
+                        <a class="block px-6 py-2 hover:bg-gray-200" href="google-ads2.html">Google Meu Negócio</a>
+                        <a class="block px-6 py-2 hover:bg-gray-200" href="google-ads2.html">Linkedin ads</a>
+                        <a class="block px-6 py-2 hover:bg-gray-200" href="google-ads2.html">Meta Ads</a>
+                        <a class="block px-6 py-2 hover:bg-gray-200" href="google-ads2.html">TikTok Ads</a>
+                        <a class="block px-6 py-2 hover:bg-gray-200" href="google-ads2.html">YouTube Ads</a>
+                    </div>
+                </li>
+            </ul>
+            <a class="bg-[#ffa500] text-[#3b077d] font-semibold py-2 px-4 rounded hover:bg-[#fdbf21] transition lg:block hidden" href="#contato">Fale Conosco</a>
+        </div>
+    </nav>
+    <header class="hero-main-section">
+ <div class="container">
+  <div class="hero-main-content">
+   <p class="subtitle"></p>
+   <h1>Consultoria  &amp; Mentoria GQV <span class="highlight"></span></h1>
+   <p class="text-2xl text-black">A ponte entre o caos e o crescimento da sua empresa.</p>
+   <br/>
+   <p class="description">
+    Na Gestão Que Vende, unimos consultoria estratégica e mentoria prática para transformar empresas travadas em
+    vendas — e também profissionais do marketing digital que se sentem inseguros — em casos reais de crescimento e
+    escala.
+   </p>
+   <button style="background-color: #f7aa2d; color: #5f0675; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; font-weight: bold;">Vamos alavancar juntos?</button>
+  </div>
+  <div class="hero-main-image">
+    <img src="./imagens/consultoria1.png" alt="Consultoria GQV" class="md:hidden" />
+  </div>
+ </div>
+</header>
+    <section class="secondary-banner">
+        <div class="content-wrapper">
+            <h2>O que é a Consultoria GQV?</h2>
+            <p>
+                A consultoria é o serviço individualizado para empresários(as) que já tentaram crescer, anunciar ou organizar
+                seus processos, mas ainda enfrentam desafios para vender com consistência.
+            </p>
+            <p>
+                Nós realizamos um diagnóstico completo e traçamos um plano estratégico sob medida, com ações específicas para
+                resolver os gargalos e acelerar os resultados.
+            </p>
+            <p>
+                Na consultoria, você recebe:
+                <br/>
+                • Diagnóstico profundo do negócio e das vendas;
+                <br/>
+                • Avaliação de campanhas, funis e canais de atendimento;
+                <br/>
+                • Revisão de processos e posicionamento estratégico;
+                <br/>
+                • Plano de ação com prioridades e cronograma claro.
+                <br/>
+            </p>
+            <p>
+                Ideal para quem quer clareza, direção e resultado sem desperdício.
+            </p>
+            <a class="btn-custom" href="https://wa.me/551142000671?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os%20da%20Gest%C3%A3o%20Que%20Vende.">
+                Fale com um especialista
+            </a>
+        </div>
+    </section>
+
+    <section class="left-image-right-content-banner">
+        <div class="banner-image-wrapper">
+            <img alt="Profissional de marketing analisando dados" src="./imagens/consultoria3.png"/>
+        </div>
+        <div class="banner-content-wrapper">
+            <h2>Para gestores de tráfego iniciantes:</h2>
+            <p>
+                Se você é um(a) gestor(a) de tráfego que:
+                <br/>
+                • Tem medo de pegar clientes por insegurança;
+                <br/>
+                • Já estudou, mas não se sente pronto para vender seus serviços;
+                <br/>
+                • Precisa de alguém com experiência para ajudar nos bastidores;
+                <br/>
+                • Quer aprender com casos reais e ganhar segurança para escalar…
+            </p>
+            <p>A mentoria GQV também é pra você.</p>
+            <p>
+                Aqui, você terá orientação prática para aplicar seus conhecimentos com confiança, acompanhamento direto de
+                campanhas reais, ajuda na comunicação com clientes e estrutura para profissionalizar sua jornada como gestor(a).
+            </p>
+            <p>Porque você não precisa fazer isso sozinho.</p>
+            <a class="banner-button" href="https://wa.me/551142000671?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20os%C3%A2%C2%A0servi%C3%A7os%20da%20Gest%C3%A3o%20Que%20Vende.">
+                Fale com um especialista
+            </a>
+        </div>
+    </section>
+
+    <section class="secondary-banner-consultoria">
+        <div class="content-wrapper">
+            <h2>O que é a Mentoria GQV?</h2>
+            <p>
+                A mentoria é o acompanhamento quinzenal por 3 meses, com foco total em execução, direcionamento e resultados
+                reais.
+            </p>
+            <p>
+                É onde tiramos as ideias do papel, com revisões práticas e suporte contínuo, para garantir que o plano seja
+                aplicado da forma certa — seja para empresas ou profissionais.
+            </p>
+            <p>
+                Na mentoria, você recebe:
+                <br/>
+                • Sessões ao vivo em grupo ou individuais (a sua escolha);
+                <br/>
+                • Acompanhamento das metas e ajustes estratégicos;
+                <br/>
+                • Suporte com dúvidas, validações e execução prática;
+                <br/>
+                • Modelos, ferramentas e feedbacks contínuos.
+                <br/>
+            </p>
+            <p>Ideal para quem quer sair do lugar com foco, clareza e suporte de verdade.</p>
+            <a class="btn-custom" href="https://wa.me/551142000671?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os%20da%20Gest%C3%A3o%20Que%20Vende.">
+                Fale com um especialista
+            </a>
+        </div>
+    </section>
+
+    <section class="hero-cards-section">
+        <div class="container">
+            <div class="hero-image-container">
+                <img alt="Mulher trabalhando em um laptop" class="hero-image" src="./imagens/consultoria5.png">
+                </img>
+            </div>
+            <div class="hero-content-and-services">
+                <div class="strategic-overview">
+                    <p class="text-4xl text-[#5f0675] font-bold">Quais são os benefícios?</p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="icon-circle">
+                            <i class="fas fa-chart-bar text-2xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-xl text-gray-800 mb-2">Clareza</h3>
+                            <p class="text-gray-700 mb-3">clareza sobre o que está travando seus resultados (ou dos seus clientes)</p>
+                            <a class="hover:underline font-semibold" href="google-ads2.html" style="color: #5f0675;">Conheça o serviço</a>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <div class="icon-circle">
+                            <i class="fas fa-chart-bar text-2xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-xl text-gray-800 mb-2">Estratégias</h3>
+                            <p class="text-gray-700 mb-3">Estratégias validadas para aplicar na prática;</p>
+                            <a class="hover:underline font-semibold" href="google-ads2.html" style="color: #5f0675;">Conheça o serviço</a>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <div class="icon-circle">
+                            <i class="fas fa-chart-bar text-2xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-xl text-gray-800 mb-2">Acompanhamento</h3>
+                            <p class="text-gray-700 mb-3">Acompanhamento para não se perder no caminho;</p>
+                            <a class="hover:underline font-semibold" href="google-ads2.html" style="color: #5f0675;">Conheça o serviço</a>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <div class="icon-circle">
+                            <i class="fas fa-chart-bar text-2xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-xl text-gray-800 mb-2">Apoio técnico</h3>
+                            <p class="text-gray-700 mb-3">Apoio técnico e emocional para evoluir com segurança;</p>
+                            <a class="hover:underline font-semibold" href="google-ads2.html" style="color: #5f0675;">Conheça o serviço</a>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <div class="icon-circle">
+                            <i class="fas fa-chart-bar text-2xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-xl text-gray-800 mb-2">Venda Mais</h3>
+                            <p class="text-gray-700 mb-3">Mais vendas, mais organização e menos frustração.</p>
+                            <a class="hover:underline font-semibold" href="google-ads2.html" style="color: #5f0675;">Conheça o serviço</a>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <div class="icon-circle">
+                            <i class="fas fa-chart-bar text-2xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-xl text-gray-800 mb-2">Crescimento</h3>
+                            <p class="text-gray-700 mb-3">Identificação de novas oportunidades de crescimento e otimização.</p>
+                            <a class="hover:underline font-semibold" href="google-ads2.html" style="color: #5f0675;">Conheça o serviço</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="banner-com-texto-centralizado" style="background-image: url('./imagens/consultoria7.png');">
+        <div class="banner-conteudo-sobreposto">
+            <h1>Como funciona?</h1>
+            <p>Você pode contratar apenas a consultoria, apenas a mentoria ou o pacote completo: Consultoria + Mentoria = diagnóstico + plano de ação + acompanhamento.</p>
+            <a class="botao-banner-sobreposto" href="https://wa.me/551142000671?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20os%C3%A2%C2%A0servi%C3%A7os%20da%20Gest%C3%A3o%20Que%20Vende.">Contrate agora!</a>
+        </div>
+    </section>
+
+    <section class="left-image-right-content-banner">
+        <div class="banner-image-wrapper">
+            <img alt="Profissional de marketing analisando dados" src="./imagens/consultoria6.png"/>
+        </div>
+        <div class="banner-content-wrapper">
+            <section class="secao-beneficios">
+                <h2>Para quem é essa solução?</h2>
+            </section>
+            <p>✔ Empresários(as) que estão insatisfeitos com as vendas e resultados atuais;<br/><br/>
+            ✔ Negócios locais ou e-commerces que precisam crescer com base estratégica;<br/><br/>
+            ✔ Gestores(as) de tráfego que ainda não têm segurança para atender clientes e querem crescer com acompanhamento.</p>
+            <a class="banner-button" href="https://wa.me/551142000671?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20os%C3%A2%C2%A0servi%C3%A7os%20da%20Gest%C3%A3o%20Que%20Vende.">Bora crescer juntos?</a>
+        </div>
+    </section>
+
+    <section class="form-contact-section">
+        <div class="form-contact-wrapper">
+            <div class="form-contact-text">
+                <h3>Fale Conosco e Desvende o Potencial do seu Negócio!</h3>
+                <p>
+                    Preencha o formulário ao lado ou entre em contato pelos nossos canais para iniciar uma parceria de sucesso.
+                    Estamos prontos para ajudar sua empresa a alcançar novos patamares.
+                </p>
+                <p>Respondemos em até 24h úteis.</p>
+            </div>
+            <div class="form-contact-fields">
+                <input class="form-contact-input" id="nome" placeholder="Seu nome" type="text"/>
+                <input class="form-contact-input" id="email" placeholder="Seu melhor e-mail" type="email"/>
+                <input class="form-contact-input" id="telefone" placeholder="Seu telefone (com DDD)" type="tel"/>
+                <textarea class="form-contact-input" id="mensagem" placeholder="Sua mensagem (opcional)" rows="5"></textarea>
+                <button class="form-contact-button" id="enviarWhatsapp" type="button">ENVIAR MENSAGEM</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="mt-16">
+        <div class="bg-white text-gray-800 border-t border-gray-200">
+            <div class="max-w-7xl mx-auto px-6 py-10 grid grid-cols-1 md:grid-cols-3 gap-8 items-center text-center md:text-left">
+                <div class="flex justify-center md:justify-start">
+                    <img alt="Logo Gestão Que Vende" class="w-40 h-auto" src="./imagens/logo2.png"></img>
+                </div>
+                <div class="text-sm space-y-1 text-center">
+                    <p class="font-semibold">Seg à Sex, 9h às 18h</p>
+                    <p><i class="fas fa-phone text-pink-300 mr-1"></i> (11) 4200-0671</p>
+                </div>
+                <div class="flex justify-center md:justify-end space-x-4 text-xl">
+                    <div class="flex justify-center space-x-6 text-3xl">
+                        <a class="hover:text-[#4267B2]" href="https://www.facebook.com/profile.php?id=61550490554976" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a class="hover:text-[#E1306C]" href="https://instagram.com/Vaniamello.trafego" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a class="hover:text-[#0077B5]" href="https://www.linkedin.com/in/vania-mello-01bb8627?utm_source=share&amp;utm_campaign=share_via&amp;utm_content=profile&amp;utm_medium=ios_app" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="bg-[#5f0675] text-white py-6 text-center">
+            <p>© 2025 Gestão Que Vende. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const btnEnviarWhatsapp = document.getElementById('enviarWhatsapp');
+
+            if (btnEnviarWhatsapp) {
+                btnEnviarWhatsapp.addEventListener('click', function () {
+                    const nome = document.getElementById('nome').value;
+                    const email = document.getElementById('email').value;
+                    const telefone = document.getElementById('telefone').value;
+                    const mensagem = document.getElementById('mensagem').value;
+
+                    const numeroWhatsApp = '551142000671'; // Seu número real do WhatsApp
+
+                    let textoMensagem = `Olá! Vim através do seu site.`;
+                    textoMensagem += `\n\nNome: ${nome}`;
+                    textoMensagem += `\nE-mail: ${email}`;
+                    textoMensagem += `\nTelefone: ${telefone}`;
+
+                    if (mensagem) {
+                        textoMensagem += `\nMensagem: ${mensagem}`;
+                    }
+
+                    const mensagemCodificada = encodeURIComponent(textoMensagem);
+                    const urlWhatsApp = `https://wa.me/${numeroWhatsApp}?text=${mensagemCodificada}`;
+                    window.open(urlWhatsApp, '_blank');
+                });
+            }
+        });
+    </script>
+</body>
+</html>

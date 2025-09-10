@@ -1,0 +1,2880 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <!-- Google Tag Manager -->
+    <script>
+        (function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-WG4X49RZ');
+    </script>
+    <!-- End Google Tag Manager -->
+    <!-- Google Tag Manager -->
+    <script>
+        (function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-WG4X49RZ');
+    </script>
+    <!-- End Google Tag Manager -->
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>
+        Trafego pago - Gestão Que Vende
+    </title>
+    <link href="./imagens/logo2.png" rel="icon" type="image/png" />
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com">
+    </script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <script defer="" src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js">
+    </script>
+    <style>
+        /* Estilos gerais do body para layout flex */
+        html,
+        body {
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            background-color: #fffbf7;
+        }
+
+        main {
+            flex: 1;
+        }
+
+        /* Estilos Navbar - Adaptados para Gestão Que Vende (Roxo escuro) */
+        nav {
+            background-color: #5f0675;
+            /* Roxo escuro da Gestão Que Vende */
+            padding: 1rem 1.5rem;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            /* Sombra para o cabeçalho */
+        }
+
+        nav a {
+            color: rgb(0, 0, 0);
+            /* Cor dos links da navbar */
+            font-weight: 500;
+            transition: color 0.2s ease-in-out;
+        }
+
+        .navbar a:hover {
+            color: #ffa500;
+            /* Cor de hover padrão dos links da navbar */
+        }
+
+        .navbar .active {
+            font-weight: bold;
+            color: #ffa500;
+        }
+
+        .btn-cta {
+            background-color: #fdbf21;
+            /* Amarelo vibrante para o botão CTA */
+            color: #5f0675;
+            /* Texto roxo escuro no botão CTA */
+            padding: 0.75rem 1.5rem;
+            /* Um pouco maior */
+            border-radius: 4px;
+            /* Cantos levemente arredondados */
+            transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+            font-weight: 600;
+            text-transform: uppercase;
+            /* Maiúsculas */
+            letter-spacing: 0.5px;
+        }
+
+        .btn-cta:hover {
+            background-color: #e0a01a;
+            /* Amarelo um pouco mais escuro no hover */
+            color: #5f0675;
+            /* Mantém a cor do texto no hover */
+        }
+
+        /* Estilos para seções gerais de conteúdo */
+        .content-section {
+            max-width: 1200px;
+            margin: 4rem auto;
+            /* Aumenta o espaçamento entre seções */
+            padding: 2rem;
+
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            /* Alinha itens no centro verticalmente */
+            overflow: hidden;
+            gap: 2rem;
+            /* Espaçamento entre colunas */
+        }
+
+        .content-section.reverse-layout {
+            flex-direction: row-reverse;
+            /* Inverte a ordem para imagem à direita */
+        }
+
+        .content-section .image-column,
+        .content-section .text-column {
+            flex: 1;
+            min-width: 300px;
+            /* Garante que não fiquem muito pequenos */
+        }
+
+        .content-section img {
+            width: 100%;
+            height: auto;
+            border-radius: 4px;
+            /* Pequeno arredondamento nas imagens */
+        }
+
+        .content-section .text-column h2 {
+            font-size: 2.5rem;
+            /* Títulos maiores */
+            color: #1a1a1a;
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+            /* Mais negrito */
+            line-height: 1.2;
+        }
+
+        .content-section .text-column h2 span {
+            color: #fdbf21;
+            /* Destaque em amarelo */
+        }
+
+        .content-section .text-column p {
+            color: #555;
+            line-height: 1.7;
+            margin-bottom: 1rem;
+            font-size: 1.1em;
+        }
+
+        .content-section .text-column ul {
+            list-style: none;
+            /* Remove bullet points padrão */
+            padding: 0;
+            margin-bottom: 1.5rem;
+        }
+
+        .content-section .text-column ul li {
+            position: relative;
+            padding-left: 25px;
+            /* Espaço para o ícone */
+            margin-bottom: 10px;
+            color: #444;
+            font-size: 1.1em;
+        }
+
+        .content-section .text-column ul li::before {
+            content: "\f058";
+            /* Ícone de check do Font Awesome */
+            font-family: "Font Awesome 5 Free";
+            font-weight: 900;
+            color: #25d366;
+            /* Verde para o check */
+            position: absolute;
+            left: 0;
+            top: 2px;
+        }
+
+        .btn-call-to-action {
+            display: inline-block;
+            background-color: #fdbf21;
+            color: #5f0675;
+            padding: 10px;
+            /* Este é o preenchimento que você quer diminuir */
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: background-color 0.3s ease, color 0.3s ease;
+            margin-top: 10px;
+        }
+
+        .btn-call-to-action:hover {
+            background-color: #e0a01a;
+            /* Amarelo mais escuro no hover */
+            color: #5f0675;
+        }
+
+        /* Seção de Banner Principal (Hero) */
+        #hero-banner {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.6)), url('./imagens/ads.png');
+            /* Corrigido */
+            background-size: cover;
+            background-position: center;
+            text-align: center;
+            padding: 8rem 2rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 550px;
+            /* Definindo uma altura mínima para o banner principal */
+            color: white;
+            /* Adicionado para que o texto no banner seja visível */
+        }
+
+        #hero-banner h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+            line-height: 1.1;
+            max-width: 900px;
+        }
+
+        #hero-banner p {
+            font-size: 1.4rem;
+            margin-bottom: 2.5rem;
+            max-width: 800px;
+            line-height: 1.5;
+            font-weight: 300;
+        }
+
+        /* Seção de Banner "ads2.png" */
+        .secondary-banner {
+            background-image: url('./imagens/ads3.png');
+            /* Removido o gradiente escuro */
+            background-size: cover;
+            background-position: center;
+            padding: 5rem 2rem;
+            display: flex;
+            flex-direction: column;
+            /* Manter como coluna para o layout principal */
+            justify-content: center;
+            align-items: flex-start;
+            /* Alinhar itens ao início (esquerda) */
+            min-height: 450px;
+            color: white;
+            text-align: left;
+            /* Alinhar texto à esquerda */
+            position: relative;
+            /* Necessário para posicionar o conteúdo */
+        }
+
+        .secondary-banner .content-wrapper {
+            max-width: 100%;
+            /* Ocupar toda a largura do pai */
+            margin-left: 5%;
+            /* Adicionar um espaçamento da borda esquerda */
+            z-index: 2;
+            /* Garantir que o conteúdo esteja acima da imagem */
+        }
+
+        /* Opcional: para garantir que o texto não "vaze" em telas pequenas */
+        @media (max-width: 768px) {
+            .secondary-banner .content-wrapper {
+                margin-left: 20px;
+                /* Ajuste para telas menores */
+                margin-right: 20px;
+            }
+        }
+
+        .secondary-banner h2 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+            max-width: 700px;
+            /* Limita a largura do título para a esquerda */
+        }
+
+        .secondary-banner p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            max-width: 900px;
+            /* Limita a largura do parágrafo para a esquerda */
+            margin-bottom: 2rem;
+        }
+
+        .secondary-banner .btn-custom {
+            background-color: #fdbf21;
+            color: #5f0675;
+            padding: 0.8rem 1.8rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: background-color 0.3s ease, color 0.3s ease;
+            display: inline-block;
+            /* Para que o padding funcione corretamente */
+            margin-top: 1rem;
+            /* Espaçamento do parágrafo */
+        }
+
+        .secondary-banner .btn-custom:hover {
+            background-color: #e0a01a;
+        }
+
+
+        /* Seção de Módulos / Benefícios */
+        .benefits-section {
+            background-color: #fffbf7;
+            /* Fundo cinza claro */
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+
+        .benefits-section h2 {
+            font-size: 2.8rem;
+            color: #1a1a1a;
+            margin-bottom: 3rem;
+            font-weight: 700;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .benefit-card {
+            background-color: white;
+            padding: 2.5rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            text-align: center;
+            transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .benefit-card .icon {
+            font-size: 3rem;
+            color: #fdbf21;
+            /* Amarelo */
+            margin-bottom: 1.5rem;
+        }
+
+        .benefit-card h3 {
+            font-size: 1.5rem;
+            color: #1a1a1a;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .benefit-card p {
+            font-size: 1rem;
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* Seção de Fundo Roxo (Chamada para Ação) */
+        .purple-call-to-action-section {
+            background-color: #6A329F;
+            /* Seu roxo */
+            color: white;
+            padding: 5rem 2rem;
+            text-align: center;
+        }
+
+        .purple-call-to-action-section h2 {
+            font-size: 2.8em;
+            font-weight: bold;
+            margin-bottom: 2rem;
+            color: #fdbf21;
+            /* Seu amarelo */
+            line-height: 1.2;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .purple-call-to-action-section p {
+            font-size: 1.1em;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto 2rem auto;
+            text-align: center;
+        }
+
+        /* Seção de Formulário */
+        .form-contact-section {
+            background-color: #fffbf7;
+            padding: 4rem 2rem;
+        }
+
+        .form-contact-wrapper {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 3rem;
+            max-width: 1100px;
+            margin: 0 auto;
+            align-items: center;
+            justify-content: center;
+            background-color: #fffbf7;
+
+        }
+
+        .form-contact-text {
+            flex: 1;
+            min-width: 300px;
+            color: #333;
+            text-align: left;
+        }
+
+        .form-contact-text h3 {
+            font-size: 2.5em;
+            color: #1a1a1a;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+        }
+
+        .form-contact-text p {
+            font-size: 1.1em;
+            line-height: 1.6;
+            margin-bottom: 1rem;
+            color: #555;
+        }
+
+        .form-contact-fields {
+            flex: 1;
+            min-width: 350px;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            background-color: #f9f9f9;
+            /* Fundo do formulário */
+            padding: 2.5rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+        }
+
+        .form-contact-input {
+            width: 100%;
+            padding: 1.2rem 1.5rem;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 1em;
+            box-sizing: border-box;
+            color: #333;
+        }
+
+        .form-contact-input::placeholder {
+            color: #888;
+        }
+
+        .form-contact-input:focus {
+            outline: none;
+            border-color: #5f0675;
+            /* Roxo da Gestão Que Vende */
+            box-shadow: 0 0 0 2px rgba(106, 50, 159, 0.2);
+        }
+
+        .form-contact-button {
+            width: 100%;
+            padding: 1.2rem 1.5rem;
+            background-color: #fdbf21;
+            /* Amarelo */
+            color: #5f0675;
+            /* Roxo escuro */
+            border: none;
+            border-radius: 4px;
+            font-size: 1.1em;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s ease, color 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-top: 1rem;
+        }
+
+        .form-contact-button:hover {
+            background-color: #e0a01a;
+            /* Amarelo mais escuro no hover */
+            color: #5f0675;
+        }
+
+        footer a {
+            color: #000000;
+            /* Links em amarelo */
+            transition: color 0.2s;
+        }
+
+        footer a:hover {
+            color: #e0a01a;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        .footer-logo img {
+            height: 80px;
+            /* Altura do logo no footer */
+        }
+
+        .footer-contact-info {
+            text-align: left;
+            /* Alinha à esquerda */
+            line-height: 1.8;
+            font-size: 0.95em;
+        }
+
+        .footer-social-icons {
+            display: flex;
+            gap: 1.5rem;
+            font-size: 1.8rem;
+        }
+
+        .copyright-bar {
+            background-color: #5f0675;
+            /* Fundo ainda mais escuro para o copyright */
+            color: #888;
+            padding: 1rem 2rem;
+            font-size: 0.9em;
+            text-align: center;
+            margin-top: 2rem;
+            /* Espaçamento do conteúdo acima */
+        }
+
+        /* Estilos do Botão Flutuante do WhatsApp */
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 40px;
+            right: 40px;
+            background-color: #25d366;
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.4);
+            z-index: 1000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+
+        .whatsapp-float:hover {
+            background-color: #1DA851;
+            transform: scale(1.05);
+        }
+
+        .whatsapp-float i {
+            color: white;
+        }
+
+        /* Responsividade geral */
+        @media (max-width: 1024px) {
+            #hero-banner h1 {
+                font-size: 3rem;
+            }
+
+            #hero-banner p {
+                font-size: 1.2rem;
+            }
+
+            .content-section .text-column h2 {
+                font-size: 2rem;
+            }
+
+            .benefits-section h2 {
+                font-size: 2.2rem;
+            }
+
+            .secondary-banner h2 {
+                font-size: 2.2rem;
+            }
+
+            .secondary-banner p {
+                font-size: 1rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            nav .max-w-7xl {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            nav ul {
+                /* Remove 'hidden' do Tailwind aqui, Alpine.js vai gerenciar */
+                flex-direction: column;
+                width: 100%;
+                text-align: center;
+            }
+
+            nav ul li {
+                margin: 0.5rem 0;
+            }
+
+            nav .btn-cta {
+                margin-top: 1rem;
+                width: 100%;
+                text-align: center;
+            }
+
+            #hero-banner {
+                padding: 6rem 1.5rem;
+                min-height: 400px;
+            }
+
+            #hero-banner h1 {
+                font-size: 2.5rem;
+            }
+
+            #hero-banner p {
+                font-size: 1rem;
+            }
+
+            .secondary-banner {
+                padding: 3rem 1.5rem;
+                min-height: 350px;
+                /* Manter alinhado à esquerda em mobile */
+                align-items: flex-start;
+                text-align: left;
+            }
+
+            .secondary-banner h2 {
+                font-size: 1.8rem;
+            }
+
+            .secondary-banner p {
+                font-size: 0.9rem;
+            }
+
+            .content-section {
+                flex-direction: column;
+                margin: 2rem auto;
+                padding: 1.5rem;
+                gap: 1.5rem;
+            }
+
+            .content-section.reverse-layout {
+                flex-direction: column;
+                /* Em mobile, sempre em coluna */
+            }
+
+            .content-section .text-column h2 {
+                font-size: 1.8rem;
+            }
+
+            .benefits-section {
+                padding: 3rem 1.5rem;
+            }
+
+            .benefits-section h2 {
+                font-size: 1.8rem;
+            }
+
+            .benefits-grid {
+                grid-template-columns: 1fr;
+                /* Uma coluna em mobile */
+            }
+
+            .purple-call-to-action-section {
+                padding: 3rem 1.5rem;
+            }
+
+            .purple-call-to-action-section h2 {
+                font-size: 2rem;
+            }
+
+            .form-contact-section {
+                padding: 3rem 1.5rem;
+            }
+
+            .form-contact-wrapper {
+                flex-direction: column;
+                gap: 2rem;
+
+            }
+
+            .form-contact-text {
+                text-align: center;
+            }
+
+            .form-contact-text h3 {
+                font-size: 2rem;
+            }
+
+            footer .footer-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .footer-contact-info,
+            .footer-social-icons {
+                text-align: center;
+                justify-content: center;
+            }
+
+            /* Responsividade WhatsApp Float */
+            .whatsapp-float {
+                width: 50px;
+                height: 50px;
+                bottom: 20px;
+                right: 20px;
+                font-size: 25px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            #hero-banner h1 {
+                font-size: 2rem;
+            }
+
+            #hero-banner p {
+                font-size: 0.9rem;
+            }
+
+            .content-section .text-column h2 {
+                font-size: 1.5rem;
+            }
+
+            .benefits-section h2,
+            .purple-call-to-action-section h2,
+            .form-contact-text h3 {
+                font-size: 1.6rem;
+
+            }
+
+            .secondary-banner h2 {
+                font-size: 1.5rem;
+            }
+
+            .secondary-banner p {
+                font-size: 0.8rem;
+            }
+
+            .benefit-card,
+            .form-contact-fields {
+                padding: 1.5rem;
+            }
+
+            .form-contact-input,
+            .form-contact-button {
+                padding: 1rem;
+                font-size: 0.9em;
+            }
+        }
+
+        .container {
+            max-width: 960px;
+            /* Mantenha sua largura máxima */
+            margin: 0 auto;
+            /* Continua centralizando o container em si */
+            padding: 0 15px;
+            /* Mantenha seu padding */
+
+            /* Adicione estas propriedades para centralizar o conteúdo com Flexbox */
+            display: flex;
+            flex-direction: column;
+            /* Organiza os itens em coluna (um abaixo do outro) */
+            align-items: center;
+            /* Centraliza os itens horizontalmente dentro do container Flex */
+            text-align: center;
+            /* Mantenha para compatibilidade e centralizar texto */
+        }
+
+        /* Certifique-se de que o h2 e o p não tenham larguras fixas que os impeçam de centralizar */
+        .purple-call-to-action-section h2,
+        .purple-call-to-action-section p {
+            max-width: 800px;
+            /* Exemplo: limite a largura para que o texto não se estenda demais */
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* O botão já deve centralizar com text-align: center no pai, mas se não, force-o */
+        .btn-call-to-action {
+            display: block;
+            /* Ou inline-block, mas 'block' pode ser mais fácil de centralizar com margin: auto */
+            margin-left: auto;
+            margin-right: auto;
+            margin-top: 1.5rem;
+            /* Seu espaçamento superior original */
+        }
+
+        .benefits-section {
+            padding: 80px 0;
+            background-color: #fffbf7;
+            /* Um cinza claro para o fundo da seção */
+        }
+
+        .benefits-section .container {
+            max-width: 1200px;
+            /* Mais largura para os cards */
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .benefits-grid {
+            display: flex;
+            justify-content: space-around;
+            /* Distribui os cards igualmente */
+            flex-wrap: wrap;
+            /* Permite que os cards quebrem a linha em telas menores */
+            gap: 30px;
+            /* Espaçamento entre os cards */
+        }
+
+        .benefit-card {
+            background-color: white;
+            /* Alterado de var(--blue-accent) para white */
+            border: 1px solid #eee;
+            /* Uma borda mais sutil */
+            border-radius: 15px;
+            /* Cantos arredondados */
+            padding: 30px;
+            text-align: left;
+            flex: 1 1 calc(33% - 40px);
+            /* Ocupa cerca de 1/3 da largura, ajusta para espaçamento */
+            box-sizing: border-box;
+            /* Garante que padding e border não aumentem a largura total */
+            min-width: 280px;
+            /* Largura mínima para o card */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+            /* Sombra suave */
+        }
+
+        .benefit-card img {
+            width: 60px;
+            /* Tamanho dos ícones */
+            height: 60px;
+            margin-bottom: 20px;
+        }
+
+        .benefit-card h3 {
+            color: #5f0675;
+            /* Título roxo */
+            font-size: 1.5em;
+            margin-bottom: 10px;
+        }
+
+        .benefit-card p {
+            color: #666;
+            /* Alterado de var(--light-gray-text) para um cinza */
+            font-size: 1em;
+            line-height: 1.5;
+        }
+
+        /* Responsividade para a seção de benefícios */
+        @media (max-width: 992px) {
+            .benefits-grid {
+                flex-direction: column;
+                /* Coloca os cards em coluna */
+                align-items: center;
+                /* Centraliza os cards */
+            }
+
+            .benefit-card {
+                flex: 1 1 90%;
+                /* Ocupa quase toda a largura */
+            }
+        }
+
+        /* Estilos para o Banner com Imagem à Esquerda e Conteúdo à Direita (AJUSTADO APENAS AQUI) */
+        .left-image-right-content-banner {
+            display: flex;
+            /* Habilita o flexbox */
+            align-items: center;
+            /* Alinha os itens verticalmente ao centro */
+            justify-content: center;
+            /* Centraliza o conteúdo se houver espaço */
+            padding: 2rem 0rem;
+            /* Espaçamento interno */
+            gap: 5rem;
+            /* Espaço entre a imagem e o texto */
+            max-width: 1600px;
+            margin: 1rem;
+            background-color: #fffbf7;
+            /* Adicionado background-color: #fffbf7; */
+        }
+
+        .left-image-right-content-banner .banner-image-wrapper {
+            flex: 1;
+            /* Ocupa o espaço disponível */
+            min-width: 00px;
+            /* Considere ajustar este min-width também se a imagem parecer muito pequena em certas resoluções */
+            /* Garante uma largura mínima para a imagem */
+            text-align: center;
+            /* Centraliza a imagem se ela for menor que o container */
+
+        }
+
+        .left-image-right-content-banner .banner-image-wrapper img {
+            margin-right: 0;
+            margin-left: 1rem;
+            max-width: 800px;
+            margin-top: -100px;
+
+            /* Para manter a proporção da imagem */
+        }
+
+        .left-image-right-content-banner .banner-content-wrapper {
+            flex: 10px;
+            /* Ocupa o espaço disponível */
+            min-width: 30px;
+            /* Garante uma largura mínima para o conteúdo */
+            text-align: left;
+            /* Alinha o texto à esquerda */
+            margin-left: 100px;
+            margin-top: -140px;
+        }
+
+        .left-image-right-content-banner h2 {
+            font-size: 2.5rem;
+            font-weight: 500;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+            color: #000000;
+            /* Corrigido para uma cor escura para melhor legibilidade no fundo branco */
+        }
+
+        .left-image-right-content-banner p {
+            font-size: 1.1em;
+            line-height: 1.7;
+            margin-bottom: 2rem;
+            color: #000000;
+            /* Corrigido para uma cor escura */
+        }
+
+        .left-image-right-content-banner .banner-button {
+            display: inline-block;
+            background-color: #fdbf21;
+            color: #000000;
+            padding: 0.75rem 1.5rem;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            border: none;
+            cursor: pointer;
+        }
+
+        .left-image-right-content-banner .banner-button:hover {
+            background-color: #e0a01a;
+            transform: translateY(-2px);
+        }
+
+        /* Media queries para o banner de imagem e texto */
+        @media (max-width: 768px) {
+            .left-image-right-content-banner {
+                flex-direction: column;
+                /* Empilha em telas menores */
+                padding: 3rem 1.5rem;
+                gap: 2rem;
+            }
+
+
+            .left-image-right-content-banner .banner-content-wrapper {
+                text-align: center;
+                /* Centraliza o texto em mobile */
+            }
+
+            .left-image-right-content-banner h2 {
+                font-size: 2rem;
+            }
+
+            .left-image-right-content-banner p {
+                font-size: 1em;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .left-image-right-content-banner h2 {
+                font-size: 1.6rem;
+            }
+        }
+
+
+        .faceads-section {
+            background-color: #5f0675;
+            /* Cor de fundo roxa escura (mantida conforme seu CSS atual) */
+            padding: 3rem 2rem;
+            display: flex;
+            justify-content: center;
+
+            gap: 1rem;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .faceads-text-content {
+            max-width: 45%;
+            color: white;
+        }
+
+        .faceads-text-content h2 {
+            font-size: 2.8rem;
+            color: #FDBF21;
+            /* Cor do título alterada para amarelo */
+            margin-bottom: 1.5rem;
+        }
+
+        .faceads-text-content h2 span {
+            color: #FDBF21;
+        }
+
+        .faceads-text-content p {
+            font-size: 1rem;
+            line-height: 1.7;
+            margin-bottom: 1rem;
+        }
+
+        .faceads-accordion-container {
+            max-width: 35%;
+            /* Largura máxima do acordeão reduzida */
+            width: 50%;
+        }
+
+        .accordion-item {
+            margin-bottom: 15px;
+            /* Espaço entre os itens do acordeão reduzido */
+        }
+
+        .accordion-header {
+            background-color: #ffffff;
+            /* Cor de fundo branca */
+            color: rgb(0, 0, 0);
+            /* Cor do texto preta */
+            padding: 1.5rem 2rem;
+            cursor: pointer;
+            border-radius: 0.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background-color 0.3s ease;
+        }
+
+        .accordion-header:hover {
+            background-color: #ffa500;
+            /* Mantida a cor roxa mais escura no hover */
+        }
+
+        .accordion-header.active {
+            border-bottom-left-radius: 0;
+            border-bottom-right-radius: 0;
+        }
+
+        .arrow-icon {
+            transition: transform 0.3s ease;
+        }
+
+        .accordion-header.active .arrow-icon {
+            transform: rotate(180deg);
+        }
+
+        .accordion-content {
+            background-color: white;
+            color: #333;
+            padding: 1.5rem 2rem;
+            border-bottom-left-radius: 0.5rem;
+            border-bottom-right-radius: 0.5rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            margin-top: -1px;
+        }
+
+        .accordion-content-body p {
+            margin-bottom: 1rem;
+            line-height: 1.6;
+        }
+
+        .accordion-content-body ul {
+            list-style-type: disc;
+            margin-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .accordion-content-body ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        .accordion-content-body strong {
+            color: #5f0675;
+        }
+
+        /* Responsividade para a seção Face Ads */
+        @media (max-width: 992px) {
+            .faceads-section {
+                flex-direction: column;
+                align-items: center;
+                gap: 2rem;
+                padding: 3rem 1.5rem;
+            }
+
+            .faceads-text-content {
+                max-width: 100%;
+                min-width: unset;
+                text-align: center;
+            }
+
+            .faceads-text-content h2 {
+                font-size: 2rem;
+            }
+
+            .faceads-accordion-container {
+                min-width: unset;
+                width: 100%;
+            }
+
+            .accordion-header {
+                font-size: 1.1rem;
+                padding: 1rem 1.5rem;
+            }
+
+            .accordion-content-body {
+                padding: 1.5rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .faceads-text-content h2 {
+                font-size: 1.6rem;
+            }
+
+            .accordion-header {
+                font-size: 1rem;
+                padding: 0.8rem 1rem;
+            }
+
+            .accordion-content-body {
+                font-size: 0.9em;
+                padding: 1rem;
+            }
+        }
+
+        .left-image-right-content-banner.reverse-layout {
+            flex-direction: row-reverse;
+            /* Inverte a ordem dos itens para imagem à direita */
+        }
+
+        .left-image-right-content-banner.reverse-layout .banner-image-wrapper {
+            margin-right: 0;
+            margin-left: 1rem;
+            max-width: 600px;
+            /* Defina a largura máxima desejada (ex: 400px, 30%, etc.) */
+            width: auto;
+            /* Para manter a proporção da imagem */
+        }
+
+        /* Responsividade para a nova seção (vai se comportar como a anterior em telas pequenas) */
+        @media (max-width: 992px) {
+            .left-image-right-content-banner.reverse-layout {
+                flex-direction: column;
+                /* Em telas pequenas, volta a ser coluna para ambas as seções */
+            }
+
+            .left-image-right-content-banner.reverse-layout .banner-image-wrapper {
+                margin-left: 0;
+                /* Remove margem extra em mobile */
+                margin-bottom: 2rem;
+                /* Adiciona espaço abaixo da imagem em mobile */
+            }
+        }
+
+        .how-publinet-works-section {
+            background-color: #fffbf7;
+            /* Fundo claro para combinar com a imagem */
+            padding: 5rem 2rem;
+            text-align: center;
+            /* Centraliza o texto e o fluxo */
+            color: #333;
+        }
+
+        .how-publinet-works-section h2 {
+            font-size: 2.5rem;
+            color: #5f0675;
+            /* Cor azul para o título */
+            margin-bottom: 2rem;
+        }
+
+        .how-publinet-works-section p {
+            max-width: 900px;
+            /* Limita a largura do parágrafo */
+            margin: 0 auto 1.5rem auto;
+            /* Centraliza e adiciona margem inferior */
+            line-height: 1.7;
+            font-size: 1.1rem;
+        }
+
+        .process-flow {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            /* Permite quebrar linha em telas menores */
+            margin-top: 3rem;
+            gap: 1.5rem;
+            /* Espaçamento entre os itens e as setas */
+        }
+
+        .process-step {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .step-number {
+            background-color: #5f0675;
+            /* Cor azul para o círculo do número */
+            color: white;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        }
+
+        .step-text {
+            font-size: 1rem;
+            font-weight: bold;
+            color: #333;
+            margin: 0;
+            /* Remove margem padrão do parágrafo */
+        }
+
+        .arrow-separator {
+            font-size: 1.5rem;
+            color: #5f0675;
+            /* Cor da seta */
+            margin: 0 1rem;
+            /* Espaçamento da seta */
+        }
+
+        /* Responsividade para a seção de processo */
+        @media (max-width: 768px) {
+            .how-publinet-works-section h2 {
+                font-size: 2rem;
+            }
+
+            .how-publinet-works-section p {
+                font-size: 1rem;
+            }
+
+            .process-flow {
+                flex-direction: column;
+                /* Em telas menores, os itens ficam em coluna */
+                gap: 1rem;
+                /* Espaçamento menor entre os itens */
+            }
+
+            .arrow-separator {
+                transform: rotate(90deg);
+                /* Gira a seta para baixo em mobile */
+                margin: 0.5rem 0;
+                /* Ajusta a margem para a seta vertical */
+            }
+        }
+
+        @media (max-width: 480px) {
+            .how-publinet-works-section h2 {
+                font-size: 1.8rem;
+            }
+
+            .step-number {
+                width: 40px;
+                height: 40px;
+                font-size: 1.2rem;
+            }
+
+            .step-text {
+                font-size: 0.9rem;
+            }
+        }
+
+
+        /* --- ESTILOS DO CONTÊINER DO FORMULÁRIO (NOVO ESTILO) --- */
+        .formulario-container {
+            width: 100%;
+            max-width: 450px;
+            padding: 30px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        /* --- ESTILOS DOS CAMPOS DO FORMULÁRIO (NOVO ESTILO) --- */
+        .form-grupo {
+            margin-bottom: 20px;
+        }
+
+        .form-campo {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            background-color: #fff;
+            font-size: 16px;
+            box-sizing: border-box;
+            transition: border-color 0.3s;
+        }
+
+        .form-campo:focus {
+            border-color: #f2c73f;
+            outline: none;
+        }
+
+        textarea.form-campo {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        /* --- ESTILOS DO BOTÃO (NOVO ESTILO) --- */
+        .botao-enviar {
+            width: 100%;
+            padding: 15px 20px;
+            background-color: #f2c73f;
+            color: #3b3b3b;
+            font-weight: bold;
+            font-size: 16px;
+            text-transform: uppercase;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .botao-enviar:hover {
+            background-color: #ffda5a;
+        }
+
+        /* Estilos da Seção Principal */
+        .servicos-detalhados-section {
+            padding: 60px 20px;
+            /* Espaçamento interno */
+            text-align: center;
+            /* Centraliza o grid */
+            background-color: #f8f8f8;
+            /* Fundo da seção, igual ao corpo */
+        }
+
+        /* Estilos da Grade (Grid) dos Cards */
+        .servicos-detalhados-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            /* 3 colunas em telas maiores, ajusta para menores */
+            gap: 20px;
+            /* Espaçamento entre os cards, ajustado para o print */
+            max-width: 1000px;
+            /* Largura máxima da grade, ajustado para o print */
+            margin: 0 auto;
+            /* Centraliza a grade */
+        }
+
+        /* Estilos de Cada Card de Serviço */
+        .servico-card {
+            background-color: #fff;
+            /* Fundo branco para o card */
+            border-radius: 8px;
+            /* Cantos arredondados, como no print */
+            padding: 25px;
+            /* Padding interno do card, ajustado para o print */
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+            /* Sombra suave e mais discreta, como no print */
+            text-align: left;
+            /* Alinhamento do texto */
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            align-items: flex-start;
+        }
+
+        /* Estilos do Ícone no Card */
+        .servico-icon-container {
+            width: 50px;
+            /* Tamanho do container do ícone */
+            height: 50px;
+            border-radius: 6px;
+            /* Cantos levemente arredondados, como no print */
+            background-color: #fdbf21;
+            /* Cor amarela do container dos ícones, como no print */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 20px;
+            /* Espaço abaixo do ícone */
+        }
+
+        .servico-icon-container svg {
+            width: 28px;
+            /* Tamanho do SVG dentro do container */
+            height: 28px;
+            fill: #7c4c9f;
+            /* Cor do ícone (roxo, como no print) */
+        }
+
+        .servico-card h3 {
+            font-size: 1.3em;
+            /* Tamanho do título do card, ajustado para o print */
+            color: #7c4c9f;
+            /* Cor roxa do título, como no print */
+            margin: 0 0 10px 0;
+            /* Margem abaixo do título */
+            font-weight: 600;
+            /* Negrito médio */
+        }
+
+        .servico-card p {
+            font-size: 0.95em;
+            /* Tamanho do texto de descrição */
+            color: #666;
+            /* Cor do texto de descrição, um pouco mais escuro que o padrão */
+            margin: 0;
+            /* Remove margem padrão do parágrafo */
+        }
+
+        /* Responsividade para telas menores */
+        @media (max-width: 768px) {
+            .servicos-detalhados-grid {
+                grid-template-columns: 1fr;
+                /* Uma coluna em telas menores */
+                padding: 0 15px;
+            }
+
+            .servico-card {
+                padding: 20px;
+            }
+        }
+
+        /* Estilos para o contêiner do banner */
+        .banner-section {
+            position: relative;
+            /* Essencial para posicionar o conteúdo filho */
+            display: flex;
+            /* Usamos flexbox para centralizar o conteúdo */
+            justify-content: center;
+            /* Centraliza horizontalmente */
+            align-items: center;
+            /* Centraliza verticalmente */
+            color: #000000;
+            /* Cor do texto (branco) */
+            text-align: center;
+            /* Alinha o texto e o botão dentro do contêiner */
+            /* A altura e o background-image já estão no HTML inline, mas você pode movê-los para cá se preferir */
+            /* height: 650px; */
+            /* background-size: cover; */
+            /* background-position: center; */
+            /* background-image: url('./imagens/ads.png'); */
+        }
+
+        /* Estilos para o conteúdo de texto e botão */
+        .banner-content {
+            max-width: 900px;
+            /* Limita a largura do texto para melhor legibilidade */
+            padding: 20px;
+            /* Espaçamento interno */
+        }
+
+        .banner-title {
+            font-size: 3.5rem;
+            /* Tamanho do título principal (ajuste conforme necessário) */
+            font-weight: 700;
+            /* Negrito */
+            margin-bottom: 20px;
+            /* Espaço abaixo do título */
+            line-height: 1.2;
+            /* Espaçamento entre as linhas do título */
+        }
+
+        .banner-subtitle {
+            font-size: 1.0rem;
+            /* Tamanho do subtítulo (ajuste conforme necessário) */
+            font-weight: 400;
+            /* Peso da fonte normal */
+            line-height: 1.5;
+            /* Espaçamento entre as linhas do subtítulo */
+            margin-bottom: 30px;
+            /* Espaço abaixo do subtítulo para o botão */
+        }
+
+        /* Estilos para o contêiner do banner (inalterado) */
+        .banner-section {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #ffffff;
+            text-align: center;
+            /* height: 650px; etc. */
+        }
+
+        /* Estilos para o conteúdo de texto e botão (inalterado) */
+        .banner-content {
+            max-width: 900px;
+            padding: 20px;
+        }
+
+        .banner-title {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .banner-subtitle {
+            font-size: 1.8rem;
+            font-weight: 400;
+            line-height: 1.5;
+            /* Remova a margin-bottom daqui se estiver presente, para o margin-top do botão controlar o espaçamento */
+            /* margin-bottom: Xpx; */
+        }
+
+        /* Estilos GERAIS para qualquer botão com a classe .banner-button */
+        .banner-button {
+            display: inline-block;
+            background-color: #5f0675;
+            /* Usei o amarelo padrão dos seus exemplos. Se quiser o roxo, mude para #5f0675; */
+            color: #F7B500;
+            /* Cor do texto do botão (azul escuro). Se for roxo, use #fdbf21; */
+            padding: 15px 30px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-size: 1.1em;
+            font-weight: 600;
+            transition: background-color 0.3s ease;
+            /* REMOVA o margin-top daqui, se estiver presente */
+            /* margin-top: Xpx; <-- REMOVA ISSO */
+        }
+
+        .banner-button:hover {
+            background-color: #E0A400;
+            /* Cor de fundo do botão no hover (se for amarelo) */
+            /* Se for roxo, pode ser um roxo mais claro ou escuro no hover, ex: #7a0a99; */
+        }
+
+        /* NOVA CLASSE: Estilos APENAS para o botão "Quero alavancar" */
+        .banner-button-alavancar {
+            margin-top: 380px;
+            /* <--- Adicione ou ajuste ESTA linha para o espaçamento desejado */
+        }
+
+        /* Media Queries para Responsividade (inalterado, mas verifique se os tamanhos ainda fazem sentido) */
+        @media (max-width: 1024px) {
+            .banner-title {
+                font-size: 2.8rem;
+            }
+
+            .banner-subtitle {
+                font-size: 1.5rem;
+            }
+
+            .banner-button {
+                /* Aplica-se a todos os .banner-button, incluindo o .banner-button-alavancar */
+                padding: 12px 25px;
+                font-size: 1em;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .banner-title {
+                font-size: 2.2rem;
+            }
+
+            .banner-subtitle {
+                font-size: 1.3rem;
+                /* margin-bottom: 20px; <--- Ajuste se necessário após remover do .banner-subtitle geral */
+            }
+
+            .banner-section {
+                height: 500px;
+            }
+
+            .banner-button {
+                /* Aplica-se a todos os .banner-button, incluindo o .banner-button-alavancar */
+                padding: 10px 20px;
+                font-size: 0.9em;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .banner-title {
+                font-size: 1.8rem;
+            }
+
+            .banner-subtitle {
+                font-size: 1.1rem;
+            }
+
+            .banner-content {
+                padding: 15px;
+            }
+
+            .banner-section {
+                height: 400px;
+            }
+        }
+
+        .py-16.px-6.bg-white {
+            background-color: #fffbf7;
+        }
+
+        #contato-section {
+            background-color: #fffbf7;
+        }
+    </style>
+</head>
+
+<body class="bg-white text-gray-800">
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+        <iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-WG4X49RZ"
+            style="display:none;visibility:hidden" width="0">
+        </iframe>
+    </noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+        <iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-WG4X49RZ"
+            style="display:none;visibility:hidden" width="0">
+        </iframe>
+    </noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <nav class="navbar text-white px-6 py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <a href="index.html">
+                <img alt="Logo Gestão Que Vende" class="h-16 md:h-20" src="./imagens/logo.png" />
+            </a>
+            <button @click="open = !open" class="text-white lg:hidden focus:outline-none">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewbox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path d="M4 6h16M4 12h16m-4 6h4" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+                    </path>
+                </svg>
+            </button>
+            <ul class="flex space-x-8 lg:flex hidden items-center" id="navbar-links" x-data="{ openDropdown: false }">
+                <li>
+                    <a class="hover:text-[#fdbf21]" href="index.html">
+                        Home
+                    </a>
+                </li>
+                <li>
+                    <a class="hover:text-[#fdbf21]" href="quem-somos.html">
+                        Quem Somos
+                    </a>
+                </li>
+                <li>
+                    <a class="hover:text-[#fdbf21]" href="contato.html">
+                        Contato
+                    </a>
+                </li>
+                <li>
+                    <a class="hover:text-[#fdbf21]" href="automacao.html">
+                        Agente IA
+                    </a>
+                </li>
+                <li class="relative group">
+                    <a @click.prevent="openDropdown = !openDropdown" class="hover:text-[#fdbf21]" href="servicos.html">
+                        Serviços
+                        <i class="fas fa-caret-down ml-1">
+                        </i>
+                    </a>
+                    <div @click.away="openDropdown = false"
+                        class="absolute top-full left-0 mt-2 bg-white text-[#3b077d] rounded-lg shadow-lg w-56 origin-top transition-all duration-200 z-50"
+                        x-show="openDropdown" x-transition:enter="transition ease-out duration-200"
+                        x-transition:enter-end="opacity-100 transform scale-y-100"
+                        x-transition:enter-start="opacity-0 transform scale-y-0"
+                        x-transition:leave="transition ease-in duration-150"
+                        x-transition:leave-end="opacity-0 transform scale-y-0"
+                        x-transition:leave-start="opacity-100 transform scale-y-100">
+                        <a class="block px-4 py-2 hover:bg-gray-100" href="automacao.html">
+                            Agente IA
+                        </a>
+                        <a class="block px-4 py-2 hover:bg-gray-100" href="consultoria.html">
+                            Consultoria
+                        </a>
+                        <a class="block px-4 py-2 hover:bg-gray-100" href="google-ads2.html">
+                            Google Ads
+                        </a>
+                        <a class="block px-4 py-2 hover:bg-gray-100" href="google-ads2.html">
+                            Google Meu Negócio
+                        </a>
+                        <a class="block px-4 py-2 hover:bg-gray-100" href="google-ads2.html">
+                            Linkedin ads
+                        </a>
+                        <a class="block px-4 py-2 hover:bg-gray-100" href="google-ads2.html">
+                            Meta Ads
+                        </a>
+                        <a class="block px-4 py-2 hover:bg-gray-100" href="google-ads2.html">
+                            TikTok Ads
+                        </a>
+                        <a class="block px-4 py-2 hover:bg-gray-100" href="google-ads2.html">
+                            YouTube Ads
+                        </a>
+                    </div>
+                </li>
+            </ul>
+            <a class="bg-[#ffa500] text-[#3b077d] font-semibold py-2 px-4 rounded hover:bg-[#fdbf21] transition"
+                href="#contato">
+                Fale Conosco
+            </a>
+        </div>
+    </nav>
+    <main>
+        <section class="banner-section w-full h-[650px] bg-cover bg-center"
+            style="background-image: url('./imagens/ads.png');">
+            <a class="banner-button banner-button-alavancar"
+                href="https://wa.me/551142000671?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os%20da%20Gest%C3%A3o%20Que%20Vende."">
+     Quero alavancar
+    </a>
+   </section>
+   <section class=" benefits-section">
+                <div class="container">
+                    <div class="benefits-grid">
+                        <div class="benefit-card">
+                            <img alt="Ícone de Performance" src="./imagens/grafico.png" />
+                            <h3>
+                                Ganhe Performance
+                            </h3>
+                            <p>
+                                Eleve a performance da sua empresa com o Google Ads.
+                            </p>
+                        </div>
+                        <div class="benefit-card">
+                            <img alt="Ícone de Estratégia Individual" src="./imagens/estrategia.png" />
+                            <h3>
+                                Estratégia Individual
+                            </h3>
+                            <p>
+                                Obtenha estratégias personalizadas para sua empresa.
+                            </p>
+                        </div>
+                        <div class="benefit-card">
+                            <img alt="Ícone de Leads Qualificados" src="./imagens/leads.png" />
+                            <h3>
+                                Leads qualificados
+                            </h3>
+                            <p>
+                                Alcance leads qualificados para melhorar as vendas da sua empresa.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+        </section>
+        <section class="secondary-banner">
+            <div class="content-wrapper">
+                <h2>
+                    Qual é a diferença entre o tráfego pago e o orgânico?
+                </h2>
+                <p>
+                    Junto ao tráfego pago, que trabalha com mídias pagas, há o tráfego orgânico. Basicamente, ele é mais
+                    conhecido por ser uma “fonte gratuita” de aquisição. No entanto, nesse sentido, há um gasto para
+                    produzir artigos e outros materiais, por exemplo. E, muitas vezes, isso chega a ser bem mais caro.
+                </p>
+                <p>
+                    Enquanto o tráfego pago tem um investimento puramente financeiro, o investimento para uma estratégia
+                    orgânica se relaciona muito mais com o tempo e a dedicação para isso. Por exemplo, elaborar
+                    conteúdos
+                    com mais de 2000 palavras não é nada simples. Além disso, os resultados orgânicos demoram mais para
+                    aparecer.
+                </p>
+                <p>
+                    Já o tráfego pago pode trazer resultados imediatos e não exige um conhecimento mais técnico. Mas
+                    isso
+                    também não é algo fácil, ainda que o lado bom do tráfego pago seja a possibilidade de gerar
+                    resultados
+                    na mesma semana em que é investido.
+                </p>
+                <a class="btn-custom"
+                    href="https://wa.me/551142000671?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os%20da%20Gest%C3%A3o%20Que%20Vende.">
+                    Fale com um especialista
+                </a>
+            </div>
+        </section>
+        <a class="whatsapp-float"
+            href="https://wa.me/551142000671?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20os%C3%A2%C2%A0servi%C3%A7os%20da%20Gest%C3%A3o%20Que%20Vende."
+            target="_blank">
+            <i class="fab fa-whatsapp">
+            </i>
+        </a>
+        <section class="benefits-section">
+            <h2>
+                Por que investir em Tráfego Pago com a
+                <span>
+                    Gestão Que Vende
+                </span>
+                ?
+            </h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="icon">
+                        <i class="fas fa-chart-line">
+                        </i>
+                    </div>
+                    <h3>
+                        Resultados Rápidos
+                    </h3>
+                    <p>
+                        Ao contrário do tráfego orgânico, o tráfego pago oferece resultados visíveis em um curto espaço
+                        de tempo, ideal para quem busca crescimento acelerado.
+                    </p>
+                </div>
+                <div class="benefit-card">
+                    <div class="icon">
+                        <i class="fas fa-bullseye">
+                        </i>
+                    </div>
+                    <h3>
+                        Segmentação Precisa
+                    </h3>
+                    <p>
+                        Atinja seu público-alvo com exatidão, focando em dados demográficos, interesses, comportamentos
+                        e
+                        muito mais, otimizando seu investimento.
+                    </p>
+                </div>
+                <div class="benefit-card">
+                    <div class="icon">
+                        <i class="fas fa-wallet">
+                        </i>
+                    </div>
+                    <h3>
+                        Controle de Orçamento
+                    </h3>
+                    <p>
+                        Você define o quanto quer investir, tendo total controle sobre seus gastos e maximizando o
+                        retorno sobre o investimento (ROI).
+                    </p>
+                </div>
+                <div class="benefit-card">
+                    <div class="icon">
+                        <i class="fas fa-eye">
+                        </i>
+                    </div>
+                    <h3>
+                        Maior Visibilidade
+                    </h3>
+                    <p>
+                        Coloque sua marca em destaque nos resultados de busca e nas redes sociais, alcançando milhares
+                        de
+                        pessoas que ainda não conhecem seu negócio.
+                    </p>
+                </div>
+                <div class="benefit-card">
+                    <div class="icon">
+                        <i class="fas fa-sync-alt">
+                        </i>
+                    </div>
+                    <h3>
+                        Otimização Contínua
+                    </h3>
+                    <p>
+                        Monitoramos e ajustamos suas campanhas constantemente para garantir o melhor desempenho e as
+                        melhores taxas de conversão.
+                    </p>
+                </div>
+                <div class="benefit-card">
+                    <div class="icon">
+                        <i class="fas fa-handshake">
+                        </i>
+                    </div>
+                    <h3>
+                        Parceria Estratégica
+                    </h3>
+                    <p>
+                        Não somos apenas uma agência, somos seus parceiros no sucesso. Trabalhamos lado a lado para
+                        alcançar seus objetivos de vendas.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <section class="left-image-right-content-banner">
+            <div class="banner-image-wrapper">
+                <img alt="Profissional de marketing analisando dados" src="./imagens/GQV.png" />
+            </div>
+            <div class="banner-content-wrapper">
+                <h2>
+                    Por que contratar uma agência de marketing digital para administrar as campanhas de Google Ads da
+                    minha empresa?
+                </h2>
+                <p>
+                    Atualmente, o atendimento do Google é muito bom. No entanto, o que se percebe também é que os
+                    atendentes do Google visam sempre a venda de cliques sem conhecer realmente os negócios de uma
+                    determinada empresa. Além disso, muitos deles querem ensinar o cliente a configurar as campanhas (e
+                    fazem isso muito bem, por sinal).
+                </p>
+                <p>
+                    No entanto, é importante saber que gerenciar uma campanha de Google Ads é algo complexo e demanda
+                    tempo, treinamento e funcionários para cuidar da campanha todos os dias. Normalmente, isso gera mais
+                    tentativas e erros, gasto de tempo em treinamentos e encargos trabalhistas (contratar alguém só para
+                    fazer isso).
+                </p>
+                <p>
+                    <span>
+                        Sua empresa precisa faturar agora, e não há tempo para esperar ou errar. Está aí um bom motivo
+                        para você terceirizar o serviço de campanhas de Google Ads com uma agência de marketing
+                        digital.
+                    </span>
+                </p>
+                <a class="banner-button"
+                    href="https://wa.me/551142000671?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20os%C3%A2%C2%A0servi%C3%A7os%20da%20Gest%C3%A3o%20Que%20Vende.">
+                    Fale com um especialista
+                </a>
+            </div>
+        </section>
+        <section class="faceads-section">
+            <div class="faceads-text-content">
+                <h2>
+                    Meta Ads
+                </h2>
+                <p>
+                    Aproveitar ao máximo tudo o que o Meta Ads pode oferecer vem se tornando uma etapa quase que
+                    obrigatória em qualquer estratégia de mídia social. Portanto, se você deseja que suas postagens
+                    possam ser vistas pelo público nas redes sociais, é muito provável que você precise pagar para que o
+                    alcance dos anúncios seja melhorado.
+                </p>
+                <p>
+                    A mídia paga em redes sociais é, sem dúvidas, uma das formas mais eficientes e imediatas de alcançar
+                    e impactar sua audiência. Por isso, é importante entender o que é o Meta Ads e o quão bem essa
+                    ferramenta funciona para os objetivos da sua empresa.
+                </p>
+            </div>
+            <div class="faceads-accordion-container">
+                <div class="accordion-item" x-data="{ isOpen: false }">
+                    <div :class="{ 'active': isOpen }" @click="isOpen = !isOpen" class="accordion-header">
+                        <span>
+                            O que é o Meta Ads?
+                        </span>
+                        <i :class="{ 'fa-chevron-up': isOpen }" class="fas fa-chevron-down arrow-icon">
+                        </i>
+                    </div>
+                    <div class="accordion-content" x-show="isOpen" x-transition:enter="transition ease-out duration-300"
+                        x-transition:enter-end="opacity-100 max-height-500"
+                        x-transition:enter-start="opacity-0 max-height-0"
+                        x-transition:leave="transition ease-in duration-300"
+                        x-transition:leave-end="opacity-0 max-height-0"
+                        x-transition:leave-start="opacity-100 max-height-500">
+                        <div class="accordion-content-header">
+                        </div>
+                        <div class="accordion-content-body">
+                            <p>
+                                Trabalhar com o anúncio de produtos na era digital é muito simples, e ferramentas como o
+                                Meta Ads conseguem facilitar a divulgação de uma determinada marca. O Meta Ads, também
+                                conhecido como Facebook Ads é um sistema de anúncios remunerados do Facebook. Essa
+                                plataforma permite a segmentação de anúncios de diferentes maneiras, cruzando
+                                localização, idades, gêneros, interesses, entre outros parâmetros.
+                            </p>
+                            <p>
+                                Atualmente, essa plataforma é do grupo Meta, que engloba os diferentes formatos de
+                                anúncio nos veículos do grupo, que inclui o próprio Facebook, o Messenger, o Instagram e
+                                até anúncios que podem levar para uma conversa no WhatsApp, por exemplo. Por isso, se o
+                                seu objetivo é trabalhar com os usuários das redes sociais, o Meta Ads é a melhor
+                                alternativa para direcionar seus anúncios para as pessoas certas.
+                            </p>
+                            <p>
+                                Além disso, essa plataforma permite o teste de anúncios e mensurar os resultados
+                                obtidos,
+                                algo que é de grande importância para ter certeza da eficácia de uma campanha de
+                                marketing digital. É por conta disso que esse serviço se destaca pela possibilidade de
+                                personalizar cada anúncio.
+                            </p>
+                            <p>
+                                No entanto, a efetividade de um anúncio feito nessa plataforma irá depender totalmente
+                                da
+                                combinação entre o investimento, a segmentação de público, o prazo de veiculação do
+                                anúncio e o formato escolhido para essa publicidade. Tudo isso são variáveis e pensados
+                                de acordo com a estratégia escolhida para a campanha.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item" x-data="{ isOpen: false }">
+                    <div :class="{ 'active': isOpen }" @click="isOpen = !isOpen" class="accordion-header">
+                        <span>
+                            Por que investir no Meta Ads?
+                        </span>
+                        <i :class="{ 'fa-chevron-up': isOpen }" class="fas fa-chevron-down arrow-icon">
+                        </i>
+                    </div>
+                    <div class="accordion-content" x-show="isOpen" x-transition:enter="transition ease-out duration-300"
+                        x-transition:enter-end="opacity-100 max-height-500"
+                        x-transition:enter-start="opacity-0 max-height-0"
+                        x-transition:leave="transition ease-in duration-300"
+                        x-transition:leave-end="opacity-0 max-height-0"
+                        x-transition:leave-start="opacity-100 max-height-500">
+                        <div class="accordion-content-header">
+                        </div>
+                        <div class="accordion-content-body">
+                            <p>
+                                Ao longo de suas estratégias de marketing digital, você já deve ter ouvido falar que não
+                                é importante investir no Facebook Ads. Esse tipo de conselho mais generalista deve ser
+                                desconsiderado, já que é fundamental levar essa ferramenta em prol de suas estratégias e
+                                objetivo.
+                            </p>
+                            <p>
+                                Pensando nisso, todo o trabalho feito com o Meta Ads é algo muito rentável a partir do
+                                momento em que a estratégia traçada condiz com o público e com os objetivos do negócio.
+                                Dessa forma, a plataforma atua de maneira integrada com as outras ações que já são
+                                executadas pela equipe.
+                            </p>
+                            <p>
+                                É importante destacar que o Meta Ads é uma das mídias pagas mais eficientes do mercado.
+                                Além da grande quantidade de usuários da rede, as campanhas podem se apresentar em
+                                diferentes formatos, não se limitando somente aos textos. Ainda, o poder de segmentação
+                                da ferramenta é enorme, e é possível detalhar qual o perfil do público que você deseja
+                                alcançar.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-16 px-6 bg-white">
+            <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div class="bg-gray-50 p-8 rounded-lg shadow-md">
+                    <h3 class="text-3xl font-bold text-[#6B21A8] mb-4 flex items-center">
+                        <span class="section-title-emoji">
+                            📍
+                        </span>
+                        Geração de Visitas à Loja
+                    </h3>
+                    <p class="text-gray-700 leading-relaxed mb-4">
+                        Que tal levar o usuário até seu estabelecimento, depois de impactá-lo com campanhas no Facebook?
+                    </p>
+                    <p class="text-gray-700 leading-relaxed mb-4">
+                        Os anúncios relevantes devem ser baseados em localização para as pessoas que estão próximas de
+                        todas as suas lojas.
+                    </p>
+                    <p class="text-gray-700 leading-relaxed mb-6">
+                        Opções avançadas de botões de chamada para ação permitem que as pessoas interajam com a empresa
+                        diretamente do Feed de Notícias delas. Elas podem obter o endereço e ligar ou enviar uma
+                        mensagem para a empresa diretamente do seu anúncio.
+                    </p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-lg shadow-md">
+                    <h3 class="text-3xl font-bold text-[#6B21A8] mb-4 flex items-center">
+                        <span class="section-title-emoji">
+                            🛍️
+                        </span>
+                        Catálogo de Produtos
+                    </h3>
+                    <p class="text-gray-700 leading-relaxed mb-6">
+                        Um anúncio nesse formato aumenta a probabilidade de descoberta e compra ao apresentar um vídeo
+                        (ou uma imagem principal), logo acima de diversas imagens relevantes de um produto. Ao clicar no
+                        anúncio, o consumidor é levado a uma experiência imersiva que mostra até 50 produtos de uma vez
+                        e é carregada rapidamente no próprio ambiente do Facebook. Essa experiência facilita a
+                        navegação, permite comparações rápidas e estimula a decisão de compra ao destacar diferentes
+                        variações ou modelos do produto em um só lugar.
+                    </p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-lg shadow-md">
+                    <h3 class="text-3xl font-bold text-[#6B21A8] mb-4 flex items-center">
+                        <span class="section-title-emoji">
+                            🔄
+                        </span>
+                        Remarketing
+                    </h3>
+                    <p class="text-gray-700 leading-relaxed mb-4">
+                        O remarketing identifica os usuários que já visitaram o seu site e passa a exibir seus anúncios
+                        com mais frequência à eles. Seja em sites que aceitam anúncios na rede de display do Google ou
+                        nas mídias sociais.
+                    </p>
+                    <ul class="text-gray-700 list-disc list-inside mb-6">
+                        <li>
+                            Os anúncios identificam o usuário, e não o computador. Dessa forma ele irá segui-lo não
+                            somente no computador da empresa, como também no smartphone, no notebook de casa, etc.
+                        </li>
+                        <li>
+                            Remarketing com lista de e-mails, e lista de visitantes do site.
+                        </li>
+                        <li>
+                            Será feito em qualquer ambiente que o usuário se logar.
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-lg shadow-md">
+                    <h3 class="text-3xl font-bold text-[#6B21A8] mb-4 flex items-center">
+                        <span class="section-title-emoji">
+                            👥
+                        </span>
+                        Lookalike
+                    </h3>
+                    <p class="text-gray-700 leading-relaxed mb-6">
+                        É uma funcionalidade do Meta Ads que gera uma lista de público nova com perfil de extrema
+                        semelhança ao público original, seja ela uma base de e-mails, fãs da página, remarketing do
+                        site, etc. Sendo assim, podemos fazer o seguinte: Listamos o perfil de compradores do seu site,
+                        identificamos o perfil social, econômico e comportamental, e encontramos outras pessoas com as
+                        mesmas características, com até 99% de semelhança, o que garante muito mais probabilidade de
+                        conversões (leads ou vendas).
+                    </p>
+                </div>
+            </div>
+        </section>
+        <section class="left-image-right-content-banner reverse-layout">
+            <div class="banner-content-wrapper">
+                <h2>
+                    Como funciona o Meta Ads?
+                </h2>
+                <p>
+                    Os anúncios em redes sociais, agora, vêm em diferentes formatos. É possível promover uma página,
+                    postagens, ações e até mesmo um site. Ainda que o foco crescente das redes sociais englobadas pelo
+                    Meta Ads seja em anúncios nativos e de manter o tráfego na própria rede, nada impede de que sua
+                    empresa possa sem bem-sucedida, enviando usuários para o seu site.
+                </p>
+                <p>
+                    Basicamente, os anúncios do Meta Ads são direcionados para sua audiência tendo como base as
+                    informações de perfil, dados demográficos e de localização dos usuários. Assim, após criar o
+                    anúncio, define-se o orçamento e oferece um lance para cada clique ou mil impressões que essa
+                    campanha receberá.
+                </p>
+                <a class="banner-button"
+                    href="https://wa.me/551142000671?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20os%C3%A2%C2%A0servi%C3%A7os%20da%20Gest%C3%A3o%20Que%20Vende.">
+                    Fale com um especialista
+                    <i class="fas fa-arrow-right">
+                    </i>
+                </a>
+            </div>
+            <div class="banner-image-wrapper">
+                <img alt="Como funciona o Meta Ads?" src="./imagens/GQV2.png" />
+            </div>
+        </section>
+        <section class="how-publinet-works-section">
+            <div class="container">
+                <h2>
+                    Como a Gestão que vende cria as campanhas de Meta Ads?
+                </h2>
+                <p>
+                    Antes de tudo, a Gestão que vende entende que toda e qualquer campanha no Meta Ads segue uma
+                    hierarquia: Campanha &gt; Conjunto de anúncios &gt; Anúncio. O nível da campanha é onde definimos o
+                    objetivo a ser alcançado. Aqui, é possível escolher somente um objetivo por campanha.
+                </p>
+                <p>
+                    No nível de conjunto de anúncios, é decidida a forma como eles serão veiculados e aproveitamos para
+                    fazer a melhor segmentação possível (local, idade, gênero, entre outros fatores). Por fim, criamos o
+                    seu anúncio de fato, isto é, o que os usuários visualizarão em seu feed.
+                </p>
+                <p>
+                    Depois que tudo isso é feito, a Gestão que Vende, dados definidos as métricas mais importantes para
+                    os seus objetivos (Impressões, Custo Por Mil (CPM), Frequência, Gasto, Taxa de Cliques, entre
+                    outros), monitora cada uma de forma constante. Dessa forma, conseguimos identificar possíveis falhas
+                    e teremos tempo para fazer os ajustes necessários para otimizar as campanhas.
+                </p>
+                <div class="process-flow">
+                    <div class="process-step">
+                        <span class="step-number">
+                            1
+                        </span>
+                        <p class="step-text">
+                            Campanha
+                        </p>
+                    </div>
+                    <i class="fas fa-arrow-right arrow-separator">
+                    </i>
+                    <div class="process-step">
+                        <span class="step-number">
+                            2
+                        </span>
+                        <p class="step-text">
+                            Conjunto de anúncios
+                        </p>
+                    </div>
+                    <i class="fas fa-arrow-right arrow-separator">
+                    </i>
+                    <div class="process-step">
+                        <span class="step-number">
+                            3
+                        </span>
+                        <p class="step-text">
+                            Anúncio
+                        </p>
+                    </div>
+                    <i class="fas fa-arrow-right arrow-separator">
+                    </i>
+                    <div class="process-step">
+                        <span class="step-number">
+                            4
+                        </span>
+                        <p class="step-text">
+                            Acompanhamento
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="faceads-section">
+            <div class="faceads-text-content">
+                <h2>
+                    Google Meu Negócio
+                </h2>
+                <p>
+                    Aproveitar ao máximo tudo o que o Google Meu Negócio pode oferecer se tornou uma etapa quase
+                    indispensável para qualquer empresa que deseja ser encontrada com facilidade pelos clientes. Estar
+                    presente nas buscas do Google e no Google Maps é fundamental para aumentar a visibilidade local,
+                    atrair novos consumidores e passar mais credibilidade online.
+                </p>
+                <p>
+                    Ter um perfil atualizado e otimizado é, sem dúvidas, uma das formas mais eficazes e acessíveis de
+                    impactar sua audiência no momento em que ela está procurando exatamente o que você oferece. Por
+                    isso, entender como o Google Meu Negócio funciona — e como ele pode trabalhar a favor da sua empresa
+                    — é essencial para gerar oportunidades reais, aumentar o tráfego e fortalecer sua presença digital
+                    de forma estratégica.
+                </p>
+            </div>
+            <div class="faceads-accordion-container">
+                <div class="accordion-item" x-data="{ isOpen: false }">
+                    <div :class="{ 'active': isOpen }" @click="isOpen = !isOpen" class="accordion-header">
+                        <span>
+                            O que é o Google Meu Negócio?
+                        </span>
+                        <i :class="{ 'fa-chevron-up': isOpen }" class="fas fa-chevron-down arrow-icon">
+                        </i>
+                    </div>
+                    <div class="accordion-content" x-show="isOpen" x-transition:enter="transition ease-out duration-300"
+                        x-transition:enter-end="opacity-100 max-height-500"
+                        x-transition:enter-start="opacity-0 max-height-0"
+                        x-transition:leave="transition ease-in duration-300"
+                        x-transition:leave-end="opacity-0 max-height-0"
+                        x-transition:leave-start="opacity-100 max-height-500">
+                        <div class="accordion-content-header">
+                        </div>
+                        <div class="accordion-content-body">
+                            <p>
+                                O Google Meu Negócio, agora chamado de Perfil da Empresa no Google, é uma ferramenta
+                                gratuita que permite que empresas apareçam com destaque nas buscas e no Google Maps.
+                                Nele, é possível exibir informações importantes como endereço, telefone, horário de
+                                funcionamento, fotos e avaliações de clientes. Porém, além da versão orgânica, também é
+                                possível potencializar esse perfil com tráfego pago, através de anúncios que impulsionam
+                                ainda mais a visibilidade da empresa.
+                            </p>
+                            <p>
+                                Ao investir em mídia paga dentro do Google, o seu perfil passa a ter prioridade nos
+                                resultados locais, aparecendo para quem está ativamente buscando pelos seus produtos ou
+                                serviços. Isso aumenta a chance de cliques, visitas ao site, ligações diretas e
+                                conversões reais — tudo integrado ao seu Perfil da Empresa.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item" x-data="{ isOpen: false }">
+                    <div :class="{ 'active': isOpen }" @click="isOpen = !isOpen" class="accordion-header">
+                        <span>
+                            Por que investir no Google Meu Negócio?
+                        </span>
+                        <i :class="{ 'fa-chevron-up': isOpen }" class="fas fa-chevron-down arrow-icon">
+                        </i>
+                    </div>
+                    <div class="accordion-content" x-show="isOpen" x-transition:enter="transition ease-out duration-300"
+                        x-transition:enter-end="opacity-100 max-height-500"
+                        x-transition:enter-start="opacity-0 max-height-0"
+                        x-transition:leave="transition ease-in duration-300"
+                        x-transition:leave-end="opacity-0 max-height-0"
+                        x-transition:leave-start="opacity-100 max-height-500">
+                        <div class="accordion-content-header">
+                        </div>
+                        <div class="accordion-content-body">
+                            <p>
+                                Apenas estar presente no Google Meu Negócio já é um passo importante, mas combinar esse
+                                recurso com tráfego pago potencializa seus resultados de forma significativa. Com
+                                anúncios estratégicos, sua empresa pode aparecer no topo das buscas locais, exatamente
+                                no momento em que o cliente está procurando por soluções como a sua.
+                            </p>
+                            <p>
+                                Além disso, campanhas de tráfego pago direcionadas ao seu perfil geram mais
+                                visibilidade,
+                                fortalecem sua autoridade local e aumentam as ações dentro do perfil, como chamadas,
+                                pedidos de rota e visitas ao site. É uma maneira inteligente e acessível de se destacar
+                                da concorrência e atrair novos clientes de forma constante.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="left-image-right-content-banner reverse-layout">
+            <div class="banner-content-wrapper">
+                <h2>
+                    Como funciona o Google Meu Negócio?
+                </h2>
+                <p>
+                    O tráfego pago no Google Meu Negócio funciona através de campanhas criadas no Google Ads, que
+                    direcionam os usuários diretamente para o seu Perfil da Empresa. Você define o público-alvo, a
+                    região onde deseja aparecer, as palavras-chave relacionadas ao seu negócio e o orçamento diário. A
+                    partir disso, seus anúncios passam a ser exibidos com destaque nas buscas locais e no Google Maps.
+                </p>
+                <p>
+                    Esse tipo de campanha é ideal para empresas que querem atrair mais clientes em regiões específicas
+                    ou
+                    impulsionar ações como ligações, mensagens e visitas ao site. Tudo é monitorado em tempo real, com
+                    dados precisos sobre o desempenho dos anúncios, permitindo ajustes e otimizações constantes para
+                    garantir o melhor retorno sobre o investimento.
+                </p>
+                <a class="banner-button"
+                    href="https://wa.me/551142000671?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20os%C3%A2%C2%A0servi%C3%A7os%20da%20Gest%C3%A3o%20Que%20Vende.">
+                    Fale com um especialista
+                    <i class="fas fa-arrow-right">
+                    </i>
+                </a>
+            </div>
+            <div class="banner-image-wrapper">
+                <img alt="Como funciona o Meta Ads?" src="./imagens/googlemeungcb.png" />
+            </div>
+        </section>
+        <section class="benefits-section">
+            <div class="container">
+                <div class="benefits-grid">
+                    <div class="benefit-card">
+                        <img alt="Ícone de Fortaleça a Presença da Sua Empresa" src="./imagens/fortaleca.png" />
+                        <h3>
+                            Fortaleça a Presença da Sua Empresa
+                        </h3>
+                        <p>
+                            Com o Google Meu Negócio, a sua empresa aparece no momento em que o cliente está procurando
+                            exatamente o que você oferece. É como uma vitrine aberta 24h por dia no Google e no Google
+                            Maps, permitindo mostrar quem você é, onde está e como pode ajudar.
+                        </p>
+                    </div>
+                    <div class="benefit-card">
+                        <img alt="Ícone de Conexão Direta com o Cliente" src="./imagens/conexao.png" />
+                        <h3>
+                            Conexão Direta com o Cliente
+                        </h3>
+                        <p>
+                            Através do perfil no Google, é possível responder avaliações, tirar dúvidas e até trocar
+                            mensagens com seus clientes — tudo em tempo real. Um canal de atendimento acessível, rápido
+                            e que gera confiança e credibilidade.
+                        </p>
+                    </div>
+                    <div class="benefit-card">
+                        <img alt="Ícone de Segmentação Estratégica com Tráfego Pago" src="./imagens/segmentacao.png" />
+                        <h3>
+                            Segmentação Estratégica com Tráfego Pago
+                        </h3>
+                        <p>
+                            Ao integrar o Google Meu Negócio com campanhas de tráfego pago (como Google Ads locais),
+                            você
+                            segmenta seus anúncios com base em localização, horário, tipo de busca e intenção do
+                            consumidor, impactando quem realmente tem chance de converter.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="container">
+                <div class="benefits-grid">
+                    <div class="benefit-card">
+                        <img alt="Ícone de Entenda Melhor o Seu Público" src="./imagens/entenda.png" />
+                        <h3>
+                            Entenda Melhor o Seu Público
+                        </h3>
+                        <p>
+                            O Google oferece insights poderosos sobre como os usuários encontram sua empresa: por onde
+                            vieram, o que pesquisaram, de onde são e o que acessaram. Isso permite ajustar estratégias
+                            de marketing de forma inteligente e baseada em dados reais.
+                        </p>
+                    </div>
+                    <div class="benefit-card">
+                        <img alt="Ícone de Gere Mais Vendas Locais" src="./imagens/gere.png" />
+                        <h3>
+                            Gere Mais Vendas Locais
+                        </h3>
+                        <p>
+                            Com um perfil otimizado e bem avaliado, sua empresa conquista mais confiança e atrai mais
+                            visitas — físicas ou digitais. E com campanhas pagas bem configuradas, você aumenta sua
+                            visibilidade para quem está pronto para comprar.
+                        </p>
+                    </div>
+                    <div class="benefit-card">
+                        <img alt="Ícone de Divulgação com Custo Acessível" src="./imagens/divulgacao.png" />
+                        <h3>
+                            Divulgação com Custo Acessível
+                        </h3>
+                        <p>
+                            O Google Meu Negócio por si só já oferece exposição gratuita. Mas, ao combinar isso com
+                            campanhas pagas, você amplia sua visibilidade, destaca produtos e serviços e aparece acima
+                            dos concorrentes nas pesquisas — mesmo com orçamento reduzido.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="faceads-section">
+            <div class="faceads-text-content">
+                <h2>
+                    Youtube Ads
+                </h2>
+                <p>
+                    Aproveitar ao máximo tudo o que o YouTube Ads pode oferecer se tornou uma etapa quase indispensável
+                    em qualquer estratégia de marketing digital. Se você deseja que sua marca seja vista, lembrada e
+                    desejada, investir em mídia paga no YouTube pode ser o caminho mais rápido e eficiente.
+                </p>
+                <p>
+                    Com bilhões de usuários ativos e o consumo de vídeos crescendo a cada dia, o YouTube se tornou um
+                    dos
+                    canais mais poderosos para impactar a audiência com conteúdo relevante, envolvente e altamente
+                    segmentado. Por isso, entender o que é o YouTube Ads e como ele pode ser usado de forma estratégica
+                    é essencial para quem busca resultados reais e consistentes para o seu negócio.
+                </p>
+            </div>
+            <div class="faceads-accordion-container">
+                <div class="accordion-item" x-data="{ isOpen: false }">
+                    <div :class="{ 'active': isOpen }" @click="isOpen = !isOpen" class="accordion-header">
+                        <span>
+                            O que é o YouTube Ads?
+                        </span>
+                        <i :class="{ 'fa-chevron-up': isOpen }" class="fas fa-chevron-down arrow-icon">
+                        </i>
+                    </div>
+                    <div class="accordion-content" x-show="isOpen" x-transition:enter="transition ease-out duration-300"
+                        x-transition:enter-end="opacity-100 max-height-500"
+                        x-transition:enter-start="opacity-0 max-height-0"
+                        x-transition:leave="transition ease-in duration-300"
+                        x-transition:leave-end="opacity-0 max-height-0"
+                        x-transition:leave-start="opacity-100 max-height-500">
+                        <div class="accordion-content-header">
+                        </div>
+                        <div class="accordion-content-body">
+                            <p>
+                                Investir no YouTube Ads é apostar em uma das plataformas mais poderosas para gerar
+                                visibilidade, conexão e resultados reais. Com bilhões de acessos mensais, o YouTube é o
+                                segundo maior site de buscas do mundo — ficando atrás apenas do Google, que é da mesma
+                                empresa. Ou seja, é onde as pessoas estão buscando informações, soluções e
+                                entretenimento todos os dias.
+                            </p>
+                            <p>
+                                O grande diferencial do YouTube Ads está no poder do vídeo: ele prende a atenção, gera
+                                mais engajamento e transmite mensagens com muito mais impacto emocional do que outros
+                                formatos. Além disso, a plataforma permite uma segmentação extremamente precisa,
+                                direcionando os anúncios para o público certo, na hora certa.
+                            </p>
+                            <p>
+                                Seja para fortalecer a marca, aumentar o tráfego, conquistar leads qualificados ou
+                                impulsionar vendas, o YouTube Ads é uma ferramenta estratégica e versátil, ideal para
+                                empresas que querem crescer com eficiência no ambiente digital.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item" x-data="{ isOpen: false }">
+                    <div :class="{ 'active': isOpen }" @click="isOpen = !isOpen" class="accordion-header">
+                        <span>
+                            Por que investir no YouTube Ads?
+                        </span>
+                        <i :class="{ 'fa-chevron-up': isOpen }" class="fas fa-chevron-down arrow-icon">
+                        </i>
+                    </div>
+                    <div class="accordion-content" x-show="isOpen" x-transition:enter="transition ease-out duration-300"
+                        x-transition:enter-end="opacity-100 max-height-500"
+                        x-transition:enter-start="opacity-0 max-height-0"
+                        x-transition:leave="transition ease-in duration-300"
+                        x-transition:leave-end="opacity-0 max-height-0"
+                        x-transition:leave-start="opacity-100 max-height-500">
+                        <div class="accordion-content-header">
+                        </div>
+                        <div class="accordion-content-body">
+                            <p>
+                                Investir no YouTube Ads é apostar em uma das plataformas mais poderosas para gerar
+                                visibilidade, conexão e resultados reais. Com bilhões de acessos mensais, o YouTube é o
+                                segundo maior site de buscas do mundo — ficando atrás apenas do Google, que é da mesma
+                                empresa. Ou seja, é onde as pessoas estão buscando informações, soluções e
+                                entretenimento todos os dias.
+                            </p>
+                            <p>
+                                O grande diferencial do YouTube Ads está no poder do vídeo: ele prende a atenção, gera
+                                mais engajamento e transmite mensagens com muito mais impacto emocional do que outros
+                                formatos. Além disso, a plataforma permite uma segmentação extremamente precisa,
+                                direcionando os anúncios para o público certo, na hora certa
+                                .
+                            </p>
+                            <p>
+                                Seja para fortalecer a marca, aumentar o tráfego, conquistar leads qualificados ou
+                                impulsionar vendas, o YouTube Ads é uma ferramenta estratégica e versátil, ideal para
+                                empresas que querem crescer com eficiência no ambiente digital.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="left-image-right-content-banner reverse-layout">
+            <div class="banner-content-wrapper">
+                <h2>
+                    Como funciona o YouTube Ads?
+                </h2>
+                <p>
+                    O YouTube Ads funciona por meio da plataforma Google Ads, onde é possível criar campanhas em vídeo
+                    para alcançar um público segmentado com base em critérios como idade, localização, interesses e
+                    comportamento online. Os anúncios podem aparecer antes, durante ou depois de outros vídeos (formato
+                    in-stream), nos resultados de busca ou na página inicial do YouTube (formato discovery). Você
+                    escolhe o objetivo da campanha, define o orçamento e paga conforme o tipo de ação — como
+                    visualizações, cliques ou conversões.
+                </p>
+                <p>
+                    O sistema funciona em formato de leilão: quem oferece o melhor lance e tem o conteúdo mais relevante
+                    para o público-alvo tem mais chances de exibir o anúncio. A grande vantagem é que tudo pode ser
+                    mensurado — você tem acesso a dados detalhados sobre o desempenho da campanha, como tempo médio de
+                    visualização, taxa de cliques e alcance. Isso permite ajustes estratégicos para otimizar os
+                    resultados e investir de forma mais inteligente.
+                </p>
+                <a class="banner-button"
+                    href="https://wa.me/551142000671?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20os%C3%A2%C2%A0servi%C3%A7os%20da%20Gest%C3%A3o%20Que%20Vende.">
+                    Fale com um especialista
+                    <i class="fas fa-arrow-right">
+                    </i>
+                </a>
+            </div>
+            <div class="banner-image-wrapper">
+                <img alt="Como funciona o Meta Ads?" src="./imagens/youtube-ads2.png" />
+            </div>
+        </section>
+        <section class="faceads-section">
+            <div class="faceads-text-content">
+                <h2>
+                    TikTok Ads
+                </h2>
+                <p>
+                    Aproveitar ao máximo tudo o que o TikTok Ads pode oferecer vem se tornando uma etapa quase
+                    obrigatória em qualquer estratégia de marketing digital atual. Com o crescimento explosivo da
+                    plataforma e o alto nível de engajamento dos usuários, quem deseja se destacar precisa considerar o
+                    investimento em mídia paga para ampliar o alcance e a visibilidade dos conteúdos.
+                </p>
+                <p>
+                    A mídia paga no TikTok é uma das formas mais rápidas e eficientes de impactar o público certo com
+                    criatividade, autenticidade e relevância. Por isso, entender o que é o TikTok Ads e como essa
+                    ferramenta pode impulsionar os resultados da sua empresa é essencial para aproveitar todo o
+                    potencial da plataforma e se conectar com uma audiência altamente ativa e engajada.
+                </p>
+            </div>
+            <div class="faceads-accordion-container">
+                <div class="accordion-item" x-data="{ isOpen: false }">
+                    <div :class="{ 'active': isOpen }" @click="isOpen = !isOpen" class="accordion-header">
+                        <span>
+                            O que é o TikTok Ads?
+                        </span>
+                        <i :class="{ 'fa-chevron-up': isOpen }" class="fas fa-chevron-down arrow-icon">
+                        </i>
+                    </div>
+                    <div class="accordion-content" x-show="isOpen" x-transition:enter="transition ease-out duration-300"
+                        x-transition:enter-end="opacity-100 max-height-500"
+                        x-transition:enter-start="opacity-0 max-height-0"
+                        x-transition:leave="transition ease-in duration-300"
+                        x-transition:leave-end="opacity-0 max-height-0"
+                        x-transition:leave-start="opacity-100 max-height-500">
+                        <div class="accordion-content-header">
+                        </div>
+                        <div class="accordion-content-body">
+                            <p>
+                                TikTok Ads é a plataforma de anúncios pagos do TikTok, criada para que marcas e empresas
+                                possam promover seus produtos ou serviços por meio de vídeos curtos e altamente
+                                envolventes. Com bilhões de usuários ativos no mundo todo, o TikTok se tornou um dos
+                                canais mais poderosos para alcançar um público jovem, criativo e extremamente conectado.
+                            </p>
+                            <p>
+                                Através do TikTok Ads, é possível criar campanhas segmentadas com base em dados como
+                                idade, localização, interesses e comportamento dos usuários. Os anúncios podem aparecer
+                                no feed, entre os vídeos, na aba "Para Você" e até em desafios patrocinados, sempre
+                                integrados de forma natural à experiência da plataforma. É uma ferramenta eficaz para
+                                gerar visibilidade, engajamento e conversões em um ambiente onde a atenção é disputada
+                                segundo a segundo.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item" x-data="{ isOpen: false }">
+                    <div :class="{ 'active': isOpen }" @click="isOpen = !isOpen" class="accordion-header">
+                        <span>
+                            Por que investir em TikTok Ads?
+                        </span>
+                        <i :class="{ 'fa-chevron-up': isOpen }" class="fas fa-chevron-down arrow-icon">
+                        </i>
+                    </div>
+                    <div class="accordion-content" x-show="isOpen" x-transition:enter="transition ease-out duration-300"
+                        x-transition:enter-end="opacity-100 max-height-500"
+                        x-transition:enter-start="opacity-0 max-height-0"
+                        x-transition:leave="transition ease-in duration-300"
+                        x-transition:leave-end="opacity-0 max-height-0"
+                        x-transition:leave-start="opacity-100 max-height-500">
+                        <div class="accordion-content-header">
+                        </div>
+                        <div class="accordion-content-body">
+                            <p>
+                                Investir em TikTok Ads é uma maneira inteligente de posicionar sua marca onde a atenção
+                                do público realmente está. Com milhões de usuários ativos diariamente e um alto nível de
+                                engajamento, o TikTok oferece uma oportunidade única de alcançar pessoas de forma
+                                criativa, dinâmica e autêntica — especialmente o público jovem, que consome e
+                                compartilha conteúdo com velocidade e intensidade.
+                            </p>
+                            <p>
+                                Além disso, a plataforma permite uma segmentação precisa e flexível, garantindo que seus
+                                anúncios cheguem exatamente ao público certo. Os formatos são integrados de forma
+                                natural ao feed, o que aumenta as chances de visualização e interação. Se o seu objetivo
+                                é aumentar a visibilidade da marca, gerar reconhecimento, tráfego ou conversões, o
+                                TikTok Ads pode entregar resultados expressivos com campanhas criativas e bem
+                                direcionadas.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="left-image-right-content-banner">
+            <div class="banner-image-wrapper">
+                <img alt="Profissional de marketing analisando dados" src="./imagens/tiktok-ads2.png" />
+            </div>
+            <div class="banner-content-wrapper">
+                <h2>
+                    Como funciona o TikTok Ads?
+                </h2>
+                <p>
+                    No TikTok Ads, você paga para que seus vídeos apareçam para mais pessoas dentro do aplicativo, mesmo
+                    que elas ainda não sigam o seu perfil. Esses anúncios aparecem no feed "Para Você", que é onde os
+                    usuários passam a maior parte do tempo. A ideia é mostrar o seu conteúdo de forma natural, como se
+                    fosse mais um vídeo entre os outros — mas com muito mais chance de ser visto, curtido e
+                    compartilhado.
+                </p>
+                <p>
+                    Você escolhe para quem quer mostrar o anúncio (por idade, localização, interesse, etc.), define
+                    quanto quer investir por dia e o que deseja alcançar (mais visitas no site, mais seguidores, mais
+                    vendas, etc.). Depois que a campanha está no ar, dá pra acompanhar os resultados em tempo real e
+                    ajustar o que for necessário para ter ainda mais retorno.
+                </p>
+                <a class="banner-button"
+                    href="https://wa.me/551142000671?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20os%C3%A2%C2%A0servi%C3%A7os%20da%20Gest%C3%A3o%20Que%20Vende.">
+                    Fale com um especialista
+                </a>
+            </div>
+        </section>
+        <section class="faceads-section">
+            <div class="faceads-text-content">
+                <h2>
+                    Linkedin Ads
+                </h2>
+                <p>
+                    Aproveitar ao máximo tudo o que o LinkedIn Ads pode oferecer se tornou uma etapa essencial para
+                    empresas que desejam se destacar no ambiente corporativo. Se o objetivo é alcançar decisores,
+                    profissionais estratégicos e outras empresas de forma segmentada e assertiva, investir em tráfego
+                    pago no LinkedIn é uma das formas mais eficazes de gerar visibilidade qualificada e novas
+                    oportunidades de negócio.
+                </p>
+                <p>
+                    No LinkedIn, a mídia paga é pensada para conectar empresas com outras empresas, tornando-se ideal
+                    para ações B2B. Por isso, entender como o LinkedIn Ads funciona e aplicar estratégias bem definidas
+                    pode transformar sua presença digital, aumentar o alcance das suas campanhas e posicionar sua marca
+                    de forma profissional e relevante no mercado.
+                </p>
+            </div>
+            <div class="faceads-accordion-container">
+                <div class="accordion-item" x-data="{ isOpen: false }">
+                    <div :class="{ 'active': isOpen }" @click="isOpen = !isOpen" class="accordion-header">
+                        <span>
+                            O que é o Linkedin Ads?
+                        </span>
+                        <i :class="{ 'fa-chevron-up': isOpen }" class="fas fa-chevron-down arrow-icon">
+                        </i>
+                    </div>
+                    <div class="accordion-content" x-show="isOpen" x-transition:enter="transition ease-out duration-300"
+                        x-transition:enter-end="opacity-100 max-height-500"
+                        x-transition:enter-start="opacity-0 max-height-0"
+                        x-transition:leave="transition ease-in duration-300"
+                        x-transition:leave-end="opacity-0 max-height-0"
+                        x-transition:leave-start="opacity-100 max-height-500">
+                        <div class="accordion-content-header">
+                        </div>
+                        <div class="accordion-content-body">
+                            <p>
+                                Linkedin Ads é a plataforma de anúncios pagos do LinkedIn, pensada para empresas que
+                                querem se destacar em um ambiente profissional. Com ela, é possível promover produtos,
+                                serviços ou conteúdos diretamente para um público corporativo, de forma segmentada e
+                                estratégica.
+                            </p>
+                            <p>
+                                A grande vantagem é a possibilidade de direcionar os anúncios com base em dados
+                                profissionais — como cargo, setor, empresa, localização e nível de experiência —,
+                                garantindo que sua mensagem chegue às pessoas certas, com relevância e credibilidade.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item" x-data="{ isOpen: false }">
+                    <div :class="{ 'active': isOpen }" @click="isOpen = !isOpen" class="accordion-header">
+                        <span>
+                            Por que investir no LinkedIn Ads?
+                        </span>
+                        <i :class="{ 'fa-chevron-up': isOpen }" class="fas fa-chevron-down arrow-icon">
+                        </i>
+                    </div>
+                    <div class="accordion-content" x-show="isOpen" x-transition:enter="transition ease-out duration-300"
+                        x-transition:enter-end="opacity-100 max-height-500"
+                        x-transition:enter-start="opacity-0 max-height-0"
+                        x-transition:leave="transition ease-in duration-300"
+                        x-transition:leave-end="opacity-0 max-height-0"
+                        x-transition:leave-start="opacity-100 max-height-500">
+                        <div class="accordion-content-header">
+                        </div>
+                        <div class="accordion-content-body">
+                            <p>
+                                O LinkedIn é a principal rede social voltada ao mundo dos negócios. Investir em LinkedIn
+                                Ads significa colocar sua empresa diante de um público altamente qualificado e com
+                                potencial real de gerar parcerias, leads e oportunidades comerciais.
+                            </p>
+                            <p>
+                                Diferente de outras plataformas, o LinkedIn permite falar diretamente com tomadores de
+                                decisão, profissionais estratégicos e empresas específicas, tornando-se uma ferramenta
+                                poderosa para marcas que atuam no mercado B2B e buscam posicionamento sólido e
+                                resultados consistentes.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="left-image-right-content-banner">
+            <div class="banner-image-wrapper">
+                <img alt="Profissional de marketing analisando dados" src="./imagens/linkedin-ads2.png" />
+            </div>
+            <div class="banner-content-wrapper">
+                <h2>
+                    Como funciona o LinkedIn Ads?
+                </h2>
+                <p>
+                    O processo começa dentro do Gerenciador de Anúncios do LinkedIn, onde você escolhe o objetivo da
+                    campanha — como atrair visitantes para seu site, gerar contatos comerciais ou promover conteúdos. Em
+                    seguida, define o público-alvo com base em critérios profissionais, configura o orçamento e escolhe
+                    o formato de anúncio ideal: feed, barra lateral ou mensagem direta.
+                </p>
+                <p>
+                    Com a campanha ativa, é possível acompanhar os resultados por meio de métricas detalhadas como
+                    cliques, visualizações e conversões. Esses dados ajudam a entender o desempenho e ajustar a
+                    estratégia em tempo real, garantindo que o investimento traga retorno de forma inteligente e
+                    eficiente.
+                </p>
+                <a class="banner-button"
+                    href="https://wa.me/551142000671?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20os%C3%A2%C2%A0servi%C3%A7os%20da%20Gest%C3%A3o%20Que%20Vende.">
+                    Fale com um especialista
+                </a>
+            </div>
+        </section>
+        <section class="form-contact-section">
+            <div class="form-contact-wrapper">
+                <div class="form-contact-text">
+                    <h3>
+                        Fale Conosco e Desvende o Potencial do seu Negócio!
+                    </h3>
+                    <p>
+                        Preencha o formulário ao lado ou entre em contato pelos nossos canais para iniciar uma parceria
+                        de sucesso. Estamos prontos para ajudar sua empresa a alcançar novos patamares.
+                    </p>
+                    <p>
+                        Respondemos em até 24h úteis.
+                    </p>
+                </div>
+                <div class="form-contact-fields">
+                    <input class="form-contact-input" id="nome" placeholder="Seu nome" type="text" />
+                    <input class="form-contact-input" id="email" placeholder="Seu melhor e-mail" type="email" />
+                    <input class="form-contact-input" id="telefone" placeholder="Seu telefone (com DDD)" type="tel" />
+                    <textarea class="form-contact-input" id="mensagem" placeholder="Sua mensagem (opcional)"
+                        rows="5"></textarea>
+                    <button class="form-contact-button" id="enviarWhatsapp" type="button">
+                        ENVIAR MENSAGEM
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="mt-16">
+        <div class="bg-white text-gray-800 border-t border-gray-200">
+            <div
+                class="max-w-7xl mx-auto px-6 py-10 grid grid-cols-1 md:grid-cols-3 gap-8 items-center text-center md:text-left">
+                <div class="flex justify-center md:justify-start">
+                    <img alt="Logo Gestão Que Vende" class="w-40 h-auto" src="./imagens/logo2.png">
+                    </img>
+                </div>
+                <div class="text-sm space-y-1 text-center">
+                    <p class="font-semibold">
+                        Seg à Sex, 9h às 18h
+                    </p>
+                    <p>
+                        <i class="fas fa-phone text-pink-300 mr-1">
+                        </i>
+                        (11) 4200-0671
+                    </p>
+                </div>
+                <div class="flex justify-center md:justify-end space-x-4 text-xl">
+                    <div class="flex justify-center space-x-6 text-3xl">
+                        <a class="hover:text-[#4267B2]" href="https://www.facebook.com/profile.php?id=61550490554976"
+                            target="_blank">
+                            <i class="fab fa-facebook-f">
+                            </i>
+                        </a>
+                        <a class="hover:text-[#E1306C]" href="https://instagram.com/Vaniamello.trafego" target="_blank">
+                            <i class="fab fa-instagram">
+                            </i>
+                        </a>
+                        <a class="hover:text-[#0077B5]"
+                            href="https://www.linkedin.com/in/vania-mello-01bb8627?utm_source=share&amp;utm_campaign=share_via&amp;utm_content=profile&amp;utm_medium=ios_app"
+                            target="_blank">
+                            <i class="fab fa-linkedin-in">
+                            </i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="bg-[#5f0675] text-white py-6 text-center">
+            <p>
+                © 2025 Gestão Que Vende. Todos os direitos reservados.
+            </p>
+        </div>
+    </footer>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const btnEnviarWhatsapp = document.getElementById('enviarWhatsapp');
+
+            if (btnEnviarWhatsapp) {
+                btnEnviarWhatsapp.addEventListener('click', function () {
+                    const nome = document.getElementById('nome').value;
+                    const email = document.getElementById('email').value;
+                    const telefone = document.getElementById('telefone').value;
+                    const mensagem = document.getElementById('mensagem').value;
+
+                    // Seu número de telefone do WhatsApp com o código do país (ex: 55 para Brasil)
+                    // Substitua '5511999998888' pelo seu número real do WhatsApp!
+                    const numeroWhatsApp = '551142000671'; // <-- **Mude este para o seu número real!**
+
+                    // Monta a mensagem para o WhatsApp com os dados do formulário
+                    let textoMensagem = `Olá! Vim através do seu site.`;
+                    textoMensagem += `\n\nNome: ${nome}`;
+                    textoMensagem += `\nE-mail: ${email}`;
+                    textoMensagem += `\nTelefone: ${telefone}`;
+
+                    if (mensagem) { // Adiciona a mensagem opcional se ela existir
+                        textoMensagem += `\nMensagem: ${mensagem}`;
+                    }
+
+                    // Codifica a mensagem para ser usada na URL
+                    const mensagemCodificada = encodeURIComponent(textoMensagem);
+
+                    // **CORREÇÃO AQUI**: Use a variável 'mensagemCodificada' na URL.
+                    // E use a variável 'numeroWhatsApp' para o número de destino.
+                    const urlWhatsApp = `https://wa.me/${numeroWhatsApp}?text=${mensagemCodificada}`;
+
+                    // Abre o WhatsApp em uma nova aba
+                    window.open(urlWhatsApp, '_blank');
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>

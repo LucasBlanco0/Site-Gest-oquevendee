@@ -1,0 +1,1779 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <script>
+        (function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-WG4X49RZ');
+    </script>
+    <script>
+        (function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-WG4X49RZ');
+    </script>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>
+        Home - Gestão Que Vende
+    </title>
+    <link href="./imagens/logo2.png" rel="icon" type="image/png" />
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com">
+    </script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <script defer="" src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js">
+    </Script>
+    <style>
+        /* Adicionado para garantir que a cor de fundo se estenda por todo o documento */
+        html, body {
+            background-color: #fffbf7; /* Nova cor de fundo desejada */
+        }
+
+        .navbar {
+            background-color: #5f0675;
+        }
+
+        .navbar a {
+            color: #000000;
+            transition: color 0.3s ease;
+        }
+
+        .navbar a:hover {
+            color: #fdbf21;
+        }
+
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 40px;
+            right: 40px;
+            background-color: #25d366;
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.4);
+            z-index: 1000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+
+        .whatsapp-float:hover {
+            background-color: #1DA851;
+            transform: scale(1.05);
+        }
+
+        .whatsapp-float i {
+            color: white;
+        }
+
+        @media (max-width: 768px) {
+            .whatsapp-float {
+                width: 50px;
+                height: 50px;
+                bottom: 20px;
+                right: 20px;
+                font-size: 25px;
+            }
+        }
+
+        /* Modificado: Hero Section para usar a nova cor */
+        .hero-section {
+            background: #fffbf7;
+            /* Alterado para a nova cor sólida */
+            /* Se você ainda quiser um gradiente, pode ser assim: */
+            /* background: linear-gradient(to right, #fffbf7, #e0f2f7); */
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+            padding: 80px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-section .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+
+        .hero-content {
+            flex: 1;
+            max-width: 750px;
+            text-align: left;
+            z-index: 2;
+        }
+
+        .hero-content .subtitle {
+            margin-top: 10px;
+            font-size: 0.9em;
+            color: #5f0675;
+            margin-bottom: 150px;
+            letter-spacing: 1px;
+            font-weight: 500;
+        }
+
+        .hero-content h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 3.5em;
+            color: #5f0675;
+            line-height: 1.0;
+            margin-bottom: 20px;
+        }
+
+        .hero-content .description {
+            font-size: 1.1em;
+            color: #000000;
+            margin-bottom: 30px;
+            line-height: 1.8;
+        }
+
+        .hero-buttons {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .secondary-btn:hover {
+            background-color: #218838;
+            transform: scale(1.05);
+        }
+
+        .hero-image {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            min-height: 700px;
+            z-index: 1;
+        }
+
+        .hero-image::before {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 120%;
+            background: url('./imagens/mulher-home.png') no-repeat center center / contain;
+           
+            left: -20px;
+            z-index: -1;
+            background-position: right 30%;
+        }
+
+        @media (max-width: 992px) {
+            .hero-section .container {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero-content {
+                max-width: 100%;
+                margin-bottom: 40px;
+            }
+
+            .hero-content h1 {
+                font-size: 2.8em;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+            }
+
+            .hero-image {
+                min-height: 300px;
+                order: -1;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero-content h1 {
+                font-size: 2.2em;
+            }
+
+            .hero-content .description {
+                font-size: 1em;
+            }
+
+            .primary-btn {
+                padding: 12px 25px;
+                font-size: 0.9em;
+            }
+
+            .secondary-btn {
+                width: 45px;
+                height: 45px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-section {
+                padding: 60px 0;
+            }
+
+            .hero-content h1 {
+                font-size: 1.8em;
+            }
+
+            .hero-content .subtitle {
+                font-size: 0.8em;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Modificado: Body para usar a nova cor */
+        body {
+            font-family: 'Open Sans', sans-serif;
+            line-height: 1.6;
+            color: #000000;
+            overflow-x: hidden;
+            /* Já definido acima em html, body, mas mantido aqui também se preferir */
+            /* background-color: #fffbf7; */
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Modificado: Hero Section novamente (duplicado no seu CSS original, mantendo a alteração) */
+        .hero-section {
+            background: #fffbf7;
+            /* Alterado para a nova cor sólida */
+            padding: 40px 0;
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero-section .container {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 40px;
+            align-items: flex-start;
+        }
+
+        .hero-image-container {
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            padding-top: 20px;
+        }
+
+        .hero-image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        .hero-content-and-services {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            padding-top: 20px;
+        }
+
+        .strategic-overview .description {
+            font-size: 1.1em;
+            color: #000000;
+            margin-bottom: 30px;
+            line-height: 1.8;
+            text-align: left;
+            max-width: 100%;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        /* Modificado: Service Card para usar a nova cor como base clara */
+        .service-card {
+            background-color: #fffbf7;
+            /* Alterado de #f0f8ff para a nova cor */
+            border-radius: 0.5rem;
+            box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+            padding: 1.5rem;
+            display: flex;
+            align-items: flex-start;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            height: auto;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        /* O círculo do ícone pode manter uma cor diferente para destaque, ou ser ajustado também */
+        .service-card .icon-circle {
+            background-color: #e0f2fe;
+            /* Manteve o azul claro para contraste, mas pode mudar para #f2eefc se quiser algo mais próximo do seu esquema de cores */
+            color: #5f0675;
+            padding: 0.75rem;
+            border-radius: 9999px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-shrink: 0;
+            font-size: 1.5rem;
+            width: 3.5rem;
+            height: 3.5rem;
+            margin-right: 1rem;
+        }
+
+        .service-card h3 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #000000;
+            margin-bottom: 0.5rem;
+        }
+
+        .service-card p {
+            font-size: 1rem;
+            line-height: 1.5;
+            color: #000000;
+            margin-bottom: 0.75rem;
+        }
+
+        .service-card a {
+            color: #000000;
+            font-weight: 600;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        /* Media Queries para responsividade geral da Hero e Cards */
+        @media (max-width: 992px) {
+            .hero-section .container {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .hero-image-container {
+                order: -1;
+                padding-top: 0;
+            }
+
+            .hero-content-and-services {
+                align-items: center;
+                text-align: center;
+            }
+
+            .strategic-overview .subtitle,
+            .strategic-overview h2,
+            .strategic-overview .description {
+                text-align: center;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .strategic-overview h2 {
+                font-size: 2em;
+            }
+
+            .strategic-overview .description {
+                font-size: 1em;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .primary-btn {
+                padding: 12px 25px;
+                font-size: 0.9em;
+            }
+
+            .secondary-btn {
+                width: 45px;
+                height: 45px;
+            }
+        }
+
+        /* Seção SEO - Mantida a estrutura de texto simples */
+        .seo-section {
+            padding: 2rem 1rem;
+            background-color: #5f0675;
+            text-align: center;
+            margin-top: 0;
+        }
+
+        .seo-section h2 {
+            font-size: 2.8rem;
+            font-weight: bold;
+            color: #ffffff;
+            margin-bottom: 1.5rem;
+        }
+
+        .seo-section p {
+            font-size: 1.1rem;
+            color: #ffffff;
+            max-width: 800px;
+            margin: 0 auto 2.5rem auto;
+            line-height: 1.7;
+        }
+
+        @media (max-width: 768px) {
+            .seo-section h2 {
+                font-size: 2rem;
+            }
+
+            .seo-section p {
+                font-size: 1rem;
+            }
+        }
+
+        /* Estilos para o Rodapé (Footer) */
+        /* Modificado: Footer Top para usar a nova cor */
+        .footer-top {
+            background-color: #fffbf7;
+            /* Alterado de #ffffff para a nova cor */
+            color: #000000;
+            border-top: 1px solid #e2e8f0;
+        }
+
+        .footer-top .logo-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .footer-top .contact-info {
+            text-align: center;
+        }
+
+        .footer-top .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            font-size: 1.5rem;
+        }
+
+        .footer-bottom {
+            background-color: #5f0675;
+            color: white;
+        }
+
+        /* Responsividade para o rodapé */
+        @media (min-width: 768px) {
+            .footer-top .logo-container {
+                justify-content: flex-start;
+            }
+
+            .footer-top .contact-info {
+                text-align: left;
+            }
+
+            .footer-top .social-links {
+                justify-content: flex-end;
+            }
+        }
+
+        /* Seção Principal */
+        /* Modificado: Performance Section para usar a nova cor */
+        .performance-section {
+            padding: 80px 0;
+            background-color: #fffbf7;
+            /* Adicionado background-color */
+            text-align: center;
+        }
+
+        .performance-section .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .performance-section .performance-title {
+            font-size: 2.8em;
+            color: #5f0675;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .performance-section .performance-subtitle {
+            font-size: 1.1em;
+            color: #000000;
+            margin-bottom: 60px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Contêiner dos Passos (Flexbox) */
+        .steps-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            position: relative;
+        }
+
+        /* Item de Cada Passo */
+        /* Modificado: Step Item para usar a nova cor (opcional, dependendo do design desejado) */
+        .step-item {
+            flex: 0 0 calc(25% - 30px);
+            max-width: calc(25% - 30px);
+            text-align: left;
+            margin-bottom: 40px;
+            position: relative;
+            background-color: #fffbf7;
+            /* Pode adicionar aqui se quiser que cada card tenha o fundo levemente amarelado */
+            border-radius: 8px;
+            /* Adicione um border-radius se adicionar fundo */
+            padding: 20px;
+            /* Adicione padding se adicionar fundo */
+        }
+
+        /* Wrapper do Número do Passo (o círculo) */
+        .step-number-wrapper {
+            width: 40px;
+            height: 40px;
+            background-color: #f2c73f;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 15px;
+            color: #5f0675;
+            font-size: 1.2em;
+            font-weight: 700;
+            margin-left: 0;
+        }
+
+        .step-item .step-title {
+            font-size: 1.25em;
+            color: #5f0675;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .step-item .step-description {
+            font-size: 0.95em;
+            color: #000000;
+            line-height: 1.6;
+        }
+
+        /* Estilos para as Setas Horizontais */
+        .arrow-horizontal {
+            flex: 0 0 40px;
+            height: 2px;
+            background-color: #5f0675;
+            position: relative;
+            margin-top: 20px;
+            transform: translateY(-50%);
+        }
+
+        .arrow-horizontal::after {
+            content: '';
+            position: absolute;
+            right: -6px;
+            top: -4px;
+            width: 0;
+            height: 0;
+            border-top: 6px solid transparent;
+            border-bottom: 6px solid transparent;
+            border-left: 6px solid #5f0675;
+        }
+
+        /* Responsividade */
+        @media (max-width: 1024px) {
+            .steps-container {
+                gap: 20px;
+            }
+
+            .step-item {
+                flex: 0 0 calc(50% - 10px);
+                max-width: calc(50% - 10px);
+            }
+
+            .arrow-horizontal {
+                display: none;
+            }
+
+            .step-item:nth-child(2n+1) .arrow-horizontal {
+                display: none;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .performance-section .performance-title {
+                font-size: 2.2em;
+            }
+
+            .performance-section .performance-subtitle {
+                font-size: 1em;
+                margin-bottom: 40px;
+            }
+
+            .step-item {
+                flex: 0 0 100%;
+                max-width: 100%;
+                text-align: center;
+            }
+
+            .step-number-wrapper {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .arrow-horizontal {
+                display: none;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .performance-section {
+                padding: 50px 0;
+            }
+
+            .performance-section .performance-title {
+                font-size: 1.8em;
+            }
+
+            .step-number-wrapper {
+                width: 35px;
+                height: 35px;
+                font-size: 1.1em;
+            }
+        }
+
+        /* Seção Principal (inalterada) */
+        /* Modificado: Vantagens Section para usar a nova cor */
+        .vantagens-section {
+            padding: 80px 0;
+            background-color: #fffbf7;
+            /* Adicionado background-color */
+            text-align: center;
+        }
+
+        .vantagens-header {
+            margin-bottom: 50px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            padding: 0 20px;
+        }
+
+        .vantagens-title {
+            font-size: 2.5em;
+            color: #5f0675;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .vantagens-description {
+            font-size: 1em;
+            color: #000000;
+            line-height: 1.5;
+        }
+
+        /* Grid das Vantagens (inalterado) */
+        .vantagens-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Item Individual da Vantagem - AJUSTES AQUI */
+        .vantagem-item {
+            background-color: #5f0675;
+            /* Mantido roxo para contraste */
+            border-radius: 8px;
+            padding: 30px 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            overflow: hidden;
+            height: 200px;
+            transition: background-color 0.3s ease, height 0.4s ease;
+            cursor: pointer;
+            position: relative;
+        }
+
+        .vantagem-item .item-title {
+            font-size: 1.3em;
+            color: #ffffff;
+            font-weight: 600;
+            margin-bottom: 0;
+            position: relative;
+            z-index: 2;
+            transition: transform 0.4s ease;
+        }
+
+        /* Conteúdo que aparece ao passar o mouse - AJUSTES AQUI */
+        .vantagem-item .item-hidden-content {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            padding: 20px 20px 30px;
+            color: #ffffff;
+            font-size: 0.9em;
+            line-height: 1.5;
+            background-color: #5f0675;
+            /* Mantido roxo */
+            transform: translateY(100%);
+            transition: transform 0.4s ease;
+            box-sizing: border-box;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            height: 100%;
+            z-index: 1;
+        }
+
+        /* Efeito de hover - AJUSTES AQUI */
+        .vantagem-item:hover {
+            background-color: #F7B500;
+            height: 200px;
+        }
+
+        .vantagem-item:hover .item-title {
+            transform: translateY(-50px);
+        }
+
+        .vantagem-item:hover .item-hidden-content {
+            transform: translateY(0);
+        }
+
+        /* Responsividade - Ajuste alturas novamente para telas menores */
+        @media (max-width: 992px) {
+            .vantagens-grid {
+                grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            }
+
+            .vantagem-item {
+                height: 180px;
+            }
+
+            .vantagem-item:hover {
+                height: 250px;
+            }
+
+            .vantagem-item:hover .item-title {
+                transform: translateY(-40px);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .vantagens-title {
+                font-size: 2em;
+            }
+
+            .vantagens-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .vantagem-item {
+                height: 170px;
+            }
+
+            .vantagem-item:hover {
+                height: 230px;
+            }
+
+            .vantagem-item:hover .item-title {
+                transform: translateY(-35px);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .vantagens-section {
+                padding: 50px 0;
+            }
+
+            .vantagens-title {
+                font-size: 1.8em;
+            }
+
+            .vantagem-item {
+                padding: 20px 15px;
+            }
+        }
+
+         .left-image-right-content-banner {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem 0rem;
+            gap: 5rem;
+            max-width: 1600px;
+            margin: 1rem;
+            background-color: #fffbf7;
+            /* Adicionado background-color */
+        }
+
+        .left-image-right-content-banner .banner-image-wrapper {
+            flex: 1;
+            min-width: 500px;
+            text-align: center;
+        }
+
+        .left-image-right-content-banner .banner-image-wrapper img {
+            margin-right: 0;
+            margin-left: 1rem;
+            max-width: 800px;
+            width: auto;
+        }
+
+        .left-image-right-content-banner .banner-content-wrapper {
+            flex: 1;
+            min-width: 300px;
+            text-align: left;
+        }
+
+        .left-image-right-content-banner h2 {
+            font-size: 2.5rem;
+            font-weight: 500;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+            color: #000000;
+        }
+
+        .left-image-right-content-banner p {
+            font-size: 1.1em;
+            line-height: 1.7;
+            margin-bottom: 2rem;
+            color: #000000;
+        }
+
+        .left-image-right-content-banner .banner-button {
+            display: inline-block;
+            background-color: #fdbf21;
+            color: #000000;
+            padding: 0.75rem 1.5rem;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            border: none;
+            cursor: pointer;
+        }
+
+        .left-image-right-content-banner .banner-button:hover {
+            background-color: #e0a01a;
+            transform: translateY(-2px);
+        }
+
+        /* Media queries para o banner de imagem e texto */
+        @media (max-width: 768px) {
+            .left-image-right-content-banner {
+                flex-direction: column;
+                padding: 3rem 1.5rem;
+                gap: 2rem;
+            }
+
+            .left-image-right-content-banner .banner-content-wrapper {
+                text-align: center;
+            }
+
+            .left-image-right-content-banner h2 {
+                font-size: 2rem;
+            }
+
+            .left-image-right-content-banner p {
+                font-size: 1em;
+            }
+
+            /* Correção para o layout da imagem em mobile */
+            .left-image-right-content-banner .banner-image-wrapper {
+                min-width: unset;
+            }
+
+            .left-image-right-content-banner .banner-image-wrapper img {
+                margin: 0 auto;
+                width: 100%;
+                max-width: 400px;
+                margin-top: -110px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .left-image-right-content-banner h2 {
+                font-size: 1.6rem;
+            }
+        }
+
+        
+
+        /* Seção de Formulário */
+        /* Modificado: form-contact-section para usar a nova cor */
+        .form-contact-section {
+            background-color: #fffbf7;
+            /* Alterado de white para a nova cor */
+            padding: 4rem 2rem;
+        }
+
+        .form-contact-wrapper {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 3rem;
+            max-width: 1100px;
+            margin: 0 auto;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .form-contact-text {
+            flex: 1;
+            min-width: 300px;
+            color: #333;
+            text-align: left;
+        }
+
+        .form-contact-text h3 {
+            font-size: 2.5em;
+            color: #1a1a1a;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+        }
+
+        .form-contact-text p {
+            font-size: 1.1em;
+            line-height: 1.6;
+            margin-bottom: 1rem;
+            color: #555;
+        }
+
+        /* Modificado: Fundo do formulário para usar a nova cor ou algo próximo para contraste */
+        .form-contact-fields {
+            flex: 1;
+            min-width: 350px;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            background-color: #fdfdfd;
+            /* Um branco muito leve para se destacar um pouco de #fffbf7 */
+            padding: 2.5rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+        }
+
+        .form-contact-input {
+            width: 100%;
+            padding: 1.2rem 1.5rem;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 1em;
+            box-sizing: border-box;
+            color: #333;
+        }
+
+        .form-contact-input::placeholder {
+            color: #888;
+        }
+
+        .form-contact-input:focus {
+            outline: none;
+            border-color: #5f0675;
+            box-shadow: 0 0 0 2px rgba(106, 50, 159, 0.2);
+        }
+
+        .form-contact-button {
+            width: 100%;
+            padding: 1.2rem 1.5rem;
+            background-color: #fdbf21;
+            color: #5f0675;
+            border: none;
+            border-radius: 4px;
+            font-size: 1.1em;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s ease, color 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-top: 1rem;
+        }
+
+        .form-contact-button:hover {
+            background-color: #e0a01a;
+            color: #5f0675;
+        }
+
+        /* Media Queries para responsividade do formulário */
+        @media (max-width: 768px) {
+            .form-contact-section {
+                padding: 3rem 1.5rem;
+            }
+
+            .form-contact-wrapper {
+                flex-direction: column;
+                gap: 2rem;
+            }
+
+            .form-contact-text {
+                text-align: center;
+            }
+
+            .form-contact-text h3 {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .form-contact-text h3 {
+                font-size: 1.6rem;
+            }
+
+            .benefit-card,
+            .form-contact-fields {
+                padding: 1.5rem;
+            }
+
+            .form-contact-input,
+            .form-contact-button {
+                padding: 1rem;
+                font-size: 0.9em;
+            }
+        }
+
+        /* Estilos do Botão Flutuante do WhatsApp */
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 40px;
+            right: 40px;
+            background-color: #25d366;
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.4);
+            z-index: 1000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+
+        .whatsapp-float:hover {
+            background-color: #1DA851;
+            transform: scale(1.05);
+        }
+
+        .whatsapp-float i {
+            color: white;
+        }
+
+        /* Responsividade geral */
+        @media (max-width: 1024px) {
+            #hero-banner h1 {
+                font-size: 3rem;
+            }
+
+            #hero-banner p {
+                font-size: 1.2rem;
+            }
+
+            .content-section .text-column h2 {
+                font-size: 2rem;
+            }
+
+            .benefits-section h2 {
+                font-size: 2.2rem;
+            }
+
+            .secondary-banner h2 {
+                font-size: 2.2rem;
+            }
+
+            .secondary-banner p {
+                font-size: 1rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            nav .max-w-7xl {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            nav ul {
+                /* Remove 'hidden' do Tailwind aqui, Alpine.js vai gerenciar */
+                flex-direction: column;
+                width: 100%;
+                text-align: center;
+            }
+
+            nav ul li {
+                margin: 0.5rem 0;
+            }
+
+            nav .btn-cta {
+                margin-top: 1rem;
+                width: 100%;
+                text-align: center;
+            }
+
+            #hero-banner {
+                padding: 6rem 1.5rem;
+                min-height: 400px;
+            }
+
+            #hero-banner h1 {
+                font-size: 2.5rem;
+            }
+
+            #hero-banner p {
+                font-size: 1rem;
+            }
+
+            .secondary-banner {
+                padding: 3rem 1.5rem;
+                min-height: 350px;
+                /* Manter alinhado à esquerda em mobile */
+                align-items: flex-start;
+                text-align: left;
+            }
+
+            .secondary-banner h2 {
+                font-size: 1.8rem;
+            }
+
+            .secondary-banner p {
+                font-size: 0.9rem;
+            }
+
+            .content-section {
+                flex-direction: column;
+                margin: 2rem auto;
+                padding: 1.5rem;
+                gap: 1.5rem;
+            }
+
+            .content-section.reverse-layout {
+                flex-direction: column;
+                /* Em mobile, sempre em coluna */
+            }
+
+            .content-section .text-column h2 {
+                font-size: 1.8rem;
+            }
+
+            .benefits-section {
+                padding: 3rem 1.5rem;
+            }
+
+            .benefits-section h2 {
+                font-size: 1.8rem;
+            }
+
+            .benefits-grid {
+                grid-template-columns: 1fr;
+                /* Uma coluna em mobile */
+            }
+
+            .purple-call-to-action-section {
+                padding: 3rem 1.5rem;
+            }
+
+            .purple-call-to-action-section h2 {
+                font-size: 2rem;
+            }
+
+            .form-contact-section {
+                padding: 3rem 1.5rem;
+            }
+
+            .form-contact-wrapper {
+                flex-direction: column;
+                gap: 2rem;
+
+            }
+
+            .form-contact-text {
+                text-align: center;
+            }
+
+            .form-contact-text h3 {
+                font-size: 2rem;
+            }
+
+            footer .footer-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .footer-contact-info,
+            .footer-social-icons {
+                text-align: center;
+                justify-content: center;
+            }
+
+            /* Responsividade WhatsApp Float */
+            .whatsapp-float {
+                width: 50px;
+                height: 50px;
+                bottom: 20px;
+                right: 20px;
+                font-size: 25px;
+            }
+        }
+    
+@media (max-width: 768px) {
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+</style>
+</head>
+
+<body class="text-gray-800">
+    <noscript>
+        <iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-WG4X49RZ"
+            style="display:none;visibility:hidden" width="0">
+        </iframe>
+    </noscript>
+    <noscript>
+        <iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-WG4X49RZ"
+            style="display:none;visibility:hidden" width="0">
+        </iframe>
+    </noscript>
+     <nav class="navbar text-white px-6 py-4" x-data="{ open: false, openDropdown: false }">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <a href="index.html">
+                <img alt="Logo Gestão Que Vende" class="h-16 md:h-20" src="./imagens/logo.png"/>
+            </a>
+            <button @click="open = !open" class="text-white lg:hidden focus:outline-none">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M4 6h16M4 12h16m-4 6h4" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+                </svg>
+            </button>
+            <ul class="flex space-x-8 lg:flex hidden items-center" id="navbar-links">
+                <li><a class="hover:text-[#fdbf21]" href="index.html">Home</a></li>
+                <li><a class="hover:text-[#fdbf21]" href="quem-somos.html">Quem Somos</a></li>
+                <li><a class="hover:text-[#fdbf21]" href="contato.html">Contato</a></li>
+                <li><a class="hover:text-[#fdbf21]" href="automacao.html">Agente IA</a></li>
+                <li class="relative group">
+                    <a @click.prevent="openDropdown = !openDropdown" class="hover:text-[#fdbf21]" href="servicos.html">
+                        Serviços
+                        <i class="fas fa-caret-down ml-1"></i>
+                    </a>
+                    <div @click.away="openDropdown = false" class="absolute top-full left-0 mt-2 bg-white text-[#3b077d] rounded-lg shadow-lg w-56 origin-top transition-all duration-200 z-50" x-show="openDropdown" x-transition:enter="transition ease-out duration-200" x-transition:enter-end="opacity-100 transform scale-y-100" x-transition:enter-start="opacity-0 transform scale-y-0" x-transition:leave="transition ease-in duration-150" x-transition:leave-end="opacity-0 transform scale-y-0" x-transition:leave-start="opacity-100 transform scale-y-100">
+                        <a class="block px-4 py-2 hover:bg-gray-100" href="automacao.html">Agente IA</a>
+                        <a class="block px-4 py-2 hover:bg-gray-100" href="consultoria.html">Consultoria</a>
+                        <a class="block px-4 py-2 hover:bg-gray-100" href="google-ads2.html">Google Ads</a>
+                        <a class="block px-4 py-2 hover:bg-gray-100" href="google-ads2.html">Google Meu Negócio</a>
+                        <a class="block px-4 py-2 hover:bg-gray-100" href="google-ads2.html">Linkedin ads</a>
+                        <a class="block px-4 py-2 hover:bg-gray-100" href="google-ads2.html">Meta Ads</a>
+                        <a class="block px-4 py-2 hover:bg-gray-100" href="google-ads2.html">TikTok Ads</a>
+                        <a class="block px-4 py-2 hover:bg-gray-100" href="google-ads2.html">YouTube Ads</a>
+                    </div>
+                </li>
+            </ul>
+            <ul x-show="open" @click.away="open = false" class="absolute top-20 right-6 bg-white w-48 text-[#3b077d] rounded-lg shadow-lg z-50 py-2 transition-all duration-200 lg:hidden">
+                <li><a class="block px-4 py-2 hover:bg-gray-100" href="index.html">Home</a></li>
+                <li><a class="block px-4 py-2 hover:bg-gray-100" href="quem-somos.html">Quem Somos</a></li>
+                <li><a class="block px-4 py-2 hover:bg-gray-100" href="contato.html">Contato</a></li>
+                <li><a class="block px-4 py-2 hover:bg-gray-100" href="automacao.html">Agente IA</a></li>
+                <li class="relative">
+                    <a @click.prevent="openDropdown = !openDropdown" class="block px-4 py-2 hover:bg-gray-100" href="servicos.html">
+                        Serviços
+                        <i class="fas fa-caret-down ml-1"></i>
+                    </a>
+                    <div @click.away="openDropdown = false" class="mt-2 bg-gray-50 text-[#3b077d] rounded-lg shadow-inner w-full" x-show="openDropdown">
+                        <a class="block px-6 py-2 hover:bg-gray-200" href="automacao.html">Agente IA</a>
+                        <a class="block px-6 py-2 hover:bg-gray-200" href="consultoria.html">Consultoria</a>
+                        <a class="block px-6 py-2 hover:bg-gray-200" href="google-ads2.html">Google Ads</a>
+                        <a class="block px-6 py-2 hover:bg-gray-200" href="google-ads2.html">Google Meu Negócio</a>
+                        <a class="block px-6 py-2 hover:bg-gray-200" href="google-ads2.html">Linkedin ads</a>
+                        <a class="block px-6 py-2 hover:bg-gray-200" href="google-ads2.html">Meta Ads</a>
+                        <a class="block px-6 py-2 hover:bg-gray-200" href="google-ads2.html">TikTok Ads</a>
+                        <a class="block px-6 py-2 hover:bg-gray-200" href="google-ads2.html">YouTube Ads</a>
+                    </div>
+                </li>
+            </ul>
+            <a class="bg-[#ffa500] text-[#3b077d] font-semibold py-2 px-4 rounded hover:bg-[#fdbf21] transition lg:block hidden" href="#contato">Fale Conosco</a>
+        </div>
+    </nav>
+<header class="hero-section">
+ <div class="container">
+  <div class="hero-content">
+   <p class="subtitle">
+   </p>
+   <h1>
+    Acelere Suas Vendas com Tráfego Pago de Alta Performance.
+    <span class="highlight">
+    </span>
+   </h1>
+   <p class="description">
+    Gestão que Vende: Seu Tráfego Pago na Primeira Página!
+    Cansado de ser invisível? A Gestão que Vende é especialista em tráfego pago. Colocamos sua marca no
+    topo do Google e das redes sociais, atraindo os clientes certos e transformando cliques em vendas
+    reais para o seu negócio.
+   </p>
+   <a href="google-ads2.html" style="text-decoration: none;">
+    <button style="background-color: #f7aa2d; color: #5f0675; padding: 10px 20px; border: none; border-radius: 15px; cursor: pointer; font-weight: bold;">Conheça nossas soluções!</button>
+   </a>
+  </div>
+  <div class="hero-image">
+  </div>
+ </div>
+</header>
+    <section class="seo-section">
+        <div class="container mx-auto px-4">
+            <h2 class="mb-4">
+                Construa Sua Presença Digital com Tráfego Pago
+            </h2>
+            <p class="text-gray-700">
+                Alcance autoridade online através de estratégias avançadas de tráfego pago e campanhas de alta
+                performance. Nossa equipe da Gestão que Vende desenvolve soluções que garantem visibilidade e
+                posicionamento superior nas buscas e redes sociais. Construa uma presença digital sólida que atrai e
+                converte seu público-alvo com velocidade e precisão.
+            </p>
+        </div>
+    </section>
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-image-container">
+                <img alt="Mulher trabalhando em um laptop" class="hero-image" src="./imagens/estrategiahome.png">
+                </img>
+            </div>
+            <div class="hero-content-and-services">
+                <div class="strategic-overview">
+                    <h1 class="text-[#5f0675]" style="font-size: 2em; ">
+                        Tráfego Pago que Vende de Verdade!
+                    </h1>
+                    <p class="description">
+                        Oferecemos campanhas de tráfego pago sob medida para atrair clientes qualificados, otimizar
+                        sua presença nos canais certos e impulsionar suas vendas. Cada clique é pensado para
+                        maximizar seu retorno sobre investimento e garantir um crescimento acelerado e lucrativo.
+                    </p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="icon-circle">
+                            <i class="fas fa-desktop text-2xl">
+                            </i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-xl text-gray-800 mb-2">
+                                Anúncios em Redes Sociais
+                            </h3>
+                            <p class="text-gray-700 mb-3">
+                                Conecte-se com seu público ideal onde ele está! Desenvolvemos campanhas criativas e
+                                segmentadas para Facebook, Instagram, LinkedIn e outras plataformas, impulsionando
+                                engajamento e conversões.
+                            </p>
+                            <a class="hover:underline font-semibold" href="google-ads2.html" style="color: #5f0675;">
+                                Conheça o serviço
+                            </a>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <div class="icon-circle">
+                            <i class="fas fa-chart-bar text-2xl">
+                            </i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-xl text-gray-800 mb-2">
+                                Campanhas Google Ads
+                            </h3>
+                            <p class="text-gray-700 mb-3">
+                                Atraia clientes no exato momento da busca! Criamos anúncios estratégicos no Google para
+                                garantir sua marca no topo, gerando cliques qualificados e vendas imediatas para seu
+                                negócio.
+                            </p>
+                            <a class="hover:underline font-semibold" href="google-ads2.html" style="color: #5f0675;">
+                                Conheça o serviço
+                            </a>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <div class="icon-circle">
+                            <i class="fas fa-bullhorn text-2xl">
+                            </i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-xl text-gray-800 mb-2">
+                                Otimização de Anúncios
+                            </h3>
+                            <p class="text-gray-700 mb-3">
+                                Maximize seu ROI! Monitoramos e otimizamos suas campanhas de tráfego pago
+                                constantemente, garantindo que cada centavo investido traga o melhor resultado e a maior
+                                lucratividade para você.
+                            </p>
+                            <a class="hover:underline font-semibold" href="google-ads2.html" style="color: #5f0675;">
+                                Conheça o serviço
+                            </a>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <div class="icon-circle">
+                            <i class="fas fa-file-alt text-2xl">
+                            </i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-xl text-gray-800 mb-2">
+                                Remarketing Estratégico
+                            </h3>
+                            <p class="text-gray-700 mb-3">
+                                Não perca nenhuma oportunidade! Reengaje visitantes que já demonstraram interesse em seu
+                                negócio com anúncios persuasivos, transformando curiosos em clientes fiéis.
+                            </p>
+                            <a class="hover:underline font-semibold" href="google-ads2.html" style="color: #5f0675;">
+                                Conheça o serviço
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="w-full h-[530px] bg-cover bg-center" style="background-image: url('./imagens/banner3.png');">
+    </section>
+    <section class="performance-section">
+        <div class="container">
+            <h2 class="performance-title">
+                Como cuidamos da performance do seu projeto?
+            </h2>
+            <p class="performance-subtitle">
+                Confira o passo-a-passo de como a Gestão Que Vende pode cuidar da performance do seu marketing digital
+                para
+                melhor crescimento no mundo digital.
+            </p>
+            <div class="steps-container">
+                <div class="step-item">
+                    <div class="step-number-wrapper">
+                        <span class="step-number">
+                            1
+                        </span>
+                    </div>
+                    <h3 class="step-title">
+                        Coleta de Briefing
+                    </h3>
+                    <p class="step-description">
+                        No início do projeto, lhe enviamos um briefing para entendermos melhor seu segmento e alinharmos
+                        as expectativas referente ao projeto e empresa.
+                    </p>
+                </div>
+                <div class="arrow-horizontal">
+                </div>
+                <div class="step-item">
+                    <div class="step-number-wrapper">
+                        <span class="step-number">
+                            2
+                        </span>
+                    </div>
+                    <h3 class="step-title">
+                        Análise
+                    </h3>
+                    <p class="step-description">
+                        Com o briefing preenchido, nossa equipe já pode dar início a análise do projeto, para
+                        conseguirmos traçar a melhor estratégia para sua empresa.
+                    </p>
+                </div>
+                <div class="arrow-horizontal">
+                </div>
+                <div class="step-item">
+                    <div class="step-number-wrapper">
+                        <span class="step-number">
+                            3
+                        </span>
+                    </div>
+                    <h3 class="step-title">
+                        Desenvolvimento
+                    </h3>
+                    <p class="step-description">
+                        Hora de colocar toda a estratégia em prática. É aqui, onde nossa equipe insere toda a estratégia
+                        analisada no seu projeto.
+                    </p>
+                </div>
+                <div class="arrow-horizontal">
+                </div>
+                <div class="step-item">
+                    <div class="step-number-wrapper">
+                        <span class="step-number">
+                            4
+                        </span>
+                    </div>
+                    <h3 class="step-title">
+                        Resultados
+                    </h3>
+                    <p class="step-description">
+                        Com todas as estratégias em ação é hora de analisar os resultados obtidos, buscando sempre
+                        caminhos para melhorar seus leads e vendas
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+ 
+
+
+    <section class="left-image-right-content-banner">
+        <div class="banner-image-wrapper">
+            <img alt="Profissional de marketing analisando dados" src="./imagens/banner4.png" />
+        </div>
+        <div class="banner-content-wrapper">
+            <h2>
+                Conquistando a Primeira Página do Google com Tráfego Pago
+            </h2>
+            <p>
+                Ao invés de esperar pelo ranqueamento orgânico do SEO, você pode aparecer nas posições de destaque de
+                forma quase instantânea.
+            </p>
+            <p>
+                O processo envolve escolher palavras-chave estratégicas que seu público busca, criar anúncios altamente
+                relevantes para essas buscas e definir um orçamento que se ajuste aos seus objetivos. A agilidade do
+                tráfego pago permite que você direcione seus anúncios exatamente para quem está procurando seu produto
+                ou serviço, garantindo visibilidade imediata. Para manter a performance, é crucial a otimização
+                contínua, ajustando campanhas e anúncios para maximizar resultados e controlar custos. É a sua solução
+                direta para visibilidade e resultados no Google.
+            </p>
+            <a class="banner-button"
+                href="https://wa.me/551142000671?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20os%C3%A2%C2%A0servi%C3%A7os%20da%20Gest%C3%A3o%20Que%20Vende.">
+                Fale com um especialista
+            </a>
+        </div>
+    </section>
+    <section class="vantagens-section">
+        <div class="vantagens-header">
+            <h2 class="vantagens-title">
+                Vantagens de modernizar seu negócio
+            </h2>
+            <p class="vantagens-description">
+                Veja abaixo as vantagens de modernizar sua empresa com serviços de
+                Marketing Digital.
+            </p>
+        </div>
+        <div class="vantagens-grid">
+            <div class="vantagem-item">
+                <h3 class="item-title">
+                    Alcance Estratégico
+                </h3>
+                <div class="item-hidden-content">
+                    <p>
+                        seu negócio no alvo, alcançando o público certo para resultados reais.
+                    </p>
+                </div>
+            </div>
+            <div class="vantagem-item">
+                <h3 class="item-title">
+                    Captação de lead
+                </h3>
+                <div class="item-hidden-content">
+                    <p>
+                        Aumente sua base de clientes com estratégias eficazes de captação de leads.
+                    </p>
+                </div>
+            </div>
+            <div class="vantagem-item">
+                <h3 class="item-title">
+                    Aumento de vendas
+                </h3>
+                <div class="item-hidden-content">
+                    <p>
+                        Impulsione suas vendas com táticas de marketing digital comprovadas.
+                    </p>
+                </div>
+            </div>
+            <div class="vantagem-item">
+                <h3 class="item-title">
+                    Mais visibilidade
+                </h3>
+                <div class="item-hidden-content">
+                    <p>
+                        Destaque-se no mercado e alcance um público muito maior.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="form-contact-section">
+        <div class="form-contact-wrapper">
+            <div class="form-contact-text">
+                <h3>
+                    Fale Conosco e Desvende o Potencial do seu Negócio!
+                </h3>
+                <p>
+                    Preencha o formulário ao lado ou entre em contato pelos nossos canais para iniciar uma parceria de
+                    sucesso. Estamos prontos para ajudar sua empresa a alcançar novos patamares.
+                </p>
+                <p>
+                    Respondemos em até 24h úteis.
+                </p>
+            </div>
+            <div class="form-contact-fields">
+                <input class="form-contact-input" id="nome" placeholder="Seu nome" type="text" />
+                <input class="form-contact-input" id="email" placeholder="Seu melhor e-mail" type="email" />
+                <input class="form-contact-input" id="telefone" placeholder="Seu telefone (com DDD)" type="tel" />
+                <textarea class="form-contact-input" id="mensagem" placeholder="Sua mensagem (opcional)"
+                    rows="5"></textarea>
+                <button class="form-contact-button" id="enviarWhatsapp" type="button">
+                    ENVIAR MENSAGEM
+                </button>
+            </div>
+        </div>
+    </section>
+    <footer class="mt-16">
+        <div class="text-gray-800 border-t border-gray-200">
+            <div
+                class="max-w-7xl mx-auto px-6 py-10 grid grid-cols-1 md:grid-cols-3 gap-8 items-center text-center md:text-left">
+                <div class="flex justify-center md:justify-start">
+                    <img alt="Logo Gestão Que Vende" class="w-40 h-auto" src="./imagens/logo2.png">
+                    </img>
+                </div>
+                <div class="text-sm space-y-1 text-center">
+                    <p class="font-semibold">
+                        Seg à Sex, 9h às 18h
+                    </p>
+                    <p>
+                        <i class="fas fa-phone text-pink-300 mr-1">
+                        </i>
+                        (11) 4200-0671
+                    </p>
+                </div>
+                <div class="flex justify-center md:justify-end space-x-4 text-xl">
+                    <div class="flex justify-center space-x-6 text-3xl">
+                        <a class="hover:text-[#4267B2]" href="https://www.facebook.com/profile.php?id=61550490554976"
+                            target="_blank">
+                            <i class="fab fa-facebook-f">
+                            </i>
+                        </a>
+                        <a class="hover:text-[#E1306C]" href="https://instagram.com/Vaniamello.trafego" target="_blank">
+                            <i class="fab fa-instagram">
+                            </i>
+                        </a>
+                        <a class="hover:text-[#0077B5]"
+                            href="https://www.linkedin.com/in/vania-mello-01bb8627?utm_source=share&amp;utm_campaign=share_via&amp;utm_content=profile&amp;utm_medium=ios_app"
+                            target="_blank">
+                            <i class="fab fa-linkedin-in">
+                            </i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="bg-[#5f0675] text-white py-6 text-center">
+            <p>
+                © 2025 Gestão Que Vende. Todos os direitos reservados.
+            </p>
+        </div>
+    </footer>
+    <a class="whatsapp-float"
+        href="https://wa.me/551142000671?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20os%C3%A2%C2%A0servi%C3%A7os%20da%20Gest%C3%A3o%20Que%20Vende."
+        target="_blank">
+        <i class="fab fa-whatsapp">
+            <script>
+                document.addEventListener('DOMContentLoaded', function () {
+                    const btnEnviarWhatsapp = document.getElementById('enviarWhatsapp');
+
+                    if (btnEnviarWhatsapp) {
+                        btnEnviarWhatsapp.addEventListener('click', function () {
+                            const nome = document.getElementById('nome').value;
+                            const email = document.getElementById('email').value;
+                            const telefone = document.getElementById('telefone').value;
+                            const mensagem = document.getElementById('mensagem').value;
+
+                            // Seu número de telefone do WhatsApp com o código do país (ex: 55 para Brasil)
+                            // Substitua '5511999998888' pelo seu número real!
+                            const numeroWhatsApp = '551142000671'; // <-- **Mude este para o seu número real!**
+
+                            // Monta a mensagem para o WhatsApp com os dados do formulário
+                            let textoMensagem = `Olá! Vim através do seu site.`;
+                            textoMensagem += `\n\nNome: ${nome}`;
+                            textoMensagem += `\nE-mail: ${email}`;
+                            textoMensagem += `\nTelefone: ${telefone}`;
+
+                            if (mensagem) { // Adiciona a mensagem opcional se ela existir
+                                textoMensagem += `\nMensagem: ${mensagem}`;
+                            }
+
+                            // Codifica a mensagem para ser usada na URL
+                            const mensagemCodificada = encodeURIComponent(textoMensagem);
+
+                            // **CORREÇÃO AQUI**: Use a variável 'mensagemCodificada' na URL.
+                            // E use a variável 'numeroWhatsApp' para o número de destino.
+                            const urlWhatsApp = `https://wa.me/${numeroWhatsApp}?text=${mensagemCodificada}`;
+
+                            // Abre o WhatsApp em uma nova aba
+                            window.open(urlWhatsApp, '_blank');
+                        });
+                    }
+                });
+            </script>
+            <script>
+                document.addEventListener('DOMContentLoaded', function () {
+                    const menuToggle = document.getElementById('menu-toggle');
+                    const navbarLinks = document.getElementById('navbar-links');
+                    
+                    // Adiciona a classe 'lg:hidden' e 'flex' para gerenciar o estado inicial no Tailwind
+                    // e garante que a lista de links não seja visível por padrão em mobile
+                    navbarLinks.classList.add('hidden', 'lg:flex');
+                    
+                    menuToggle.addEventListener('click', function () {
+                        // Alterna entre as classes 'hidden' e 'flex' para mostrar/esconder o menu
+                        navbarLinks.classList.toggle('hidden');
+                        navbarLinks.classList.toggle('flex-col');
+                        
+                        // Garante que o menu hambúrguer seja exibido corretamente em telas menores
+                        if (navbarLinks.classList.contains('flex-col')) {
+                             navbarLinks.classList.remove('lg:hidden');
+                        } else {
+                            navbarLinks.classList.add('lg:hidden');
+                        }
+                    });
+
+                    // Isso garante que o menu seja redefinido para o estado de desktop
+                    // se o usuário redimensionar a tela
+                    window.addEventListener('resize', function() {
+                        if (window.innerWidth >= 1024) {
+                            navbarLinks.classList.remove('hidden', 'flex-col');
+                            navbarLinks.classList.add('flex', 'space-x-8');
+                        } else {
+                            navbarLinks.classList.remove('flex', 'space-x-8');
+                            navbarLinks.classList.add('hidden', 'flex-col');
+                        }
+                    });
+                });
+            </script>
+
+</body>
+
+</html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leads Qualificados</title>
+    <style>
+        body {
+            background-color: #fffbf7;
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            display: flex;
+            max-width: 900px;
+            width: 95%;
+            margin: 20px;
+        }
+
+        .text-column {
+            flex: 1;
+            padding: 30px;
+            color: #333;
+        }
+
+        .image-column {
+            flex: 1;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .editable-image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 6px;
+        }
+
+        h2 {
+            font-size: 2.2em;
+            color: #1a1a1a;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .detail-item {
+            background-color: #f9f9f9;
+            border-left: 5px solid #5f0675;
+            padding: 15px;
+            margin-bottom: 10px;
+            border-radius: 4px;
+        }
+
+        .detail-item h3 {
+            font-size: 1.1em;
+            color: #5f0675;
+            margin-top: 0;
+            margin-bottom: 5px;
+        }
+
+        .detail-item p {
+            font-size: 0.9em;
+            color: #666;
+            margin-bottom: 0;
+        }
+
+        .highlight-box {
+            background-color: #ffe6e6;
+            border: 1px solid #ffcccc;
+            padding: 15px;
+            border-radius: 4px;
+            margin-top: 20px;
+            color: #555;
+            font-size: 0.9em;
+        }
+
+        .highlight-box strong {
+            color: #5f0675;
+            font-weight: bold;
+        }
+
+        .highlight-box .source {
+            font-size: 0.8em;
+            color: #888;
+            margin-top: 10px;
+            display: block;
+        }
+
+        /* Responsividade */
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+
+            .image-column {
+                padding-top: 0;
+            }
+        }
+    
+@media (max-width: 768px) {
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+</style>
+</head>
+<body>
+    <div class="container">
+        <div class="text-column">
+            <h2>Seu marketing está gerando leads, mas o comercial reclama</h2>
+            <div class="detail-item">
+                <h3>"Esses leads não têm orçamento"</h3>
+                <p>Mídia paga atraindo curiosos sem poder de compra real</p>
+            </div>
+            <div class="detail-item">
+                <h3>"Ninguém está no momento de compra"</h3>
+                <p>Conteúdo que atrai, mas não qualifica nem aquece os leads</p>
+            </div>
+            <div class="detail-item">
+                <h3>"São empresas fora do nosso perfil (ICP)"</h3>
+                <p>Estratégias sem foco no seu cliente ideal (ICP)</p>
+            </div>
+            <div class="detail-item">
+                <h3>"Estamos gastando mais e fechando menos"</h3>
+                <p>CAC subindo enquanto a taxa de conversão despenca</p>
+            </div>
+            <div class="highlight-box">
+                <strong>53% dos profissionais de marketing</strong> gastam mais da metade do seu orçamento em geração de leads, mas esses **leads acabam não sendo convertidos em clientes**
+                <span class="source">Fonte | Ruler</span>
+            </div>
+        </div>
+        <div class="image-column">
+            <img src="http://googleusercontent.com/file_content/2" alt="Homem pensativo" class="editable-image">
+        </div>
+    </div>
+</body>
+</html>

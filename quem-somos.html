@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <script>
+        (function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-WG4X49RZ');
+    </script>
+    <script>
+        (function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-WG4X49RZ');
+    </script>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>
+        Quem Somos - Gestão Que Vende
+    </title>
+    <link href="./imagens/logo2.png" rel="icon" type="image/png" />
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com">
+    </script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <script defer="" src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js">
+    </script>
+    <style>
+        /* CORRIGIDO AQUI: Adicionado 'html,' para aplicar a cor a todo o documento */
+        html,
+        body {
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            background-color: #fffbf7;
+            /* Cor de fundo desejada */
+        }
+
+        main {
+            flex: 1;
+        }
+
+        /* Estilos da sua Navbar ORIGINAL - Mantidas */
+        .navbar {
+            background-color: #5f0675;
+        }
+
+        /* Cor dos links da navbar (se não for sobrescrito por Tailwind) */
+        .navbar a {
+            color: #000000;
+            /* Ajustado para branco para visibilidade */
+        }
+
+        .navbar a:hover {
+            color: #ffa500;
+        }
+
+
+        /* Estilos adicionais para o menu mobile e dropdown Alpine.js */
+        /* Estes garantem que o menu se expande e contrai corretamente */
+        /* Para evitar flash de conteúdo não estilizado com Alpine.js */
+        [x-cloak] {
+            display: none !important;
+        }
+
+        /* Estilos para o Botão Flutuante do WhatsApp */
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 40px;
+            right: 40px;
+            background-color: #25d366;
+            /* Verde do WhatsApp */
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.4);
+            z-index: 1000;
+            /* Garante que fique acima de outros elementos */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+
+        .whatsapp-float:hover {
+            background-color: #1DA851;
+            /* Tom mais escuro no hover */
+            transform: scale(1.05);
+            /* Pequeno efeito de zoom */
+        }
+
+        .whatsapp-float i {
+            color: white;
+            /* Garante que o ícone seja branco */
+        }
+
+        /* Responsividade para telas menores */
+        @media (max-width: 768px) {
+            .whatsapp-float {
+                width: 50px;
+                height: 50px;
+                bottom: 20px;
+                right: 20px;
+                font-size: 25px;
+            }
+
+            /* Para o menu mobile da navbar */
+            .navbar .max-w-7xl {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .navbar ul {
+                flex-direction: column;
+                width: 100%;
+                text-align: center;
+            }
+
+            .navbar ul li {
+                margin: 0.5rem 0;
+            }
+
+            .navbar .btn-cta {
+                /* Usando btn-cta da navbar anterior, adaptando aqui */
+                margin-top: 1rem;
+                width: 100%;
+                text-align: center;
+            }
+        }
+
+
+        /* Seções de conteúdo e footer - Estilos existentes */
+        .custom-button {
+            position: absolute;
+            bottom: 40px;
+            right: 75%;
+            transform: translateX(-50%);
+            padding: 15px 20px;
+            font-size: 1rem;
+            background-color: #5f0675;
+            color: rgb(255, 255, 255);
+        }
+
+        .features-section {
+            background-color: #5f0675;
+        }
+
+        .feature {
+            background-color: #fffbf7;
+            color: #5f0675;
+        }
+
+        .bg-color {
+            background-color: #5f0675;
+            color: #B2F2B5;
+            padding: 1rem 0;
+        }
+
+        .overlay {
+            background-color: #5f0675;
+            padding: 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .btn {
+            background-color: #B2F2B5;
+            color: #5f0675;
+            padding: 1rem 2rem;
+            border-radius: 0.5rem;
+            text-decoration: none;
+            transition: 0.3s ease;
+            font-size: 30px;
+            background-color: #B2F2B5;
+        }
+
+        .btn:hover {
+            background-color: #B2F2B5;
+        }
+
+        /* Estilos do Rodapé (Footer) - Alinhamento e cores específicos */
+        footer {
+            background-color: #fffbf7;
+            /* Este footer é o pai do div cinza e do footer roxo */
+            color: #fffbf7;
+            /* Mantido por conta do footer filho roxo, mas o texto do div cinza será afetado */
+        }
+
+        /* Ajuste para espaçamento entre os parágrafos na seção "Quem Somos" */
+        /* Preferência por classes Tailwind no HTML, mas aqui está o CSS se necessário */
+        .lg\:w-1\/2 p:not(:last-child) {
+            /* Aplica margin-bottom a todos P, exceto o último */
+            margin-bottom: 16px;
+            /* Equivalente a mb-4 do Tailwind */
+        }
+
+        /* A cor do texto dentro da navbar precisa ser ajustada, pois o background é roxo */
+        .navbar .hover\:text-\[\#ffa500\] {
+            color: #000000;
+            /* Cor padrão branca para os links da navbar */
+        }
+
+        .navbar .hover\:text-\[\#ffa500\]:hover {
+            color: #ffa500;
+            /* Cor de hover laranja */
+        }
+
+        .banner-section {
+            background-color: #fffbf7;
+            /* Alterado de #ffffff para #fffbf7 */
+            padding-top: 4rem;
+            /* py-16 do Tailwind (16 * 0.25rem = 4rem = 64px) */
+            padding-bottom: 4rem;
+            /* py-16 do Tailwind */
+        }
+
+        .banner-container {
+            max-width: 80rem;
+            /* max-w-7xl do Tailwind (1280px) */
+            margin-left: auto;
+            /* mx-auto do Tailwind */
+            margin-right: auto;
+            /* mx-auto do Tailwind */
+            padding-left: 1.5rem;
+            /* px-6 do Tailwind (24px) */
+            padding-right: 1.5rem;
+            /* px-6 do Tailwind */
+            display: flex;
+            /* flex do Tailwind */
+            flex-direction: column;
+            /* flex-col do Tailwind */
+            align-items: center;
+            /* items-center do Tailwind */
+            gap: 2rem;
+            /* gap-8 do Tailwind (32px) */
+        }
+
+        /* Estilos responsivos para telas grandes (lg) */
+        @media (min-width: 1024px) {
+
+            /* Ponto de interrupção 'lg' do Tailwind */
+            .banner-container {
+                flex-direction: row;
+                /* lg:flex-row do Tailwind */
+            }
+
+            .image-column {
+                width: 50%;
+                /* lg:w-1/2 do Tailwind */
+                justify-content: center;
+                /* Mantido para centralizar imagem se for menor que a coluna */
+            }
+
+            .text-column {
+                width: 50%;
+                /* lg:w-1/2 do Tailwind */
+                text-align: left;
+                /* lg:text-left do Tailwind */
+            }
+        }
+
+        /* Estilos para a Coluna da Imagem */
+        .image-column {
+            width: 100%;
+            /* w-full do Tailwind */
+            display: flex;
+            /* Adicionado para centralizar a imagem */
+            justify-content: center;
+            /* justify-center do Tailwind */
+        }
+
+        .image-column img {
+            width: 100%;
+            /* w-full do Tailwind */
+            /* max-w-md do Tailwind (448px) */
+            height: auto;
+            /* h-auto do Tailwind */
+            border-radius: 0.75rem;
+
+        }
+
+        /* Estilos para a Coluna do Texto */
+        .text-column {
+            width: 100%;
+            /* w-full do Tailwind */
+            text-align: left;
+            /* text-center do Tailwind */
+            /* Se quiser limitar a largura do texto, adicione uma max-width aqui também, por exemplo: */
+            /* max-width: 28rem; Igual ao max-w-md da imagem para alinhar */
+        }
+
+        .text-column h2 {
+            font-size: 2.25rem;
+            /* text-4xl do Tailwind (36px) */
+            font-weight: 700;
+            /* font-bold do Tailwind */
+            margin-bottom: 1rem;
+            /* mb-4 do Tailwind (16px) */
+            color: #5f0675;
+            /* text-[#5f0675] */
+        }
+
+        .text-column h3 {
+            font-size: 1.25rem;
+            /* text-xl do Tailwind (20px) */
+            font-weight: 600;
+            /* font-semibold do Tailwind */
+            margin-bottom: 1rem;
+            /* mb-4 do Tailwind */
+            color: #000000;
+            /* text-[#000000] */
+        }
+
+        .text-column p {
+
+            margin-bottom: 1rem;
+            /* mb-4 do Tailwind (para espaçamento entre parágrafos) */
+        }
+
+        .text-column p:last-of-type {
+            /* Remove margin-bottom do último parágrafo */
+            margin-bottom: 0;
+        }
+
+        /* Estilos para a Seção da Galeria */
+        .gallery-section {
+            background-color: #fffbf7;
+            /* Alterado para #fffbf7 */
+            padding-top: 4rem;
+            /* py-16 */
+            padding-bottom: 4rem;
+            /* py-16 */
+        }
+
+        .gallery-container {
+            max-width: 80rem;
+            /* max-w-7xl */
+            margin-left: auto;
+            /* mx-auto */
+            margin-right: auto;
+            /* mx-auto */
+            padding-left: 1.5rem;
+            /* px-6 */
+            padding-right: 1.5rem;
+            /* px-6 */
+        }
+
+        /* Contêiner para as 3 Fotos e seus textos */
+        .photo-grid {
+            display: flex;
+            /* flex */
+            flex-direction: column;
+            /* flex-col (padrão para mobile: uma foto por linha) */
+            gap: 2rem;
+            /* gap-8 */
+            margin-bottom: 3rem;
+            /* mb-12 (ajuste conforme necessário para espaçamento entre fotos e texto) */
+            align-items: center;
+            /* Centraliza as fotos em mobile */
+        }
+
+        /* Estilos para cada item de foto (incluindo nome e função) */
+        .photo-grid .photo-item {
+            width: 100%;
+            /* w-full */
+            max-width: 24rem;
+            /* max-w-sm (ajuste o tamanho máximo de cada foto em mobile) */
+            text-align: center;
+            /* Centraliza o texto dentro de cada item */
+        }
+
+        .photo-grid .photo-item img {
+            width: 100%;
+            /* w-full */
+            height: auto;
+            /* h-auto */
+            border-radius: 0.75rem;
+            /* rounded-xl */
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            /* shadow-xl */
+            margin-bottom: 1rem;
+            /* Espaçamento entre a imagem e o nome */
+        }
+
+        .photo-grid .photo-item h3 {
+            font-size: 1.25rem;
+            /* text-xl */
+            font-weight: 600;
+            /* font-semibold */
+            color: #5f0675;
+            /* Cor do nome */
+            margin-bottom: 0.5rem;
+            /* Espaçamento entre o nome e a função */
+        }
+
+        .photo-grid .photo-item p {
+            font-size: 1rem;
+            /* text-base */
+            color: #4b5563;
+            /* Cor da função */
+            margin-bottom: 0;
+            /* Remover margem extra de p */
+        }
+
+
+        /* Responsividade para telas médias (md) e grandes (lg) */
+        @media (min-width: 768px) {
+
+            /* md breakpoint */
+            .photo-grid {
+                flex-direction: row;
+                /* md:flex-row (três fotos em linha) */
+                flex-wrap: wrap;
+                /* Permite quebrar linha se não couber (embora com 3 e w-1/3 deva caber) */
+                justify-content: center;
+                /* Centraliza as fotos quando estão em linha */
+            }
+
+            .photo-grid .photo-item {
+                width: calc(33.333% - (2rem * 2 / 3));
+                /* md:w-1/3 - calcula o gap para 3 colunas */
+                max-width: none;
+                /* Remove a largura máxima para que w-1/3 funcione */
+            }
+        }
+
+        /* Ajuste fino para telas maiores se necessário, caso 3 fotos em linha fiquem muito pequenas */
+        /* @media (min-width: 1024px) { */
+        /* .photo-grid .photo-item { */
+        /* width: calc(33.333% - (2rem * 2 / 3)); Apenas para reafirmar ou ajustar */
+        /* } */
+        /* } */
+
+
+        /* Estilos para o Conteúdo de Texto Abaixo das Fotos */
+        .content-below-photos {
+            text-align: center;
+            /* Centraliza o texto */
+            margin-top: rem;
+            /* Espaçamento entre as fotos e o conteúdo */
+        }
+
+        .content-below-photos h2 {
+            font-size: 2.25rem;
+            /* text-4xl */
+            font-weight: 700;
+            /* font-bold */
+            margin-bottom: 1rem;
+            /* mb-4 */
+            color: #5f0675;
+            /* Sua cor personalizada */
+        }
+
+        .content-below-photos p {
+            font-size: 1.125rem;
+            /* text-lg */
+            line-height: 1.625;
+            /* leading-relaxed */
+            color: #4b5563;
+            /* text-gray-700 */
+            max-width: 60rem;
+            /* max-w-3xl para o parágrafo */
+            margin-left: auto;
+            /* mx-auto para centralizar o parágrafo */
+            margin-right: auto;
+            /* mx-auto para centralizar o parágrafo */
+        }
+
+        /* Seção de Banner "ads2.png" */
+        .secondary-banner {
+            background-image: url('./imagens/quemsomos2.png');
+            /* Removido o gradiente escuro */
+            background-size: cover;
+            background-position: center;
+            padding: 5rem 2rem;
+            display: flex;
+            flex-direction: column;
+            /* Manter como coluna para o layout principal */
+            justify-content: center;
+            align-items: flex-start;
+            /* Alinhar itens ao início (esquerda) */
+            min-height: 450px;
+            color: white;
+            text-align: left;
+            /* Alinhar texto à esquerda */
+            position: relative;
+            /* Necessário para posicionar o conteúdo */
+        }
+
+        .secondary-banner .content-wrapper {
+            max-width: 100%;
+            /* Ocupar toda a largura do pai */
+            margin-left: 5%;
+            /* Adicionar um espaçamento da borda esquerda */
+            z-index: 2;
+            /* Garantir que o conteúdo esteja acima da imagem */
+        }
+
+        /* Opcional: para garantir que o texto não "vaze" em telas pequenas */
+        @media (max-width: 768px) {
+            .secondary-banner .content-wrapper {
+                margin-left: 20px;
+                /* Ajuste para telas menores */
+                margin-right: 20px;
+            }
+        }
+
+        .secondary-banner h2 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+            max-width: 700px;
+            /* Limita a largura do título para a esquerda */
+        }
+
+        .secondary-banner p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            max-width: 900px;
+            /* Limita a largura do parágrafo para a esquerda */
+            margin-bottom: 2rem;
+        }
+
+        .secondary-banner .btn-custom {
+            background-color: #fdbf21;
+            color: #5f0675;
+            padding: 0.8rem 1.8rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: background-color 0.3s ease, color 0.3s ease;
+            display: inline-block;
+            /* Para que o padding funcione corretamente */
+            margin-top: 1rem;
+            /* Espaçamento do parágrafo */
+        }
+
+        .secondary-banner .btn-custom:hover {
+            background-color: #e0a01a;
+        }
+    
+@media (max-width: 768px) {
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+</style>
+</head>
+
+<body class="text-gray-800">
+    <noscript>
+        <iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-WG4X49RZ"
+            style="display:none;visibility:hidden" width="0">
+        </iframe>
+    </noscript>
+    <noscript>
+        <iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-WG4X49RZ"
+            style="display:none;visibility:hidden" width="0">
+        </iframe>
+    </noscript>
+    <nav class="navbar text-white px-6 py-4" x-data="{ open: false }">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <a href="index.html">
+                <img alt="Logo Gestão Que Vende" class="h-16 md:h-20" src="./imagens/logo.png" />
+            </a>
+            <button @click="open = !open" class="text-white lg:hidden focus:outline-none">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewbox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path d="M4 6h16M4 12h16m-4 6h4" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+                    </path>
+                </svg>
+            </button>
+            <ul class="flex space-x-8 lg:flex hidden items-center" id="navbar-links" x-data="{ openDropdown: false }">
+                <li>
+                    <a class="hover:text-[#fdbf21]" href="index.html">
+                        Home
+                    </a>
+                </li>
+                <li>
+                    <a class="hover:text-[#fdbf21]" href="quem-somos.html">
+                        Quem Somos
+                    </a>
+                </li>
+                <li>
+                    <a class="hover:text-[#fdbf21]" href="contato.html">
+                        Contato
+                    </a>
+                </li>
+                <li>
+                    <a class="hover:text-[#fdbf21]" href="automacao.html">
+                        Agente IA
+                    </a>
+                </li>
+                <li class="relative group">
+                    <a @click.prevent="openDropdown = !openDropdown" class="hover:text-[#fdbf21]" href="servicos.html">
+                        Serviços
+                        <i class="fas fa-caret-down ml-1">
+                        </i>
+                    </a>
+                    <div @click.away="openDropdown = false"
+                        class="absolute top-full left-0 mt-2 bg-white text-[#3b077d] rounded-lg shadow-lg w-56 origin-top transition-all duration-200 z-50"
+                        x-show="openDropdown" x-transition:enter="transition ease-out duration-200"
+                        x-transition:enter-end="opacity-100 transform scale-y-100"
+                        x-transition:enter-start="opacity-0 transform scale-y-0"
+                        x-transition:leave="transition ease-in duration-150"
+                        x-transition:leave-end="opacity-0 transform scale-y-0"
+                        x-transition:leave-start="opacity-100 transform scale-y-100">
+                        <a class="block px-4 py-2 hover:bg-gray-100" href="automacao.html">
+                            Agente IA
+                        </a>
+                        <a class="block px-4 py-2 hover:bg-gray-100" href="consultoria.html">
+                            Consultoria
+                        </a>
+                        <a class="block px-4 py-2 hover:bg-gray-100" href="google-ads2.html">
+                            Google Ads
+                        </a>
+                        <a class="block px-4 py-2 hover:bg-gray-100" href="google-ads2.html">
+                            Google Meu Negócio
+                        </a>
+                        <a class="block px-4 py-2 hover:bg-gray-100" href="google-ads2.html">
+                            Linkedin ads
+                        </a>
+                        <a class="block px-4 py-2 hover:bg-gray-100" href="google-ads2.html">
+                            Meta Ads
+                        </a>
+                        <a class="block px-4 py-2 hover:bg-gray-100" href="google-ads2.html">
+                            TikTok Ads
+                        </a>
+                        <a class="block px-4 py-2 hover:bg-gray-100" href="google-ads2.html">
+                            YouTube Ads
+                        </a>
+                    </div>
+                </li>
+            </ul>
+            <a class="bg-[#ffa500] text-[#3b077d] font-semibold py-2 px-4 rounded hover:bg-[#fdbf21] transition hidden lg:block"
+                href="#contato">
+                Fale Conosco
+            </a>
+        </div>
+        <div x-show="open" @click.away="open = false" x-cloak class="lg:hidden mt-4">
+            <ul class="flex flex-col items-center space-y-4 text-center">
+                <li>
+                    <a class="hover:text-[#fdbf21]" href="index.html">
+                        Home
+                    </a>
+                </li>
+                <li>
+                    <a class="hover:text-[#fdbf21]" href="quem-somos.html">
+                        Quem Somos
+                    </a>
+                </li>
+                <li>
+                    <a class="hover:text-[#fdbf21]" href="contato.html">
+                        Contato
+                    </a>
+                </li>
+                <li>
+                    <a class="hover:text-[#fdbf21]" href="automacao.html">
+                        Agente IA
+                    </a>
+                </li>
+                <li x-data="{ openMobileDropdown: false }" class="w-full">
+                    <a @click.prevent="openMobileDropdown = !openMobileDropdown" class="hover:text-[#fdbf21] block py-2" href="servicos.html">
+                        Serviços
+                        <i class="fas fa-caret-down ml-1"></i>
+                    </a>
+                    <ul x-show="openMobileDropdown" x-cloak class="mt-2 text-gray-800 bg-white shadow-lg rounded-md">
+                        <li><a class="block px-4 py-2 hover:bg-gray-100" href="automacao.html">Agente IA</a></li>
+                        <li><a class="block px-4 py-2 hover:bg-gray-100" href="consultoria.html">Consultoria</a></li>
+                        <li><a class="block px-4 py-2 hover:bg-gray-100" href="google-ads2.html">Google Ads</a></li>
+                        <li><a class="block px-4 py-2 hover:bg-gray-100" href="google-ads2.html">Google Meu Negócio</a></li>
+                        <li><a class="block px-4 py-2 hover:bg-gray-100" href="google-ads2.html">Linkedin ads</a></li>
+                        <li><a class="block px-4 py-2 hover:bg-gray-100" href="google-ads2.html">Meta Ads</a></li>
+                        <li><a class="block px-4 py-2 hover:bg-gray-100" href="google-ads2.html">TikTok Ads</a></li>
+                        <li><a class="block px-4 py-2 hover:bg-gray-100" href="google-ads2.html">YouTube Ads</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a class="bg-[#ffa500] text-[#3b077d] font-semibold py-2 px-4 rounded hover:bg-[#fdbf21] transition mt-4 inline-block"
+                        href="#contato">
+                        Fale Conosco
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    <main>
+        <section class="pt-24 px-6">
+            <div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-10">
+                <div class="lg:w-1/2 w-full text-center lg:text-left">
+                    <h2 class="text-4xl font-bold mb-4 text-[#5f0675] font-size">
+                        Quem somos
+                    </h2>
+                    <p class="text-2xl leading-relaxed text-black-700 mb-4">
+                        A Gestão que Vende nasceu com um propósito claro: ajudar empresas a venderem mais com
+                        estratégia, inteligência e resultado real.
+                    </p>
+                    <p class="mb-4 text-2xl">
+                        Somos uma agência full service especializada em tráfego pago, automação e comunicação integrada,
+                        focada em gerar crescimento previsível e escalável para negócios locais, e-commerce e marcas
+                        que desejam ir além do básico.
+                    </p>
+                    <p class="mb-4 text-2xl">
+                        Sabemos que muitos empresários já investiram em anúncios sem retorno, por
+                        isso oferecemos muito
+                        mais que gestão de tráfego: entregamos diagnóstico, estratégia, automação de processos e
+                        acompanhamento próximo, para garantir que cada investimento gere resultado.
+                    </p>
+                    <p class="mb-4 text-2xl">
+                        Além disso, somos uma agência certificada pelo Google, o que comprova nossa
+                        qualificação técnica
+                        e alinhamento com as melhores práticas do marketing digital.
+                    </p>
+                </div>
+                <div class="lg:w-1/2 w-full flex flex-col items-center lg:items-end">
+                    <img alt="Vania Mello" class="w-full max-w-sm h-auto rounded-xl shadow-xl mb-6"
+                        src="./imagens/Foto vania.png" />
+                    <div class="text-center lg:text-right w-full max-w-sm">
+                        <h2 class="text-4xl font-bold mb-4 text-[#5f0675]">
+                            Vania Mello
+                        </h2>
+                        <h3 class="text-xl text-[#000000] font-semibold mb-4">
+                            Fundadora &amp; CEO
+                        </h3>
+                        <p class="text-sm leading-relaxed text-gray-700">
+                            Especialista em tráfego pago e estratégias digitais e fundadora da Gestão Que Vende. Com
+                            anos de experiência no setor, ela lidera com paixão, visão estratégica e compromisso com os
+                            resultados dos
+                            clientes.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="banner-section">
+            <div class="banner-container">
+                <div class="image-column">
+                    <img alt="Sua Imagem de Banner" src="./imagens/astro1.png" />
+                </div>
+                <div class="text-column">
+                    <h2>
+                        Nosso diferencial está em olhar o todo!
+                    </h2>
+                    <p class="mb-4 text-2xl">
+                        Não analisamos só cliques ou impressões — avaliamos o
+                        funil completo, o comportamento do consumidor, a jornada de compra, a estrutura do site, o
+                        atendimento e automatizamos etapas para corrigir gargalos, aumentar conversões e otimizar tempo
+                        e recursos.
+                    </p>
+                    <p class="mb-4 text-2xl">
+                        Combinamos inteligência humana com tecnologia para escalar negócios com eficiência.
+                        Automatizamos
+                        desde o primeiro contato com o lead até o pós-venda, garantindo uma comunicação contínua,
+                        personalizada e estratégica.
+                    </p>
+
+
+                </div>
+            </div>
+        </section>
+        <section class="gallery-section">
+            <div class="gallery-container">
+                <div class="content-below-photos">
+                    <h2>
+                        Conheça nosso time
+                    </h2>
+                    <p>
+                        Nosso time é formado por profissionais com experiência prática, certificações reconhecidas e,
+                        acima de tudo, comprometimento com o seu resultado. Cada cliente é único, e por isso, criamos
+                        estratégias personalizadas, com foco no que realmente importa: vendas.
+                    </p>
+                    <h2>
+                    </h2>
+                    <br>
+                </div>
+                <div class="photo-grid">
+                    <div class="photo-item">
+                        <img alt="Rafaela Mello " src="./imagens/fotorafa.png" />
+                        <h3>
+                            Rafaela
+                        </h3>
+                        <p>
+                            Gerente de Projetos
+                        </p>
+                    </div>
+                    <div class="photo-item">
+                        <img alt="Lucas Blanco" src="./imagens/fotolucas.png" />
+                        <h3>
+                            Lucas
+                        </h3>
+                        <p>
+                            Web Developer Jr.
+                            
+                        </p>
+                    </div>
+                    <div class="photo-item">
+                        <img alt="Stephanie Moreira" src="./imagens/fotosthe.png" />
+                        <h3>
+                            Stéphanie
+                        </h3>
+                        <p>
+                            Especialista em Automação com IA
+                        </p>
+                    </div>
+                    <div class="photo-item">
+                        <img alt="Victor" src="./imagens/fotovictor.png" />
+                        <h3>
+                            Victor
+                        </h3>
+                        <p>
+                            Engenheiro de Machine Learning
+                        </p>
+                    </div>
+                    <div class="photo-item">
+                        <img alt="Rogerio" src="./imagens/fotorogerio.png" />
+                        <h3>
+                            Rogério
+                        </h3>
+                        <p>
+                            Arquiteto de Soluções de Inteligência Artificial
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="secondary-banner">
+            <div class="content-wrapper">
+                <h2>
+                    Transforme Cliques em Clientes com a Gestão que Vende
+                </h2>
+                <p>
+                    Se você já tentou anunciar, mas não obteve o retorno esperado, ou se quer dar o próximo passo rumo
+                    ao
+                    crescimento do seu negócio, a Gestão que Vende é a parceira ideal para essa jornada.
+                </p>
+                <a class="btn-custom"
+                    href="https://wa.me/551142000671?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os%20da%20Gest%C3%A3o%20Que%20Vende.">
+                    Fale com um especialista
+                </a>
+            </div>
+        </section>
+        <section class="py-16 px-6 text-[#5f0675]">
+            <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <div>
+                    <h3 class="text-2xl font-bold text-[#5f0675] mb-4">
+                        MISSÃO
+                    </h3>
+                    <p class="text-gray-700">
+                        Potencializar o crescimento sustentável e previsível de negócios através de soluções inovadoras
+                        e eficientes em marketing digital, com foco em tráfego pago, automação e comunicação integrada,
+                        gerando resultados reais e duradouros para nossos clientes e suas audiências.
+                    </p>
+                </div>
+                <div>
+                    <h3 class="text-2xl font-bold text-[#5f0675] mb-4">
+                        VISÃO
+                    </h3>
+                    <p class="text-gray-700">
+                        Ser reconhecida como a referência em resultados de marketing digital no Brasil, destacando-se
+                        pela excelência em gerar crescimento escalável para empresas e por proporcionar uma experiência
+                        de parceria transparente e de alto valor.
+                    </p>
+                </div>
+                <div>
+                    <h3 class="text-2xl font-bold text-[#5f0675] mb-4">
+                        VALORES
+                    </h3>
+                    <ul class="text-gray-700 list-disc list-inside text-center">
+                        <li>
+                            Foco Inabalável no Resultado do Cliente
+                        </li>
+                        <li>
+                            Transparência Radical
+                        </li>
+                        <li>
+                            Inteligência Estratégica
+                        </li>
+                        <li>
+                            Compromisso com a Excelência
+                        </li>
+                        <li>
+                            Parceria e Confiança
+                        </li>
+                        <li>
+                            Inovação e Adaptabilidade
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="mt-16 bg-white">
+        <div class="text-gray-800 border-t border-gray-200">
+            <div
+                class="max-w-7xl mx-auto px-6 py-10 grid grid-cols-1 md:grid-cols-3 gap-8 items-center text-center md:text-left">
+                <div class="flex justify-center md:justify-start">
+                    <img alt="Logo Gestão Que Vende" class="w-40 h-auto" src="./imagens/logo2.png">
+                    </img>
+                </div>
+                <div class="text-sm space-y-1 text-center">
+                    <p class="font-semibold">
+                        Seg à Sex, 9h às 18h
+                    </p>
+                    <p>
+                        <i class="fas fa-phone text-pink-300 mr-1">
+                        </i>
+                        (11) 4200-0671
+                    </p>
+                </div>
+                <div class="flex justify-center md:justify-end space-x-4 text-xl">
+                    <div class="flex justify-center space-x-6 text-3xl">
+                        <a class="hover:text-[#4267B2]" href="https://www.facebook.com/profile.php?id=61550490554976"
+                            target="_blank">
+                            <i class="fab fa-facebook-f">
+                            </i>
+                        </a>
+                        <a class="hover:text-[#E1306C]" href="https://instagram.com/Vaniamello.trafego" target="_blank">
+                            <i class="fab fa-instagram">
+                            </i>
+                        </a>
+                        <a class="hover:text-[#0077B5]"
+                            href="https://www.linkedin.com/in/vania-mello-01bb8627?utm_source=share&amp;utm_campaign=share_via&amp;utm_content=profile&amp;utm_medium=ios_app"
+                            target="_blank">
+                            <i class="fab fa-linkedin-in">
+                            </i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <footer class="bg-[#5f0675] text-white py-6 text-center">
+                <p>
+                    ©
+                    <span id="current-year">
+                    </span>
+                    Gestão Que Vende. Todos os direitos reservados.
+                </p>
+            </footer>
+        </div>
+    </footer>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Script para destacar o link ativo na navbar
+            const currentPath = window.location.pathname.split('/').pop();
+            const navLinks = document.querySelectorAll('#navbar-links li a');
+
+            navLinks.forEach(link => {
+                link.classList.remove('active'); // Remove 'active' de todos
+                link.classList.add('hover:text-[#ffa500]'); // Adiciona cor de hover padrão
+
+                const href = link.getAttribute('href');
+                const linkPath = href ? href.split('/').pop() : ''; // Pega o nome do arquivo do href
+
+                // Lógica para ativar o link:
+                // 1. Se o link for vazio (root) e a página atual for index.html (ou vazio)
+                // 2. Se o link for 'quem-somos.html' e a página atual for 'quem-somos.html'
+                // 3. Se o link for 'contato.html' e a página atual for 'contato.html'
+                // 4. Se o link for 'servicos.html' E a página atual for qualquer uma das páginas de serviço
+                if (linkPath === currentPath ||
+                    (currentPath === '' && linkPath === 'index.html') || // Para caso a index seja a página inicial sem nome na URL
+                    (linkPath === 'servicos.html' && (
+                        currentPath === 'google-ads2.html' || // Ajustado para google-ads2.html
+                        currentPath === 'meta-ads.html' ||
+                        currentPath === 'youtube-ads.html' ||
+                        currentPath === 'google-meu-negocio.html' ||
+                        currentPath === 'automacao.html' ||
+                        currentPath === 'consultoria.html' ||
+                        currentPath === 'tiktok-ads.html' ||
+                        currentPath === 'linkedin.html'
+                    ))) {
+                    link.classList.add('active'); // Adiciona 'active' se for a página atual
+                    link.classList.remove('hover:text-[#ffa500]'); // Remove hover para o ativo
+                }
+            });
+
+            // Adiciona o ano atual dinamicamente ao footer
+            const currentYearSpan = document.getElementById('current-year');
+            if (currentYearSpan) {
+                currentYearSpan.textContent = new Date().getFullYear();
+            }
+        });
+    </script>
+    <a class="whatsapp-float"
+        href="https://wa.me/551142000671?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os%20da%20Gest%C3%A3o%20Que%20Vende."
+        target="_blank">
+        <i class="fab fa-whatsapp">
+        </i>
+    </a>
+</body>
+
+</html>
